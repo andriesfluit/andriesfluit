@@ -141862,5 +141862,478 @@
       "education": 1,
       "weather": 2
     }
+  },
+  {
+    "date": "2026-11-29",
+    "generated_at": "2026-11-29T13:31:09+01:00",
+    "last_checked_at": "2026-11-29T13:31:09+01:00",
+    "total_articles": 436,
+    "trump_articles": 5,
+    "percentage": 1.1,
+    "core_percentage": 1.1,
+    "core_percentage_name": 1.1,
+    "trump_articles_expanded": 5,
+    "core_percentage_expanded": 1.1,
+    "indirect_references": 0,
+    "wide_total_articles": 593,
+    "wide_trump_articles": 7,
+    "wide_percentage": 1.2,
+    "wide_trump_articles_expanded": 7,
+    "wide_percentage_expanded": 1.2,
+    "macro_percentage": 1.7,
+    "qualifying_outlets": 21,
+    "core_outlets_total": 19,
+    "core_outlets_active": 17,
+    "active_core_fraction": 0.895,
+    "cross_outlet_dup_headlines": 60,
+    "cross_outlet_dup_groups": 30,
+    "cross_outlet_dup_rate": 13.8,
+    "zone": "dry",
+    "label": "The zone is dry",
+    "narrative": "Below a normal president's ordinary day.",
+    "rank": 1,
+    "n_people": 17,
+    "dominance": 0.31,
+    "breadth": 0.29,
+    "deviation": 0.58,
+    "smoothed_pct": 1.87,
+    "assessment_method": "composite",
+    "thresholds_version": "natural-breakpoints-2026-07-11",
+    "pattern_version": "s-genitive-2026-07-11",
+    "theme_rank": 11,
+    "n_themes": 15,
+    "sources": {
+      "google_nl": {
+        "fetched": 34,
+        "today": 19,
+        "kept": 19,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr": {
+        "fetched": 34,
+        "today": 14,
+        "kept": 14,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 7.14
+      },
+      "google_nl_politics": {
+        "fetched": 46,
+        "today": 4,
+        "kept": 4,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_world": {
+        "fetched": 70,
+        "today": 10,
+        "kept": 8,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_business": {
+        "fetched": 70,
+        "today": 16,
+        "kept": 12,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_tech": {
+        "fetched": 52,
+        "today": 8,
+        "kept": 6,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 16.67
+      },
+      "google_nl_sport": {
+        "fetched": 70,
+        "today": 21,
+        "kept": 17,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_politics": {
+        "fetched": 37,
+        "today": 3,
+        "kept": 3,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_world": {
+        "fetched": 56,
+        "today": 6,
+        "kept": 4,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_business": {
+        "fetched": 70,
+        "today": 4,
+        "kept": 4,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "vrt": {
+        "fetched": 50,
+        "today": 20,
+        "kept": 20,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "standaard": {
+        "fetched": 32,
+        "today": 9,
+        "kept": 8,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "hln": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 30,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 3.33
+      },
+      "demorgen": {
+        "fetched": 26,
+        "today": 13,
+        "kept": 13,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 7.69
+      },
+      "nieuwsblad": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "gva": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "hbvl": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "knack": {
+        "fetched": 100,
+        "today": 28,
+        "kept": 28,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 3.57
+      },
+      "sporza": {
+        "fetched": 20,
+        "today": 12,
+        "kept": 12,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bruzz": {
+        "fetched": 100,
+        "today": 4,
+        "kept": 4,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtbf": {
+        "fetched": 20,
+        "today": 11,
+        "kept": 11,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 9.09
+      },
+      "lalibre": {
+        "fetched": 100,
+        "today": 22,
+        "kept": 22,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 4.55
+      },
+      "lecho": {
+        "fetched": 100,
+        "today": 35,
+        "kept": 34,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "dhnet": {
+        "fetched": 100,
+        "today": 57,
+        "kept": 57,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "septsursept": {
+        "fetched": 30,
+        "today": 14,
+        "kept": 14,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bx1": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "detijd_g": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "lesoir_g": {
+        "fetched": 100,
+        "today": 29,
+        "kept": 27,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sudinfo_g": {
+        "fetched": 100,
+        "today": 16,
+        "kept": 16,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lavenir_g": {
+        "fetched": 100,
+        "today": 25,
+        "kept": 25,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtl_g": {
+        "fetched": 99,
+        "today": 18,
+        "kept": 18,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "trends_g": {
+        "fetched": 62,
+        "today": 10,
+        "kept": 4,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "tendances_g": {
+        "fetched": 66,
+        "today": 17,
+        "kept": 9,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      }
+    },
+    "core_sources": [
+      "demorgen",
+      "detijd_g",
+      "dhnet",
+      "hbvl",
+      "hln",
+      "knack",
+      "lalibre",
+      "lavenir_g",
+      "lecho",
+      "lesoir_g",
+      "nieuwsblad",
+      "rtbf",
+      "rtl_g",
+      "septsursept",
+      "standaard",
+      "sudinfo_g",
+      "tendances_g",
+      "trends_g",
+      "vrt"
+    ],
+    "matches": [
+      {
+        "title": "Bedrijven moeten van Trump ‘super intelligence’ zeggen en niet AI",
+        "url": "https://www.hln.be/buitenland/bedrijven-moeten-van-trump-super-intelligence-zeggen-en-niet-ai~a79c6d94/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "Trump wil nieuwe importheffingen: China krijgt zwaardere tarieven dan Taiwan",
+        "url": "https://www.demorgen.be/nieuws/trump-wil-nieuwe-importheffingen-china-krijgt-zwaardere-tarieven-dan-taiwan~b4c7ef6b/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Live President Trump: WHO-topman roept VS op sancties tegen Cuba op te heffen - Knack",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPalE2dmJyZUlTSDRNMVV5TTVVUy1HUkVIVmJnc09MempIMWV3WWdFcWtRcXlCelltRlEwYUV4VzVGY25FSU9xOFk5MmI4ZVZiWjBGZU9LUjNIVVhWaTVocDh6Z1IyODNfOG5PalRmbWpfYUN2ejFfbTR4VEVBMG1Hc0xoQVp3d3JkeUhnanNaa3pLbl91ZkFsR0lIaVE0ZVNWcVNQRWJiQmRGRXVPVnZTWXYzLWJKYmc4YTBjQW8zOHJlSVQ1Xy1jV1cxUVgzSGc?oc=5",
+        "source": "knack",
+        "name_only": true
+      },
+      {
+        "title": "L'oeil de Moscou : Poutine et le casse-tête Trump",
+        "url": "https://www.rtbf.be/article/l-oeil-de-moscou-poutine-et-le-casse-tete-trump-11822834",
+        "source": "rtbf",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump lâché par l'un de ses plus fervents supporters : \"C'est un traître\"",
+        "url": "https://www.lalibre.be/international/amerique/2026/11/29/donald-trump-lache-par-lun-de-ses-plus-fervents-supporters-cest-un-traitre-P73QP6VUFFBIZBEOUPK56GDC4M/",
+        "source": "lalibre",
+        "name_only": true
+      }
+    ],
+    "wide_matches": [
+      {
+        "title": "Donald Trump lâché par l'un de ses plus fervents supporters : \"C'est un traître\" - La Libre.be",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOa3lwRHdramNMUjVTOW52bHdjTDFRY0xXampqVVNFYzNEM0djZ3FRT0l5djR4ekYtNDk2YTltRlFhT1A0c3J2ZDZFZVBUOHhiMUxRLWo4U0FZMmhROEF0cDVfM2pIZlRaVlBzOGp4V2RkUHBUZkEzSkxiZEZ1S1BkbDJYb1YzSFRqdzZIRXBmQW40QXFWNWE3Z1cycXoxVmxnODNxRlhzN05nMXhLaTZjUHdmRXp5ZTZHOHhSejM4S2RmeGU1WU5FSmpDQUNlX3ZkbVo4MnpuWkNJeHdKYjZnR2UyelNxQkU3MGx3VkVhZE8?oc=5",
+        "source": "google_fr",
+        "name_only": true
+      },
+      {
+        "title": "Bedrijven moeten van Trump ‘super intelligence’ zeggen en niet AI | Nieuws - HLN",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUENBY0lJV2pael81dDRTNlZ2NUdPWUZSRS0xenNzajZrNWRiYm5nYkZwMWx5ZXF4TnFtZDB1ZjAybnNXSTRyZnVTeXRWazU0Yl85UDN3ZEtta2VNbjVBajBfdllEQlp4aTRZQjA1dDZKdi00VndXM2NKaXd3UUt3X3V3ZkE1RkpmelZMT194UW9SZjMyS3NxLXV1QXdyT1JaNm5DdzlR?oc=5",
+        "source": "google_nl_tech",
+        "name_only": true
+      },
+      {
+        "title": "Bedrijven moeten van Trump ‘super intelligence’ zeggen en niet AI",
+        "url": "https://www.hln.be/buitenland/bedrijven-moeten-van-trump-super-intelligence-zeggen-en-niet-ai~a79c6d94/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "Trump wil nieuwe importheffingen: China krijgt zwaardere tarieven dan Taiwan",
+        "url": "https://www.demorgen.be/nieuws/trump-wil-nieuwe-importheffingen-china-krijgt-zwaardere-tarieven-dan-taiwan~b4c7ef6b/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Live President Trump: WHO-topman roept VS op sancties tegen Cuba op te heffen - Knack",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPalE2dmJyZUlTSDRNMVV5TTVVUy1HUkVIVmJnc09MempIMWV3WWdFcWtRcXlCelltRlEwYUV4VzVGY25FSU9xOFk5MmI4ZVZiWjBGZU9LUjNIVVhWaTVocDh6Z1IyODNfOG5PalRmbWpfYUN2ejFfbTR4VEVBMG1Hc0xoQVp3d3JkeUhnanNaa3pLbl91ZkFsR0lIaVE0ZVNWcVNQRWJiQmRGRXVPVnZTWXYzLWJKYmc4YTBjQW8zOHJlSVQ1Xy1jV1cxUVgzSGc?oc=5",
+        "source": "knack",
+        "name_only": true
+      },
+      {
+        "title": "L'oeil de Moscou : Poutine et le casse-tête Trump",
+        "url": "https://www.rtbf.be/article/l-oeil-de-moscou-poutine-et-le-casse-tete-trump-11822834",
+        "source": "rtbf",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump lâché par l'un de ses plus fervents supporters : \"C'est un traître\"",
+        "url": "https://www.lalibre.be/international/amerique/2026/11/29/donald-trump-lache-par-lun-de-ses-plus-fervents-supporters-cest-un-traitre-P73QP6VUFFBIZBEOUPK56GDC4M/",
+        "source": "lalibre",
+        "name_only": true
+      }
+    ],
+    "comparisons": {
+      "trump": 5,
+      "putin": 2,
+      "macron": 0,
+      "netanyahu": 5,
+      "zelensky": 0,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 2,
+      "bouchez": 0,
+      "magnette": 0,
+      "prevot": 4,
+      "rousseau": 2,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 1,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "wide_comparisons": {
+      "trump": 7,
+      "putin": 3,
+      "macron": 0,
+      "netanyahu": 7,
+      "zelensky": 0,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 2,
+      "bouchez": 0,
+      "magnette": 0,
+      "prevot": 4,
+      "rousseau": 3,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 1,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "themes": {
+      "war": 17,
+      "crime": 7,
+      "eu": 12,
+      "politics": 17,
+      "be_gov": 11,
+      "culture": 14,
+      "tech": 6,
+      "economy": 6,
+      "sports": 26,
+      "health": 6,
+      "climate": 3,
+      "migration": 2,
+      "education": 3,
+      "weather": 3
+    },
+    "wide_themes": {
+      "war": 23,
+      "crime": 7,
+      "eu": 18,
+      "politics": 22,
+      "be_gov": 13,
+      "culture": 18,
+      "tech": 11,
+      "economy": 8,
+      "sports": 47,
+      "health": 6,
+      "climate": 3,
+      "migration": 3,
+      "education": 4,
+      "weather": 7
+    }
   }
 ]
