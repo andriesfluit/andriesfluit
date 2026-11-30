@@ -142335,5 +142335,532 @@
       "education": 4,
       "weather": 7
     }
+  },
+  {
+    "date": "2026-11-30",
+    "generated_at": "2026-11-30T15:21:56+01:00",
+    "last_checked_at": "2026-11-30T15:21:56+01:00",
+    "total_articles": 697,
+    "trump_articles": 8,
+    "percentage": 1.1,
+    "core_percentage": 1.1,
+    "core_percentage_name": 1.1,
+    "trump_articles_expanded": 8,
+    "core_percentage_expanded": 1.1,
+    "indirect_references": 0,
+    "wide_total_articles": 921,
+    "wide_trump_articles": 13,
+    "wide_percentage": 1.4,
+    "wide_trump_articles_expanded": 13,
+    "wide_percentage_expanded": 1.4,
+    "macro_percentage": 2.0,
+    "qualifying_outlets": 27,
+    "core_outlets_total": 19,
+    "core_outlets_active": 18,
+    "active_core_fraction": 0.947,
+    "cross_outlet_dup_headlines": 24,
+    "cross_outlet_dup_groups": 11,
+    "cross_outlet_dup_rate": 3.4,
+    "zone": "dry",
+    "label": "The zone is dry",
+    "narrative": "Below a normal president's ordinary day.",
+    "rank": 3,
+    "n_people": 17,
+    "dominance": 0.21,
+    "breadth": 0.33,
+    "deviation": 0.58,
+    "smoothed_pct": 1.89,
+    "assessment_method": "composite",
+    "thresholds_version": "natural-breakpoints-2026-07-11",
+    "pattern_version": "s-genitive-2026-07-11",
+    "theme_rank": 11,
+    "n_themes": 15,
+    "sources": {
+      "google_nl": {
+        "fetched": 34,
+        "today": 30,
+        "kept": 30,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr": {
+        "fetched": 34,
+        "today": 26,
+        "kept": 26,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_politics": {
+        "fetched": 44,
+        "today": 6,
+        "kept": 6,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_world": {
+        "fetched": 70,
+        "today": 25,
+        "kept": 22,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 4.55
+      },
+      "google_nl_business": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "google_nl_tech": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "google_nl_sport": {
+        "fetched": 70,
+        "today": 24,
+        "kept": 20,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_politics": {
+        "fetched": 20,
+        "today": 9,
+        "kept": 9,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_world": {
+        "fetched": 43,
+        "today": 17,
+        "kept": 14,
+        "trump": 3,
+        "trump_expanded": 3,
+        "share": 21.43
+      },
+      "google_fr_business": {
+        "fetched": 70,
+        "today": 17,
+        "kept": 14,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 7.14
+      },
+      "vrt": {
+        "fetched": 50,
+        "today": 45,
+        "kept": 45,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "standaard": {
+        "fetched": 100,
+        "today": 63,
+        "kept": 43,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 4.65
+      },
+      "hln": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 30,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "demorgen": {
+        "fetched": 29,
+        "today": 22,
+        "kept": 22,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 4.55
+      },
+      "nieuwsblad": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "gva": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "hbvl": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "knack": {
+        "fetched": 80,
+        "today": 37,
+        "kept": 35,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sporza": {
+        "fetched": 20,
+        "today": 20,
+        "kept": 20,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bruzz": {
+        "fetched": 100,
+        "today": 13,
+        "kept": 13,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtbf": {
+        "fetched": 20,
+        "today": 17,
+        "kept": 17,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lalibre": {
+        "fetched": 100,
+        "today": 43,
+        "kept": 42,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 4.76
+      },
+      "lecho": {
+        "fetched": 100,
+        "today": 83,
+        "kept": 80,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "dhnet": {
+        "fetched": 100,
+        "today": 97,
+        "kept": 97,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 1.03
+      },
+      "septsursept": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 30,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 3.33
+      },
+      "bx1": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "detijd_g": {
+        "fetched": 83,
+        "today": 37,
+        "kept": 34,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lesoir_g": {
+        "fetched": 100,
+        "today": 49,
+        "kept": 46,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sudinfo_g": {
+        "fetched": 100,
+        "today": 37,
+        "kept": 35,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.86
+      },
+      "lavenir_g": {
+        "fetched": 100,
+        "today": 14,
+        "kept": 14,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtl_g": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "trends_g": {
+        "fetched": 86,
+        "today": 27,
+        "kept": 11,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "tendances_g": {
+        "fetched": 63,
+        "today": 21,
+        "kept": 16,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      }
+    },
+    "core_sources": [
+      "demorgen",
+      "detijd_g",
+      "dhnet",
+      "hbvl",
+      "hln",
+      "knack",
+      "lalibre",
+      "lavenir_g",
+      "lecho",
+      "lesoir_g",
+      "nieuwsblad",
+      "rtbf",
+      "rtl_g",
+      "septsursept",
+      "standaard",
+      "sudinfo_g",
+      "tendances_g",
+      "trends_g",
+      "vrt"
+    ],
+    "matches": [
+      {
+        "title": "Kiezen voor de VS, ondanks de kleptocratie van Trump? - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXpUVnVVVEZHblRJLVVHYzRqbmJ5Ujlrb2FNTFkxZGgtY3ZibEhjVXl4ZzlZZi1MQy1vT0J2NERCd2I0ODAxWlJMT1BMX2hkSWF4V2x1Um1laGZOVWZPV05VeDZtMmtJTndUQzRYNUZEVFp0WVgxQ0lHbWxaakIwNmVEcmlmQ1VURW8tcDRhTUFrOEczRmRwQWhRbTJ4NEVs?oc=5",
+        "source": "standaard",
+        "name_only": true
+      },
+      {
+        "title": "Door Trump komen meer studenten naar Europa, maar niet naar Vlaanderen - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRElrX3FkaHNiZEZfbTFoeWNJYkZFMmZKZkktaFpLTHJmeHoxSXVqQS0tdElmb25pcVBYNVNQa1VadTNSc2tQMV84LXFrVHJNNVk4TE9CQzNPbWQ5VWpzUGcyYUxyQlNuejJYTkFEOXZPNEhoakx5ZUUzbHZKQXBwWlJuaFU0cEhvVy1LQlFCVUJBSVhWMUZLQ1owTXF0dWt3MmZwa3RUeVdHX3l4dUJxY3diNWMwcHdvdFE?oc=5",
+        "source": "standaard",
+        "name_only": true
+      },
+      {
+        "title": "Live - Trump spreekt Musk tegen: Iran heeft ‘mogelijk’ Starlink gebruikt bij aanvallen op Amerikaanse doelwitten",
+        "url": "https://www.demorgen.be/snelnieuws/live-trump-spreekt-musk-tegen-iran-heeft-mogelijk-starlink-gebruikt-bij-aanvallen-op-amerikaanse-doelwitten~be9c4f82/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump s’en prend à une journaliste de Fox News pour avoir utilisé le terme “intelligence artificielle” : elle ne se laisse pas faire",
+        "url": "https://www.lalibre.be/international/amerique/2026/11/30/donald-trump-sen-prend-a-une-journaliste-de-fox-news-pour-avoir-utilise-le-terme-intelligence-artificielle-elle-ne-se-laisse-pas-faire-AP4OH7VL25A23P2M3UJPH7TKTE/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "\"Vous devez faire ce que vous avez à faire\" : les coulisses de l'opération militaire du Salvador en Haïti, qui a obtenu la bénédiction de Trump",
+        "url": "https://www.lalibre.be/international/amerique/2026/11/30/vous-devez-faire-ce-que-vous-avez-a-faire-les-coulisses-de-loperation-militaire-du-salvador-en-haiti-qui-a-obtenu-la-benediction-de-trump-3OQPROMJPRDRHHWYMSQ2JPLRXY/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "\"Il a fait du très mauvais travail, il mérite de perdre\" : Trump s'en prend à Pedro Sanchez après les élections espagnoles",
+        "url": "https://www.dhnet.be/actu/monde/2026/11/30/il-a-fait-du-tres-mauvais-travail-il-merite-de-perdre-trump-sen-prend-a-pedro-sanchez-apres-les-elections-espagnoles-Z463DADBMNCT3IYWNBTO3G6GQE/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "Trump sermonne une présentatrice de “Fox News” qui reste impassible",
+        "url": "https://www.7sur7.be/monde/trump-sermonne-une-presentatrice-de-fox-news-qui-reste-impassible~ae17bf02/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump dit que la défaite de Pedro Sanchez en Espagne est une \"super nouvelle\" - Sudinfo",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS1Y4UEZicDhud3N2Vzg4UVdYOWZ6NjFnT2owbzM4cTJGbElJOFZ5UlNGR0VPSWt1TW5ydXNuYWtpTlB5NjlQM1NHOGpRR21zLU9iRkRpeDU5bjFsSjlUQ0FLUUhOY1ctQjRHMWdMQXA0TWhscmFadkhfX3BUVnhKb0thVkF4ZWpRYnVYOUFCemU3VS03TVhIV2VQVUpVWmhZeEdVamM1bVV6VVZFb2FIaWcyRDJadG5qZUZnc2FySV9kMWhLSWpMOTBIbXlDLURFWnlHc2lDVXNDcHlRQWFzSFRLVHU4ei1rd1VqR0p4V0VNV3Rn?oc=5",
+        "source": "sudinfo_g",
+        "name_only": true
+      }
+    ],
+    "wide_matches": [
+      {
+        "title": "‘Poetin noch Xi hebben echte bondgenoten, enkel opportunistische ‘vrienden’’: waarom het Westen sterker is dan Trump - De Morgen",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWG9DM0xKLW1nOE5lUnFjYzJKWGNnblpOcVJWOUxzVVlueW5oOFlVdk1UZEJwbGEtUE9tUmxPbFlaWWtRSm43R2FaUHN5bFdsZkJhM0wwTEpYX1p2Qm5sdkx5Zm83ZEpZeXdWUU1rSzYtXzE1MVhRV0dBNXo0VnVpWkdIa0VwclNFWlJISlU4QXBBWnN3WXVFdnVfQlBTbDQtM3JwR0RYSVRnSF9EUDBpdDBqTFhxU1Y1a25BR3ZEXzBIUmp3ZUplbmNrSWsyUy1Gd0FXbjdDQnpxeHdYYUtqVnZycTR4cUJP?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "Trump sermonne une présentatrice de “Fox News” qui reste impassible - 7sur7.be",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM0k0UHhacnVmbEx1MmlBdmF6d29HTG1sRVF4UlpwcktyNEhidUMybURVUVVDMFBtSl9Peks5bFhKQjAwc3hCTGZISGJuX1F0MjlPTm1UR2UyaUxXS0xabkxDZ0JZb3JYMmFfLXVHaWk4U1RnYWZ3VjZPeWViQmlJTkVzaWh4YlNmeW1CcGxmdVdiVnhDNVhCcnk4OHdjQkdPMXpVaA?oc=5",
+        "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "En direct : Trump appelle Israël à ne pas frapper l’Iran avant un nouveau gouvernement, Eisenkot applaudit - France 24",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS25aXzJCSlkwTTVNeDhjbU9YbTlUY3F2dHBuUWdHQzFNcXlpWng1T0RkTE54TllCZ0lGWGFYRkltbE1YR0xMRGdwY05ZY04wQjNUZGhYMmpJMWhfYUc0UmVkdFJqSWxDVkM1VzltOUVFbGktdHZnNjk3TTYzbVVKV1o4UUlJNnI3TlNGMEJCampmamlNSzVlRzlQeWlFVXR3VkNDSmx4Uzk2REM4bmJBaVVObEwwQmltbDRwUktmR3p3Wjkza0JlQWZvZ3MwSHQ3VjdVMW1sOEM?oc=5",
+        "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "Trump met en garde Netanyahu: “Pas d’attaque avant la formation d’un nouveau gouvernement” - 7sur7.be",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjlyN1EzMVV3QVZETEQxWjkwY3lIWDM2VURmenZYNWJIcUQzQ0VlbWZVMG0tOW5jQUdUdWVCclRFUG1kby11akM4NnB5QnlTU0ozZng3cEhJSWs1andqZWdObmdTQ3QxSUt0TGt6YlZCRDIwbXU4TGFZVWhKZW5HWHptU1Mtek5jRUlUeE9HQ2szUHJ4VjN1b0hZcWFQdDMtOWpkSmdxS0JVLXlfMXZXa1lJcWlER3NFbjdDUEp4aVg?oc=5",
+        "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump s'en prend à une journaliste de Fox News pour avoir utilisé le terme \"intelligence artificielle\" : elle ne se laisse pas faire - La Libre.be",
+        "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNbVRXR1NsazZuRm5mUWQwc0g2WEZIcjVkeFRWVTljWktuU05DeS1ESFM3ZUJRdzVmYXo1Qi1McUtqLXFmQVh1WlBNS1RvQzdodkpuRVVKN1h3Nm1VVmlqaU84MXJncnpNeHc3SURtRWpoeGtnejE3c1hKQUdXVGQzXzB2YXFzNDdiMmdGeVM5cVM2NUFpN0VMaUIzZWhpNEVqclN5X2pzbC0wSlR3Z0RSUkNEQURFcm9MMFpieHF2UlU1cy1mTlFLR3Rud1E5R2JwTUYwVmp0dUJ1UnFpWXdNUmlBRm02T2RpWkN5OVZUQ2VpdlRSeUdHcWxMNFVaVkxfdkh3OHpocnFLanlvaUZWZ2JObXhHc0gxV2xCQ29XNlUwTm93b2M0OFpkcUpJQnJGLUFKX1hXQWFnVHNLT1lIdg?oc=5",
+        "source": "google_fr_business",
+        "name_only": true
+      },
+      {
+        "title": "Kiezen voor de VS, ondanks de kleptocratie van Trump? - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXpUVnVVVEZHblRJLVVHYzRqbmJ5Ujlrb2FNTFkxZGgtY3ZibEhjVXl4ZzlZZi1MQy1vT0J2NERCd2I0ODAxWlJMT1BMX2hkSWF4V2x1Um1laGZOVWZPV05VeDZtMmtJTndUQzRYNUZEVFp0WVgxQ0lHbWxaakIwNmVEcmlmQ1VURW8tcDRhTUFrOEczRmRwQWhRbTJ4NEVs?oc=5",
+        "source": "standaard",
+        "name_only": true
+      },
+      {
+        "title": "Door Trump komen meer studenten naar Europa, maar niet naar Vlaanderen - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRElrX3FkaHNiZEZfbTFoeWNJYkZFMmZKZkktaFpLTHJmeHoxSXVqQS0tdElmb25pcVBYNVNQa1VadTNSc2tQMV84LXFrVHJNNVk4TE9CQzNPbWQ5VWpzUGcyYUxyQlNuejJYTkFEOXZPNEhoakx5ZUUzbHZKQXBwWlJuaFU0cEhvVy1LQlFCVUJBSVhWMUZLQ1owTXF0dWt3MmZwa3RUeVdHX3l4dUJxY3diNWMwcHdvdFE?oc=5",
+        "source": "standaard",
+        "name_only": true
+      },
+      {
+        "title": "Live - Trump spreekt Musk tegen: Iran heeft ‘mogelijk’ Starlink gebruikt bij aanvallen op Amerikaanse doelwitten",
+        "url": "https://www.demorgen.be/snelnieuws/live-trump-spreekt-musk-tegen-iran-heeft-mogelijk-starlink-gebruikt-bij-aanvallen-op-amerikaanse-doelwitten~be9c4f82/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump s’en prend à une journaliste de Fox News pour avoir utilisé le terme “intelligence artificielle” : elle ne se laisse pas faire",
+        "url": "https://www.lalibre.be/international/amerique/2026/11/30/donald-trump-sen-prend-a-une-journaliste-de-fox-news-pour-avoir-utilise-le-terme-intelligence-artificielle-elle-ne-se-laisse-pas-faire-AP4OH7VL25A23P2M3UJPH7TKTE/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "\"Vous devez faire ce que vous avez à faire\" : les coulisses de l'opération militaire du Salvador en Haïti, qui a obtenu la bénédiction de Trump",
+        "url": "https://www.lalibre.be/international/amerique/2026/11/30/vous-devez-faire-ce-que-vous-avez-a-faire-les-coulisses-de-loperation-militaire-du-salvador-en-haiti-qui-a-obtenu-la-benediction-de-trump-3OQPROMJPRDRHHWYMSQ2JPLRXY/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "\"Il a fait du très mauvais travail, il mérite de perdre\" : Trump s'en prend à Pedro Sanchez après les élections espagnoles",
+        "url": "https://www.dhnet.be/actu/monde/2026/11/30/il-a-fait-du-tres-mauvais-travail-il-merite-de-perdre-trump-sen-prend-a-pedro-sanchez-apres-les-elections-espagnoles-Z463DADBMNCT3IYWNBTO3G6GQE/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "Trump sermonne une présentatrice de “Fox News” qui reste impassible",
+        "url": "https://www.7sur7.be/monde/trump-sermonne-une-presentatrice-de-fox-news-qui-reste-impassible~ae17bf02/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump dit que la défaite de Pedro Sanchez en Espagne est une \"super nouvelle\" - Sudinfo",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS1Y4UEZicDhud3N2Vzg4UVdYOWZ6NjFnT2owbzM4cTJGbElJOFZ5UlNGR0VPSWt1TW5ydXNuYWtpTlB5NjlQM1NHOGpRR21zLU9iRkRpeDU5bjFsSjlUQ0FLUUhOY1ctQjRHMWdMQXA0TWhscmFadkhfX3BUVnhKb0thVkF4ZWpRYnVYOUFCemU3VS03TVhIV2VQVUpVWmhZeEdVamM1bVV6VVZFb2FIaWcyRDJadG5qZUZnc2FySV9kMWhLSWpMOTBIbXlDLURFWnlHc2lDVXNDcHlRQWFzSFRLVHU4ei1rd1VqR0p4V0VNV3Rn?oc=5",
+        "source": "sudinfo_g",
+        "name_only": true
+      }
+    ],
+    "comparisons": {
+      "trump": 8,
+      "putin": 5,
+      "macron": 1,
+      "netanyahu": 2,
+      "zelensky": 1,
+      "rutte": 0,
+      "von_der_leyen": 1,
+      "de_wever": 9,
+      "bouchez": 0,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 19,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "wide_comparisons": {
+      "trump": 13,
+      "putin": 9,
+      "macron": 2,
+      "netanyahu": 3,
+      "zelensky": 2,
+      "rutte": 0,
+      "von_der_leyen": 1,
+      "de_wever": 13,
+      "bouchez": 0,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 26,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "themes": {
+      "war": 12,
+      "crime": 41,
+      "eu": 34,
+      "politics": 42,
+      "be_gov": 33,
+      "culture": 13,
+      "tech": 23,
+      "economy": 28,
+      "sports": 47,
+      "health": 6,
+      "climate": 3,
+      "migration": 2,
+      "education": 9,
+      "weather": 6
+    },
+    "wide_themes": {
+      "war": 16,
+      "crime": 52,
+      "eu": 43,
+      "politics": 60,
+      "be_gov": 43,
+      "culture": 17,
+      "tech": 30,
+      "economy": 34,
+      "sports": 74,
+      "health": 6,
+      "climate": 5,
+      "migration": 2,
+      "education": 12,
+      "weather": 9
+    }
   }
 ]
