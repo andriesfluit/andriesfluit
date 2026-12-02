@@ -143323,5 +143323,478 @@
       "education": 3,
       "weather": 7
     }
+  },
+  {
+    "date": "2026-12-02",
+    "generated_at": "2026-12-02T09:13:01+01:00",
+    "last_checked_at": "2026-12-02T09:13:01+01:00",
+    "total_articles": 350,
+    "trump_articles": 6,
+    "percentage": 1.7,
+    "core_percentage": 1.7,
+    "core_percentage_name": 1.7,
+    "trump_articles_expanded": 6,
+    "core_percentage_expanded": 1.7,
+    "indirect_references": 0,
+    "wide_total_articles": 497,
+    "wide_trump_articles": 6,
+    "wide_percentage": 1.2,
+    "wide_trump_articles_expanded": 6,
+    "wide_percentage_expanded": 1.2,
+    "macro_percentage": 1.2,
+    "qualifying_outlets": 19,
+    "core_outlets_total": 19,
+    "core_outlets_active": 19,
+    "active_core_fraction": 1.0,
+    "cross_outlet_dup_headlines": 24,
+    "cross_outlet_dup_groups": 12,
+    "cross_outlet_dup_rate": 6.9,
+    "zone": "soaked",
+    "label": "The zone is soaked",
+    "narrative": "Alone out-mentions the sixteen other figures combined.",
+    "rank": 1,
+    "n_people": 17,
+    "dominance": 1.0,
+    "breadth": 0.32,
+    "deviation": 0.97,
+    "smoothed_pct": 1.47,
+    "assessment_method": "composite",
+    "thresholds_version": "natural-breakpoints-2026-07-11",
+    "pattern_version": "s-genitive-2026-07-11",
+    "theme_rank": 10,
+    "n_themes": 15,
+    "sources": {
+      "google_nl": {
+        "fetched": 34,
+        "today": 20,
+        "kept": 20,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr": {
+        "fetched": 34,
+        "today": 14,
+        "kept": 14,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_politics": {
+        "fetched": 48,
+        "today": 5,
+        "kept": 5,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_world": {
+        "fetched": 70,
+        "today": 13,
+        "kept": 11,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_business": {
+        "fetched": 70,
+        "today": 17,
+        "kept": 14,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_tech": {
+        "fetched": 52,
+        "today": 3,
+        "kept": 2,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_sport": {
+        "fetched": 70,
+        "today": 14,
+        "kept": 10,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_politics": {
+        "fetched": 36,
+        "today": 3,
+        "kept": 3,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_world": {
+        "fetched": 67,
+        "today": 8,
+        "kept": 4,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_business": {
+        "fetched": 70,
+        "today": 7,
+        "kept": 6,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "vrt": {
+        "fetched": 50,
+        "today": 17,
+        "kept": 17,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "standaard": {
+        "fetched": 100,
+        "today": 66,
+        "kept": 42,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "hln": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 30,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 3.33
+      },
+      "demorgen": {
+        "fetched": 28,
+        "today": 12,
+        "kept": 12,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 8.33
+      },
+      "nieuwsblad": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "gva": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "hbvl": {
+        "fetched": 50,
+        "today": 23,
+        "kept": 23,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "knack": {
+        "fetched": 100,
+        "today": 18,
+        "kept": 18,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sporza": {
+        "fetched": 20,
+        "today": 4,
+        "kept": 4,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bruzz": {
+        "fetched": 100,
+        "today": 4,
+        "kept": 4,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtbf": {
+        "fetched": 20,
+        "today": 6,
+        "kept": 6,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lalibre": {
+        "fetched": 100,
+        "today": 21,
+        "kept": 21,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lecho": {
+        "fetched": 100,
+        "today": 29,
+        "kept": 29,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "dhnet": {
+        "fetched": 100,
+        "today": 34,
+        "kept": 34,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.94
+      },
+      "septsursept": {
+        "fetched": 30,
+        "today": 13,
+        "kept": 13,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 7.69
+      },
+      "bx1": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "detijd_g": {
+        "fetched": 100,
+        "today": 7,
+        "kept": 7,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 14.29
+      },
+      "lesoir_g": {
+        "fetched": 100,
+        "today": 11,
+        "kept": 11,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sudinfo_g": {
+        "fetched": 100,
+        "today": 12,
+        "kept": 11,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lavenir_g": {
+        "fetched": 100,
+        "today": 6,
+        "kept": 6,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtl_g": {
+        "fetched": 100,
+        "today": 8,
+        "kept": 7,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 14.29
+      },
+      "trends_g": {
+        "fetched": 100,
+        "today": 10,
+        "kept": 5,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "tendances_g": {
+        "fetched": 77,
+        "today": 12,
+        "kept": 8,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      }
+    },
+    "core_sources": [
+      "demorgen",
+      "detijd_g",
+      "dhnet",
+      "hbvl",
+      "hln",
+      "knack",
+      "lalibre",
+      "lavenir_g",
+      "lecho",
+      "lesoir_g",
+      "nieuwsblad",
+      "rtbf",
+      "rtl_g",
+      "septsursept",
+      "standaard",
+      "sudinfo_g",
+      "tendances_g",
+      "trends_g",
+      "vrt"
+    ],
+    "matches": [
+      {
+        "title": "Trump wil G20-leiders binnenkort ontvangen voor diner in zijn luxeresort Mar-a-Lago",
+        "url": "https://www.hln.be/buitenland/trump-wil-g20-leiders-binnenkort-ontvangen-voor-diner-in-zijn-luxeresort-mar-a-lago~ab1bc73b/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "Live - Huis VS stemt voor vrijgave van meer Epstein-documenten • ‘The Wall Street Journal’ eist 1 miljoen dollar van Trump na gewonnen rechtszaak over Epstein",
+        "url": "https://www.demorgen.be/snelnieuws/live-huis-vs-stemt-voor-vrijgave-van-meer-epstein-documenten-the-wall-street-journal-eist-1-miljoen-dollar-van-trump-na-gewonnen-rechtszaak-over-epstein~b13cc951/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump a demandé à un don pour sa salle de bal au patron de Nvidia",
+        "url": "https://www.dhnet.be/actu/monde/2026/12/02/donald-trump-a-demande-a-un-don-pour-sa-salle-de-bal-au-patron-de-nvidia-YN6IMW3QLBACHPFNSTSFI46CJY/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "L’administration Trump a-t-elle sollicité un don de Nvidia avant d’autoriser ses ventes en Chine?",
+        "url": "https://www.7sur7.be/monde/ladministration-trump-a-t-elle-sollicite-un-don-de-nvidia-avant-dautoriser-ses-ventes-en-chine~aca03da5/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "Meesterbelegger Warren Buffett overleden | Toch weer doorbraak in regeringscrisis? | 'Trump stopt' en 'Yamal doet IPO': Saxo's zotte voorspellingen - De Tijd",
+        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNRWFqVGdBX1M3elRnY3MyQjhZQ2hRdWFFYV8xVzBvYUR5UjZyUnVhVkllV1dqV2haMzYzZVNWMzNSSXRrTTJxc2hCcktrRXlDYm1xVndzVmtkMGtiM3VabjAtXzN6ODExY1BVdGV4S2JNMXVVckVWV0UtYXBMY2NyOGNqTG5TczYyS0hqS21mR1NNNXVZU0VSb2xleWttZ0FQNDVBZl9vWElWRnk4MHY1TnI3QWxJTVg5MzdaY1JCQVBTMEJ4VnJidktIcjRwelpsdkplVXM2dDMxU0dXTWdoU0Z6NjJFQ3AwT1oySDNSaHpNb094ZnRleW91RUd3cFdzeVBoYmE2N2ZmZWFDTUFmQWFKaw?oc=5",
+        "source": "detijd_g",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump a-t-il fait chanter le patron de Nvidia... pour financer sa salle de bal ? Une révélation de Jensen Hang sème le doute - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdWQwNmxveHlIUXhDSzVjSUc3QVBXenFVaWFRTmNmREx6MjNlLVRhZFlIWElQUUNlNE9uRU16UnZoVG50ZDduMFZLQUQ5S2xNclhmVG1YQlJWaC1vb0wwSlpBbV80cVRuQkdPOE5la3IzT3dKaHJDNWJFMTA4dHlVYXFVSC1jYW9odzNBNFNxeEdNVlBQNVpaVWVFRGdBZUdYVnpkajJOYmk1S1RRQUJQdTRNSjF5WGxKMWQ5ZTNJRVpEeUFvVTZtNE9yOFRwZmVmSDlVQ2RYZW55ajE1NmY1NUJwaTU?oc=5",
+        "source": "rtl_g",
+        "name_only": true
+      }
+    ],
+    "wide_matches": [
+      {
+        "title": "Trump wil G20-leiders binnenkort ontvangen voor diner in zijn luxeresort Mar-a-Lago",
+        "url": "https://www.hln.be/buitenland/trump-wil-g20-leiders-binnenkort-ontvangen-voor-diner-in-zijn-luxeresort-mar-a-lago~ab1bc73b/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "Live - Huis VS stemt voor vrijgave van meer Epstein-documenten • ‘The Wall Street Journal’ eist 1 miljoen dollar van Trump na gewonnen rechtszaak over Epstein",
+        "url": "https://www.demorgen.be/snelnieuws/live-huis-vs-stemt-voor-vrijgave-van-meer-epstein-documenten-the-wall-street-journal-eist-1-miljoen-dollar-van-trump-na-gewonnen-rechtszaak-over-epstein~b13cc951/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump a demandé à un don pour sa salle de bal au patron de Nvidia",
+        "url": "https://www.dhnet.be/actu/monde/2026/12/02/donald-trump-a-demande-a-un-don-pour-sa-salle-de-bal-au-patron-de-nvidia-YN6IMW3QLBACHPFNSTSFI46CJY/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "L’administration Trump a-t-elle sollicité un don de Nvidia avant d’autoriser ses ventes en Chine?",
+        "url": "https://www.7sur7.be/monde/ladministration-trump-a-t-elle-sollicite-un-don-de-nvidia-avant-dautoriser-ses-ventes-en-chine~aca03da5/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "Meesterbelegger Warren Buffett overleden | Toch weer doorbraak in regeringscrisis? | 'Trump stopt' en 'Yamal doet IPO': Saxo's zotte voorspellingen - De Tijd",
+        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNRWFqVGdBX1M3elRnY3MyQjhZQ2hRdWFFYV8xVzBvYUR5UjZyUnVhVkllV1dqV2haMzYzZVNWMzNSSXRrTTJxc2hCcktrRXlDYm1xVndzVmtkMGtiM3VabjAtXzN6ODExY1BVdGV4S2JNMXVVckVWV0UtYXBMY2NyOGNqTG5TczYyS0hqS21mR1NNNXVZU0VSb2xleWttZ0FQNDVBZl9vWElWRnk4MHY1TnI3QWxJTVg5MzdaY1JCQVBTMEJ4VnJidktIcjRwelpsdkplVXM2dDMxU0dXTWdoU0Z6NjJFQ3AwT1oySDNSaHpNb094ZnRleW91RUd3cFdzeVBoYmE2N2ZmZWFDTUFmQWFKaw?oc=5",
+        "source": "detijd_g",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump a-t-il fait chanter le patron de Nvidia... pour financer sa salle de bal ? Une révélation de Jensen Hang sème le doute - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdWQwNmxveHlIUXhDSzVjSUc3QVBXenFVaWFRTmNmREx6MjNlLVRhZFlIWElQUUNlNE9uRU16UnZoVG50ZDduMFZLQUQ5S2xNclhmVG1YQlJWaC1vb0wwSlpBbV80cVRuQkdPOE5la3IzT3dKaHJDNWJFMTA4dHlVYXFVSC1jYW9odzNBNFNxeEdNVlBQNVpaVWVFRGdBZUdYVnpkajJOYmk1S1RRQUJQdTRNSjF5WGxKMWQ5ZTNJRVpEeUFvVTZtNE9yOFRwZmVmSDlVQ2RYZW55ajE1NmY1NUJwaTU?oc=5",
+        "source": "rtl_g",
+        "name_only": true
+      }
+    ],
+    "comparisons": {
+      "trump": 6,
+      "putin": 1,
+      "macron": 0,
+      "netanyahu": 2,
+      "zelensky": 0,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 0,
+      "bouchez": 0,
+      "magnette": 1,
+      "prevot": 0,
+      "rousseau": 1,
+      "francken": 0,
+      "crevits": 1,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "wide_comparisons": {
+      "trump": 6,
+      "putin": 2,
+      "macron": 0,
+      "netanyahu": 2,
+      "zelensky": 0,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 2,
+      "bouchez": 0,
+      "magnette": 2,
+      "prevot": 0,
+      "rousseau": 1,
+      "francken": 0,
+      "crevits": 1,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "themes": {
+      "war": 14,
+      "crime": 14,
+      "eu": 13,
+      "politics": 15,
+      "be_gov": 9,
+      "culture": 11,
+      "tech": 6,
+      "economy": 13,
+      "sports": 20,
+      "health": 1,
+      "climate": 4,
+      "migration": 0,
+      "education": 3,
+      "weather": 12
+    },
+    "wide_themes": {
+      "war": 22,
+      "crime": 19,
+      "eu": 23,
+      "politics": 21,
+      "be_gov": 14,
+      "culture": 13,
+      "tech": 8,
+      "economy": 16,
+      "sports": 34,
+      "health": 2,
+      "climate": 5,
+      "migration": 0,
+      "education": 6,
+      "weather": 16
+    }
   }
 ]
