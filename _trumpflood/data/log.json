@@ -143796,5 +143796,502 @@
       "education": 6,
       "weather": 16
     }
+  },
+  {
+    "date": "2026-12-03",
+    "generated_at": "2026-12-03T13:50:57+01:00",
+    "last_checked_at": "2026-12-03T13:50:57+01:00",
+    "total_articles": 641,
+    "trump_articles": 5,
+    "percentage": 0.8,
+    "core_percentage": 0.8,
+    "core_percentage_name": 0.8,
+    "trump_articles_expanded": 5,
+    "core_percentage_expanded": 0.8,
+    "indirect_references": 0,
+    "wide_total_articles": 909,
+    "wide_trump_articles": 11,
+    "wide_percentage": 1.2,
+    "wide_trump_articles_expanded": 11,
+    "wide_percentage_expanded": 1.2,
+    "macro_percentage": 2.0,
+    "qualifying_outlets": 28,
+    "core_outlets_total": 19,
+    "core_outlets_active": 17,
+    "active_core_fraction": 0.895,
+    "cross_outlet_dup_headlines": 42,
+    "cross_outlet_dup_groups": 21,
+    "cross_outlet_dup_rate": 6.6,
+    "zone": "dry",
+    "label": "The zone is dry",
+    "narrative": "Below a normal president's ordinary day.",
+    "rank": 3,
+    "n_people": 17,
+    "dominance": 0.31,
+    "breadth": 0.24,
+    "deviation": 0.48,
+    "smoothed_pct": 1.31,
+    "assessment_method": "composite",
+    "thresholds_version": "natural-breakpoints-2026-07-11",
+    "pattern_version": "s-genitive-2026-07-11",
+    "theme_rank": 13,
+    "n_themes": 15,
+    "sources": {
+      "google_nl": {
+        "fetched": 34,
+        "today": 29,
+        "kept": 29,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr": {
+        "fetched": 34,
+        "today": 25,
+        "kept": 25,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_politics": {
+        "fetched": 56,
+        "today": 19,
+        "kept": 18,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 11.11
+      },
+      "google_nl_world": {
+        "fetched": 70,
+        "today": 14,
+        "kept": 11,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 18.18
+      },
+      "google_nl_business": {
+        "fetched": 70,
+        "today": 38,
+        "kept": 32,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_tech": {
+        "fetched": 52,
+        "today": 17,
+        "kept": 15,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_sport": {
+        "fetched": 70,
+        "today": 32,
+        "kept": 29,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_politics": {
+        "fetched": 32,
+        "today": 7,
+        "kept": 7,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_world": {
+        "fetched": 70,
+        "today": 12,
+        "kept": 8,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_business": {
+        "fetched": 70,
+        "today": 15,
+        "kept": 11,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 9.09
+      },
+      "vrt": {
+        "fetched": 50,
+        "today": 41,
+        "kept": 41,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "standaard": {
+        "fetched": 100,
+        "today": 69,
+        "kept": 49,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "hln": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 30,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "demorgen": {
+        "fetched": 27,
+        "today": 19,
+        "kept": 19,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 5.26
+      },
+      "nieuwsblad": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.0
+      },
+      "gva": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.0
+      },
+      "hbvl": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 4.0
+      },
+      "knack": {
+        "fetched": 89,
+        "today": 26,
+        "kept": 25,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sporza": {
+        "fetched": 20,
+        "today": 14,
+        "kept": 14,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bruzz": {
+        "fetched": 100,
+        "today": 19,
+        "kept": 19,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtbf": {
+        "fetched": 20,
+        "today": 16,
+        "kept": 16,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lalibre": {
+        "fetched": 100,
+        "today": 47,
+        "kept": 47,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lecho": {
+        "fetched": 100,
+        "today": 58,
+        "kept": 58,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "dhnet": {
+        "fetched": 100,
+        "today": 100,
+        "kept": 100,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "septsursept": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 30,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 3.33
+      },
+      "bx1": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "detijd_g": {
+        "fetched": 100,
+        "today": 19,
+        "kept": 15,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lesoir_g": {
+        "fetched": 100,
+        "today": 45,
+        "kept": 42,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sudinfo_g": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "lavenir_g": {
+        "fetched": 100,
+        "today": 40,
+        "kept": 40,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtl_g": {
+        "fetched": 98,
+        "today": 15,
+        "kept": 13,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "trends_g": {
+        "fetched": 62,
+        "today": 16,
+        "kept": 4,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "tendances_g": {
+        "fetched": 80,
+        "today": 18,
+        "kept": 12,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      }
+    },
+    "core_sources": [
+      "demorgen",
+      "detijd_g",
+      "dhnet",
+      "hbvl",
+      "hln",
+      "knack",
+      "lalibre",
+      "lavenir_g",
+      "lecho",
+      "lesoir_g",
+      "nieuwsblad",
+      "rtbf",
+      "rtl_g",
+      "septsursept",
+      "standaard",
+      "sudinfo_g",
+      "tendances_g",
+      "trends_g",
+      "vrt"
+    ],
+    "matches": [
+      {
+        "title": "Dieseldeal tussen Trump en Poetin lijkt volledig mislukt: ook laatste schip maakt weer rechtsomkeer",
+        "url": "https://www.demorgen.be/oorlog-in-oekraine/dieseldeal-tussen-trump-en-poetin-lijkt-volledig-mislukt-ook-laatste-schip-maakt-weer-rechtsomkeer~bac555c7/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Dieseldeal tussen Trump en Poetin draait uit op een sisser: geen enkel schip met Russische olie bereikte VS",
+        "url": "https://www.nieuwsblad.be/buitenland/dieseldeal-tussen-trump-en-poetin-draait-uit-op-een-sisser-geen-enkel-schip-met-russische-olie-bereikte-vs/165472168.html",
+        "source": "nieuwsblad",
+        "name_only": true
+      },
+      {
+        "title": "Dieseldeal tussen Trump en Poetin draait uit op een sisser: geen enkel schip met Russische olie bereikte VS",
+        "url": "https://www.hbvl.be/buitenland/dieseldeal-tussen-trump-en-poetin-draait-uit-op-een-sisser-geen-enkel-schip-met-russische-olie-bereikte-vs/165486672.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "LIVE VS. “Trump vraagt medewerkers naar mogelijke vervanger voor defensieminister Hegseth”",
+        "url": "https://www.hbvl.be/buitenland/live-vs.-trump-vraagt-medewerkers-naar-mogelijke-vervanger-voor-defensieminister-hegseth/151623011.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "Le plan de Trump de faire baisser les prix avec du carburant russe échoue: le navire fait demi-tour",
+        "url": "https://www.7sur7.be/tech/le-plan-de-trump-de-faire-baisser-les-prix-avec-du-carburant-russe-echoue-le-navire-fait-demi-tour~ada4afba/",
+        "source": "septsursept",
+        "name_only": true
+      }
+    ],
+    "wide_matches": [
+      {
+        "title": "Executie Fort Hood-schutter gaat toch door, regering-Trump wint hoger beroep - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONkV5bWN5RERFTm5qUnFWVGdGTkRBb3BCRVBOSktWdHZLN1EyRWpzRjVCdWhEVTVSakp2WXVrTE4zVzBUdUlRVVZBdVZsUEVTbjBVeHN6NEhacUEtdWpfbHZnOWJ0dnc1Sk1NZGFxZVBSTVdVLTNaRHZfQk91Mzc1QVBBd2luemNwQXpkRkJOVjhFV3dlUnk3TjRUYU1LVXhvdlZ5czI0dHhaVUI2SWR4aVM2NExYYkdHUlc5eHZ3VVV2amZrcVBfWW1FcU8?oc=5",
+        "source": "google_nl_politics",
+        "name_only": true
+      },
+      {
+        "title": "Plan van Trump mislukt: ook laatste schip met Russische diesel voor VS maakt rechtsomkeer - HLN",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcTQ3Y0NqSDV3NzFjZzI1aTFCZFBSUVVLakpZSFlXN3VYb0ZfWWFlZW5oQUNwYWVhQm1JYjVJY2FTT3M3TTFDcWVuSzdTUFg0MVZXWlFMczk2Y0Q2X25vSTRUV25ZdGRENkhkMTNiN01udXU1RlhtTzlqS0xWSUZBYkhybGlyUE8zT2t3U2hDTzJvZ3l4MW93STZQRWZhdU1CeE95ekxfcUhsZXlTSFFpYXNrWGZ6TDZuRmhfNGpMeUIwendKalBB?oc=5",
+        "source": "google_nl_politics",
+        "name_only": true
+      },
+      {
+        "title": "Kan Pete Hegseth nog langer aanblijven als minister van Defensie? “Donald Trump is op zoek naar mogelijke vervangers” - HLN",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQWJLdEF5aHJqaF9jcW16QU1QdDZVd3JUOEZvMERsaWtYR1ZXcDhieXVweTRCVmpaRC1oR2ZkX2pmdmRiMWotZFNsMnduZ0tXWjVvLTd5S0UtWFpLczFBcXpGRW12Rnl0dVVPQzk2LWViSlZiQ2lXQml6ajRCUTdwa2JBZlNxNGhVdTZ0NzJvSDhacS1ndVlfelFQcWVMalhRXzlrUHp2aThCUUNDREdIaVJzNGphdFNzNkx0SUhMRkxhb1hrMTRZQ1FTcmhycFd1cm5LNE5qbVBOOTZ3WHhUNkJfTElmQXFEY2c?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "Dieseldeal tussen Trump en Poetin lijkt volledig mislukt: ook laatste schip maakt weer rechtsomkeer - De Morgen",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSU45bkFFQUZTN0pXWHM0UDJ0b0tTNHRCS3RpT0RvbmZ3WEFuV2p4VjVMMTdNanpWNWlGVzdCSjJIWmtDTDh1bEtjNE9XZnA5bkZZcUdpbkd5b0p3U2o2ckpwRTRCZ1l6a19rdGZFQUE4eE9YaW9tNWF5YjI2VU1jZWxvcnIwYU05bTEtWFhNSEV1NklPLXQzdkUzcmwzbGxEZ1oyTHdPWGVIaF9lNnVlR1M1aXVoWC01bWZzZlJwalpCRnVTcFN0RUQyX2ZCOWFXR0tLc1NCVUp6ZzFwbUFRczE1M3N5dw?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "Le plan de Trump de faire baisser les prix avec du carburant russe échoue: le navire fait demi-tour - 7sur7.be",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVk9STGdUczJhZko0MnA5NDlfZWF2NUhabndqQUZVY2xYdnhJaWZCcV9ZeERCUzZmaDFxdTc1N3NKNmdxYXg5clE4NEZZWnBGZnVoUE9GZElEc1RKQ1NSejg4bkx5RXl1R2tVUXZPZ05SNHBFNVQ4SEFxQVVDS1BxWnlsTEpjOHZ6SlAza0daTXpEZW5ITXExUUpVaG91LWRBQmN6OTQ5U3JRUEpnNUZtbGpMMXNMY0ZIT3dTT0xoUHlQTXVMazV6Z0Q5VHl2ams?oc=5",
+        "source": "google_fr_business",
+        "name_only": true
+      },
+      {
+        "title": "Dieseldeal tussen Trump en Poetin lijkt volledig mislukt: ook laatste schip maakt weer rechtsomkeer",
+        "url": "https://www.demorgen.be/oorlog-in-oekraine/dieseldeal-tussen-trump-en-poetin-lijkt-volledig-mislukt-ook-laatste-schip-maakt-weer-rechtsomkeer~bac555c7/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Dieseldeal tussen Trump en Poetin draait uit op een sisser: geen enkel schip met Russische olie bereikte VS",
+        "url": "https://www.nieuwsblad.be/buitenland/dieseldeal-tussen-trump-en-poetin-draait-uit-op-een-sisser-geen-enkel-schip-met-russische-olie-bereikte-vs/165472168.html",
+        "source": "nieuwsblad",
+        "name_only": true
+      },
+      {
+        "title": "Dieseldeal tussen Trump en Poetin draait uit op een sisser: geen enkel schip met Russische olie bereikte VS",
+        "url": "https://www.gva.be/buitenland/dieseldeal-tussen-trump-en-poetin-draait-uit-op-een-sisser-geen-enkel-schip-met-russische-olie-bereikte-vs/165485635.html",
+        "source": "gva",
+        "name_only": true
+      },
+      {
+        "title": "Dieseldeal tussen Trump en Poetin draait uit op een sisser: geen enkel schip met Russische olie bereikte VS",
+        "url": "https://www.hbvl.be/buitenland/dieseldeal-tussen-trump-en-poetin-draait-uit-op-een-sisser-geen-enkel-schip-met-russische-olie-bereikte-vs/165486672.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "LIVE VS. “Trump vraagt medewerkers naar mogelijke vervanger voor defensieminister Hegseth”",
+        "url": "https://www.hbvl.be/buitenland/live-vs.-trump-vraagt-medewerkers-naar-mogelijke-vervanger-voor-defensieminister-hegseth/151623011.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "Le plan de Trump de faire baisser les prix avec du carburant russe échoue: le navire fait demi-tour",
+        "url": "https://www.7sur7.be/tech/le-plan-de-trump-de-faire-baisser-les-prix-avec-du-carburant-russe-echoue-le-navire-fait-demi-tour~ada4afba/",
+        "source": "septsursept",
+        "name_only": true
+      }
+    ],
+    "comparisons": {
+      "trump": 5,
+      "putin": 6,
+      "macron": 0,
+      "netanyahu": 0,
+      "zelensky": 0,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 7,
+      "bouchez": 2,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 1,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "wide_comparisons": {
+      "trump": 11,
+      "putin": 9,
+      "macron": 0,
+      "netanyahu": 0,
+      "zelensky": 0,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 15,
+      "bouchez": 2,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 4,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "themes": {
+      "war": 24,
+      "crime": 28,
+      "eu": 43,
+      "politics": 17,
+      "be_gov": 21,
+      "culture": 23,
+      "tech": 17,
+      "economy": 17,
+      "sports": 29,
+      "health": 7,
+      "climate": 5,
+      "migration": 3,
+      "education": 9,
+      "weather": 7
+    },
+    "wide_themes": {
+      "war": 34,
+      "crime": 37,
+      "eu": 57,
+      "politics": 34,
+      "be_gov": 36,
+      "culture": 31,
+      "tech": 26,
+      "economy": 28,
+      "sports": 44,
+      "health": 9,
+      "climate": 11,
+      "migration": 3,
+      "education": 12,
+      "weather": 14
+    }
   }
 ]
