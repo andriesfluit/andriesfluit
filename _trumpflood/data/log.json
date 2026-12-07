@@ -146030,5 +146030,526 @@
       "education": 3,
       "weather": 17
     }
+  },
+  {
+    "date": "2026-12-07",
+    "generated_at": "2026-12-07T15:09:24+01:00",
+    "last_checked_at": "2026-12-07T15:09:24+01:00",
+    "total_articles": 822,
+    "trump_articles": 6,
+    "percentage": 0.7,
+    "core_percentage": 0.7,
+    "core_percentage_name": 0.7,
+    "trump_articles_expanded": 7,
+    "core_percentage_expanded": 0.9,
+    "indirect_references": 1,
+    "wide_total_articles": 1092,
+    "wide_trump_articles": 11,
+    "wide_percentage": 1.0,
+    "wide_trump_articles_expanded": 13,
+    "wide_percentage_expanded": 1.2,
+    "macro_percentage": 1.1,
+    "qualifying_outlets": 30,
+    "core_outlets_total": 19,
+    "core_outlets_active": 18,
+    "active_core_fraction": 0.947,
+    "cross_outlet_dup_headlines": 47,
+    "cross_outlet_dup_groups": 23,
+    "cross_outlet_dup_rate": 5.7,
+    "zone": "dry",
+    "label": "The zone is dry",
+    "narrative": "Below a normal president's ordinary day.",
+    "rank": 3,
+    "n_people": 17,
+    "dominance": 0.19,
+    "breadth": 0.28,
+    "deviation": 0.45,
+    "smoothed_pct": 1.37,
+    "assessment_method": "composite",
+    "thresholds_version": "natural-breakpoints-2026-07-11",
+    "pattern_version": "s-genitive-2026-07-11",
+    "theme_rank": 12,
+    "n_themes": 15,
+    "sources": {
+      "google_nl": {
+        "fetched": 33,
+        "today": 29,
+        "kept": 29,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr": {
+        "fetched": 34,
+        "today": 25,
+        "kept": 25,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 4.0
+      },
+      "google_nl_politics": {
+        "fetched": 31,
+        "today": 9,
+        "kept": 9,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_world": {
+        "fetched": 70,
+        "today": 19,
+        "kept": 16,
+        "trump": 1,
+        "trump_expanded": 2,
+        "share": 6.25
+      },
+      "google_nl_business": {
+        "fetched": 70,
+        "today": 33,
+        "kept": 30,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 3.33
+      },
+      "google_nl_tech": {
+        "fetched": 56,
+        "today": 15,
+        "kept": 13,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_sport": {
+        "fetched": 70,
+        "today": 26,
+        "kept": 23,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_politics": {
+        "fetched": 23,
+        "today": 10,
+        "kept": 10,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_world": {
+        "fetched": 70,
+        "today": 18,
+        "kept": 16,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 6.25
+      },
+      "google_fr_business": {
+        "fetched": 70,
+        "today": 23,
+        "kept": 20,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "vrt": {
+        "fetched": 50,
+        "today": 45,
+        "kept": 45,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "standaard": {
+        "fetched": 100,
+        "today": 77,
+        "kept": 39,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "hln": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 30,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "demorgen": {
+        "fetched": 26,
+        "today": 20,
+        "kept": 20,
+        "trump": 0,
+        "trump_expanded": 1,
+        "share": 0.0
+      },
+      "nieuwsblad": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.0
+      },
+      "gva": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.0
+      },
+      "hbvl": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.0
+      },
+      "knack": {
+        "fetched": 100,
+        "today": 51,
+        "kept": 51,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sporza": {
+        "fetched": 20,
+        "today": 16,
+        "kept": 16,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bruzz": {
+        "fetched": 100,
+        "today": 13,
+        "kept": 13,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtbf": {
+        "fetched": 20,
+        "today": 19,
+        "kept": 19,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lalibre": {
+        "fetched": 100,
+        "today": 58,
+        "kept": 58,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 3.45
+      },
+      "lecho": {
+        "fetched": 100,
+        "today": 67,
+        "kept": 66,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 1.52
+      },
+      "dhnet": {
+        "fetched": 100,
+        "today": 97,
+        "kept": 97,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 1.03
+      },
+      "septsursept": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 30,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bx1": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "detijd_g": {
+        "fetched": 100,
+        "today": 83,
+        "kept": 77,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lesoir_g": {
+        "fetched": 100,
+        "today": 65,
+        "kept": 58,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sudinfo_g": {
+        "fetched": 100,
+        "today": 43,
+        "kept": 40,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lavenir_g": {
+        "fetched": 100,
+        "today": 34,
+        "kept": 34,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtl_g": {
+        "fetched": 100,
+        "today": 42,
+        "kept": 37,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "trends_g": {
+        "fetched": 51,
+        "today": 24,
+        "kept": 4,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "tendances_g": {
+        "fetched": 100,
+        "today": 32,
+        "kept": 17,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      }
+    },
+    "core_sources": [
+      "demorgen",
+      "detijd_g",
+      "dhnet",
+      "hbvl",
+      "hln",
+      "knack",
+      "lalibre",
+      "lavenir_g",
+      "lecho",
+      "lesoir_g",
+      "nieuwsblad",
+      "rtbf",
+      "rtl_g",
+      "septsursept",
+      "standaard",
+      "sudinfo_g",
+      "tendances_g",
+      "trends_g",
+      "vrt"
+    ],
+    "matches": [
+      {
+        "title": "‘Er is nu toch één deel van het Witte Huis dat beseft wat de Russen doen’: verandert de Amerikaanse houding tegenover Vladimir Poetin?",
+        "url": "https://www.demorgen.be/nieuws/er-is-nu-toch-een-deel-van-het-witte-huis-dat-beseft-wat-de-russen-doen-verandert-de-amerikaanse-houding-tegenover-vladimir-poetin~b890ef03/",
+        "source": "demorgen",
+        "name_only": false
+      },
+      {
+        "title": "Regering-Trump sluist miljoenen uit Tiktok-schikking en andere rechtszaken heimelijk door naar bouwprojecten in Washington D.C.",
+        "url": "https://www.nieuwsblad.be/buitenland/regering-trump-sluist-miljoenen-uit-tiktok-schikking-en-andere-rechtszaken-heimelijk-door-naar-bouwprojecten-in-washington-d.c./165650545.html",
+        "source": "nieuwsblad",
+        "name_only": true
+      },
+      {
+        "title": "Regering-Trump sluist miljoenen uit Tiktok-schikking en andere rechtszaken heimelijk door naar bouwprojecten in Washington D.C.",
+        "url": "https://www.hbvl.be/buitenland/regering-trump-sluist-miljoenen-uit-tiktok-schikking-en-andere-rechtszaken-heimelijk-door-naar-bouwprojecten-in-washington-d.c./165663992.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "300 millions de dollars de TikTok pour rénover la Maison-Blanche ? Un nouveau financement controversé pour Donald Trump",
+        "url": "https://www.lalibre.be/economie/entreprises-startup/2026/12/07/le-geant-tiktok-finance-t-il-la-salle-de-bal-de-trump-300-millions-de-dollars-au-coeur-dun-arrangement-tenu-secret-QSR7LCCYLZE27PIGE6N5WVIY5M/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Une remarque de Zelensky sur Trump et Poutine ne passe pas dans le camp républicain: \"Un manque de respect incroyable\"",
+        "url": "https://www.lalibre.be/international/europe/guerre-ukraine-russie/2026/12/07/une-remarque-de-zelensky-sur-trump-et-poutine-ne-passe-pas-dans-le-camp-republicain-un-manque-de-respect-incroyable-AKJVU5PHLZEDFOJ5HDFEX47BBA/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Revue de presse | Le krach crypto de Trump - L'Echo",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMXhZMXhLLU5ROEl2eTVCNWJLOFk2ZTFNUkY5SWhidzJNdU9qWXBTRHBrRUU2dGxRc1RBMW5BWmc2bkN3YTBKS3Z0YWJwaW5hTmRnSG1YcUFZLXg2QjVRVjVGZ1JXUnhTclp4R2IzUVlWWDV6Nlp0QldGVDBzemJzLWI0MDFMV01mY01XdGlaSDU5N0JPckctb3dpeTQ?oc=5",
+        "source": "lecho",
+        "name_only": true
+      },
+      {
+        "title": "Une remarque de Zelensky sur Trump et Poutine ne passe pas dans le camp républicain: \"Un manque de respect incroyable\"",
+        "url": "https://www.dhnet.be/actu/monde/2026/12/07/une-remarque-de-zelensky-sur-trump-et-poutine-ne-passe-pas-dans-le-camp-republicain-un-manque-de-respect-incroyable-DZ73QSJPM5AABGQJR6BISQNT4E/",
+        "source": "dhnet",
+        "name_only": true
+      }
+    ],
+    "wide_matches": [
+      {
+        "title": "Une remarque de Zelensky sur Trump et Poutine ne passe pas dans le camp républicain: \"Un manque de respect incroyable\" - La Libre.be",
+        "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPNV9DQ3k1dkVVOURrZFJpNkxDdWRzc21YaFN2UFlTZkg2MVJaRjhzU1FjSk9pTk0tbE9kNGRkaE9Nenc0OEpILW4xNk1NTEk2QXpkNmp5dF9NX0doY0J0blpYVEdUamhCdERwTTJLc3ZDeVc3QzdIUmIzQTlxZ3pNRXFJNEdMeGJMMkpNT1B5dVEtR2JVSzlpRVlpdXlhbzNTa1hNYTZSS3I0dFRGNjV6ZVFFczFYeVQ5eS1tV21SRGpaME9oSDBpYXI2SDJSbF9HODllallFdUVkUU9hY1BjakprNUFySl9xTjF4QWJ1QU4zeHgta3hudWx4bkZCY2NJMGI1NmU1MVZ6RWs1Zk1SRTk2ZC1wd2E2Y1RKWjZkYUtFTjdlejFmeGdYUWo1VXpmV1N2YW9QYVBVVzcyemFzSTV3?oc=5",
+        "source": "google_fr",
+        "name_only": true
+      },
+      {
+        "title": "Hij blijft maar bouwen in Washington: Trump stelt opnieuw een groot project voor, dit keer een promenade tussen Lincoln Memorial en de Potomac-rivier - HLN",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxONG1qc1NlRklBTXkxVW1kVEJ2elBWUUdET015YXA1WC1VQldWUDZIZ2hxTWF5YTFjU0VHNjZQSkF0NkxaQU9BVk5OWFM1cWRSTU9aazlzeVk2NWotdmM2YXB3cndrcnZvY29xNFRvb09HM3luNnJOYjRxQ1FMTEdWRGN6cU5qN0dNZl94a3g1QlgtV2RYMVcybUVGM0dwX3hDd0VuVUtmTUtzbTBHUXR6ZElhUVNNN29BTXFDNjFGbGNyVFgwa2xHamtZdl9lbkZQSkxuRzhXU0FiTktRSDNnRE1HcVppM0VITXNWVEdKMzJGNy1VSkthbldPOHl3NjJ2ZWF1SE5hcEpJYUNLWHpNNThtdndjUQ?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "‘Er is nu toch één deel van het Witte Huis dat beseft wat de Russen doen’: verandert de Amerikaanse houding tegenover Vladimir Poetin? - De Morgen",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxONEtuWVZEb2h4TTZ0c3JsNENncGpqN3h2bkYxUVk1WW02NG4waXNlNnNFbXItMXhfTkQteWVGaEV6Q0JMQXI5aThXakNHSDcyNkFQVlRLUmllZ2ZHcUstc1QzRjRjcUlzVmMtYllyVFB6dWRQUFo2TUZrQ3ZaUzlHOXlFOGJveFVocHJ0aDd0cEpVbmlHZmFPNlBHT1FSRjktN0NnYTcwRW1UWU54ZV9tNmhEcXQ4VWNqSzNQRUVwUkR4MG9hcTBNOUgxLTZUZlhDeWVYaDAyM0stSU1SN0VsZmRiR05hU19oYWFoZTdGUXgxWVI2R1BRVnBvNzRLcll3?oc=5",
+        "source": "google_nl_world",
+        "name_only": false
+      },
+      {
+        "title": "Regering-Trump sluist miljoenen uit Tiktok-schikking en andere rechtszaken heimelijk door naar bouwprojecten in Washington D.C. - Nieuwsblad",
+        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOQzZ5OGR1VmFqVGs3MFNtWTByTERmTXoyWnViWXZDTk00RTV4Mm9qUmdOWUZIajJaMFJzSkEwci1TRGNfMWtrWmk2RXhSdU50amVkZW91anZ5a1pjM3BVVGFKbDFLWlZIaUpuSTZjckFUM1lGRE93TE9LbnhBTmR3aHlRTFJDb05PemNOWHI4MmhYcV9TX29Fb2RnNEFubFQ0U0ZNcmN0di1hSkYwanZVLWtXaGRQQXJzUEYxMUJ6U2lWdDRod2pORWI3bDFqS1FNdjQ0amg2RU51UDNyWEhCVmYzdDd1RUtEYURWQkJ3TTYyWXh3eF9VbmRJQ0o0VHdEZjA5QlQ1OGFhb00?oc=5",
+        "source": "google_nl_business",
+        "name_only": true
+      },
+      {
+        "title": "Une remarque de Zelensky sur Trump et Poutine ne passe pas dans le camp républicain: \"Un manque de respect incroyable\" - DHnet",
+        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPOFZzdFNZQ3J2VVJLR0RyTDM2SHVyWmFpNlV0alFZVVIxVmtJZk9DQ3RqU1dWU2hYSGRnYm05R1IwMTlFWkJ1N0p4SklhTm9PMUI0YlVkbnA4Mk5qSXA4b1ladkpONVJUZlFXdVg0SVJoa3FFX2FEZVU2bGx4ODZrVExpZjJuUVg3THhqdzZhdW5IZk9zZVBIdTdQUVdTNWtfeUpMUXZ2ckRmVHprOEt1aUk0NDVZdkpXODA5WUNUdDNHMHdKdk91RlFKQWlIRUlURTF6S2tsWUNwbU5KX1drWHZxM0I4UWJmY08wRFJqUkJGUzhFUDI5WkdpYVEway02QkRNR0VYN28yS2toTGVxVjUxWHg?oc=5",
+        "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "‘Er is nu toch één deel van het Witte Huis dat beseft wat de Russen doen’: verandert de Amerikaanse houding tegenover Vladimir Poetin?",
+        "url": "https://www.demorgen.be/nieuws/er-is-nu-toch-een-deel-van-het-witte-huis-dat-beseft-wat-de-russen-doen-verandert-de-amerikaanse-houding-tegenover-vladimir-poetin~b890ef03/",
+        "source": "demorgen",
+        "name_only": false
+      },
+      {
+        "title": "Regering-Trump sluist miljoenen uit Tiktok-schikking en andere rechtszaken heimelijk door naar bouwprojecten in Washington D.C.",
+        "url": "https://www.nieuwsblad.be/buitenland/regering-trump-sluist-miljoenen-uit-tiktok-schikking-en-andere-rechtszaken-heimelijk-door-naar-bouwprojecten-in-washington-d.c./165650545.html",
+        "source": "nieuwsblad",
+        "name_only": true
+      },
+      {
+        "title": "Regering-Trump sluist miljoenen uit Tiktok-schikking en andere rechtszaken heimelijk door naar bouwprojecten in Washington D.C.",
+        "url": "https://www.gva.be/buitenland/regering-trump-sluist-miljoenen-uit-tiktok-schikking-en-andere-rechtszaken-heimelijk-door-naar-bouwprojecten-in-washington-d.c./165661860.html",
+        "source": "gva",
+        "name_only": true
+      },
+      {
+        "title": "Regering-Trump sluist miljoenen uit Tiktok-schikking en andere rechtszaken heimelijk door naar bouwprojecten in Washington D.C.",
+        "url": "https://www.hbvl.be/buitenland/regering-trump-sluist-miljoenen-uit-tiktok-schikking-en-andere-rechtszaken-heimelijk-door-naar-bouwprojecten-in-washington-d.c./165663992.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "300 millions de dollars de TikTok pour rénover la Maison-Blanche ? Un nouveau financement controversé pour Donald Trump",
+        "url": "https://www.lalibre.be/economie/entreprises-startup/2026/12/07/le-geant-tiktok-finance-t-il-la-salle-de-bal-de-trump-300-millions-de-dollars-au-coeur-dun-arrangement-tenu-secret-QSR7LCCYLZE27PIGE6N5WVIY5M/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Une remarque de Zelensky sur Trump et Poutine ne passe pas dans le camp républicain: \"Un manque de respect incroyable\"",
+        "url": "https://www.lalibre.be/international/europe/guerre-ukraine-russie/2026/12/07/une-remarque-de-zelensky-sur-trump-et-poutine-ne-passe-pas-dans-le-camp-republicain-un-manque-de-respect-incroyable-AKJVU5PHLZEDFOJ5HDFEX47BBA/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Revue de presse | Le krach crypto de Trump - L'Echo",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMXhZMXhLLU5ROEl2eTVCNWJLOFk2ZTFNUkY5SWhidzJNdU9qWXBTRHBrRUU2dGxRc1RBMW5BWmc2bkN3YTBKS3Z0YWJwaW5hTmRnSG1YcUFZLXg2QjVRVjVGZ1JXUnhTclp4R2IzUVlWWDV6Nlp0QldGVDBzemJzLWI0MDFMV01mY01XdGlaSDU5N0JPckctb3dpeTQ?oc=5",
+        "source": "lecho",
+        "name_only": true
+      },
+      {
+        "title": "Une remarque de Zelensky sur Trump et Poutine ne passe pas dans le camp républicain: \"Un manque de respect incroyable\"",
+        "url": "https://www.dhnet.be/actu/monde/2026/12/07/une-remarque-de-zelensky-sur-trump-et-poutine-ne-passe-pas-dans-le-camp-republicain-un-manque-de-respect-incroyable-DZ73QSJPM5AABGQJR6BISQNT4E/",
+        "source": "dhnet",
+        "name_only": true
+      }
+    ],
+    "comparisons": {
+      "trump": 6,
+      "putin": 3,
+      "macron": 1,
+      "netanyahu": 2,
+      "zelensky": 8,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 9,
+      "bouchez": 5,
+      "magnette": 0,
+      "prevot": 1,
+      "rousseau": 1,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 2
+    },
+    "wide_comparisons": {
+      "trump": 11,
+      "putin": 6,
+      "macron": 1,
+      "netanyahu": 3,
+      "zelensky": 13,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 13,
+      "bouchez": 7,
+      "magnette": 0,
+      "prevot": 2,
+      "rousseau": 1,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 3
+    },
+    "themes": {
+      "war": 32,
+      "crime": 34,
+      "eu": 35,
+      "politics": 31,
+      "be_gov": 28,
+      "culture": 20,
+      "tech": 14,
+      "economy": 22,
+      "sports": 48,
+      "health": 12,
+      "climate": 3,
+      "migration": 1,
+      "education": 5,
+      "weather": 14
+    },
+    "wide_themes": {
+      "war": 45,
+      "crime": 44,
+      "eu": 43,
+      "politics": 48,
+      "be_gov": 39,
+      "culture": 26,
+      "tech": 23,
+      "economy": 28,
+      "sports": 81,
+      "health": 15,
+      "climate": 3,
+      "migration": 1,
+      "education": 8,
+      "weather": 18
+    }
   }
 ]
