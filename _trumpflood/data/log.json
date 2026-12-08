@@ -146554,243 +146554,243 @@
   },
   {
     "date": "2026-12-08",
-    "generated_at": "2026-12-08T06:23:53+01:00",
-    "last_checked_at": "2026-12-08T06:23:53+01:00",
-    "total_articles": 223,
-    "trump_articles": 0,
-    "percentage": 0.0,
-    "core_percentage": 0.0,
-    "core_percentage_name": 0.0,
-    "trump_articles_expanded": 1,
-    "core_percentage_expanded": 0.4,
-    "indirect_references": 1,
-    "wide_total_articles": 287,
-    "wide_trump_articles": 1,
-    "wide_percentage": 0.3,
-    "wide_trump_articles_expanded": 3,
-    "wide_percentage_expanded": 1.0,
-    "macro_percentage": 0.0,
-    "qualifying_outlets": 8,
+    "generated_at": "2026-12-08T23:03:18+01:00",
+    "last_checked_at": "2026-12-08T23:03:18+01:00",
+    "total_articles": 922,
+    "trump_articles": 16,
+    "percentage": 1.7,
+    "core_percentage": 1.7,
+    "core_percentage_name": 1.7,
+    "trump_articles_expanded": 16,
+    "core_percentage_expanded": 1.7,
+    "indirect_references": 0,
+    "wide_total_articles": 1338,
+    "wide_trump_articles": 29,
+    "wide_percentage": 2.2,
+    "wide_trump_articles_expanded": 29,
+    "wide_percentage_expanded": 2.2,
+    "macro_percentage": 2.5,
+    "qualifying_outlets": 32,
     "core_outlets_total": 19,
-    "core_outlets_active": 12,
-    "active_core_fraction": 0.632,
-    "cross_outlet_dup_headlines": 30,
-    "cross_outlet_dup_groups": 15,
-    "cross_outlet_dup_rate": 13.5,
-    "zone": "dry",
-    "label": "The zone is dry",
-    "narrative": "Below a normal president's ordinary day.",
-    "rank": 7,
+    "core_outlets_active": 19,
+    "active_core_fraction": 1.0,
+    "cross_outlet_dup_headlines": 66,
+    "cross_outlet_dup_groups": 32,
+    "cross_outlet_dup_rate": 7.2,
+    "zone": "wet",
+    "label": "The zone is getting wet",
+    "narrative": "One of the day's top two figures.",
+    "rank": 1,
     "n_people": 17,
-    "dominance": 0.0,
-    "breadth": 0.0,
-    "deviation": 0.0,
-    "smoothed_pct": 1.17,
+    "dominance": 0.48,
+    "breadth": 0.47,
+    "deviation": 1.1,
+    "smoothed_pct": 1.41,
     "assessment_method": "composite",
     "thresholds_version": "natural-breakpoints-2026-07-11",
     "pattern_version": "s-genitive-2026-07-11",
-    "theme_rank": 13,
+    "theme_rank": 10,
     "n_themes": 15,
     "sources": {
       "google_nl": {
         "fetched": 34,
-        "today": 13,
-        "kept": 13,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "today": 34,
+        "kept": 34,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.94
       },
       "google_fr": {
         "fetched": 34,
-        "today": 2,
-        "kept": 2,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
-      },
-      "google_nl_politics": {
-        "fetched": 32,
-        "today": 3,
-        "kept": 2,
+        "today": 32,
+        "kept": 32,
         "trump": 1,
         "trump_expanded": 1,
-        "share": 50.0
+        "share": 3.12
+      },
+      "google_nl_politics": {
+        "fetched": 43,
+        "today": 27,
+        "kept": 27,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 7.41
       },
       "google_nl_world": {
         "fetched": 70,
-        "today": 4,
-        "kept": 4,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "today": 32,
+        "kept": 27,
+        "trump": 3,
+        "trump_expanded": 3,
+        "share": 11.11
       },
       "google_nl_business": {
         "fetched": 70,
-        "today": 5,
-        "kept": 3,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "today": 59,
+        "kept": 52,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 1.92
       },
       "google_nl_tech": {
-        "fetched": 52,
-        "today": 4,
-        "kept": 2,
+        "fetched": 49,
+        "today": 30,
+        "kept": 23,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "google_nl_sport": {
-        "fetched": 66,
-        "today": 5,
-        "kept": 3,
+        "fetched": 70,
+        "today": 47,
+        "kept": 43,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "google_fr_politics": {
-        "fetched": 24,
-        "today": 4,
-        "kept": 4,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "fetched": 33,
+        "today": 21,
+        "kept": 21,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 4.76
       },
       "google_fr_world": {
-        "fetched": 68,
-        "today": 0,
-        "kept": 0,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0
+        "fetched": 70,
+        "today": 29,
+        "kept": 25,
+        "trump": 3,
+        "trump_expanded": 3,
+        "share": 12.0
       },
       "google_fr_business": {
         "fetched": 70,
-        "today": 0,
-        "kept": 0,
+        "today": 36,
+        "kept": 32,
         "trump": 0,
         "trump_expanded": 0,
-        "share": 0
+        "share": 0.0
       },
       "vrt": {
         "fetched": 50,
-        "today": 4,
-        "kept": 4,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "today": 45,
+        "kept": 45,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 4.44
       },
       "standaard": {
         "fetched": 100,
-        "today": 64,
-        "kept": 39,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "today": 99,
+        "kept": 69,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 1.45
       },
       "hln": {
         "fetched": 30,
-        "today": 19,
-        "kept": 19,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "today": 30,
+        "kept": 30,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 6.67
       },
       "demorgen": {
-        "fetched": 27,
-        "today": 7,
-        "kept": 7,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "fetched": 29,
+        "today": 24,
+        "kept": 24,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 4.17
       },
       "nieuwsblad": {
         "fetched": 50,
-        "today": 42,
-        "kept": 42,
+        "today": 50,
+        "kept": 50,
         "trump": 0,
-        "trump_expanded": 1,
+        "trump_expanded": 0,
         "share": 0.0
       },
       "gva": {
         "fetched": 50,
-        "today": 30,
-        "kept": 30,
-        "trump": 0,
+        "today": 50,
+        "kept": 50,
+        "trump": 1,
         "trump_expanded": 1,
-        "share": 0.0
+        "share": 2.0
       },
       "hbvl": {
         "fetched": 50,
-        "today": 15,
-        "kept": 15,
+        "today": 50,
+        "kept": 50,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "knack": {
         "fetched": 100,
-        "today": 22,
-        "kept": 22,
+        "today": 53,
+        "kept": 52,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "sporza": {
         "fetched": 20,
-        "today": 1,
-        "kept": 1,
+        "today": 20,
+        "kept": 20,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "bruzz": {
         "fetched": 100,
-        "today": 0,
-        "kept": 0,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0
-      },
-      "rtbf": {
-        "fetched": 20,
-        "today": 0,
-        "kept": 0,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0
-      },
-      "lalibre": {
-        "fetched": 100,
-        "today": 1,
-        "kept": 1,
+        "today": 30,
+        "kept": 30,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
+      "rtbf": {
+        "fetched": 20,
+        "today": 17,
+        "kept": 17,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 5.88
+      },
+      "lalibre": {
+        "fetched": 100,
+        "today": 88,
+        "kept": 88,
+        "trump": 4,
+        "trump_expanded": 4,
+        "share": 4.55
+      },
       "lecho": {
         "fetched": 100,
-        "today": 35,
-        "kept": 35,
+        "today": 86,
+        "kept": 82,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "dhnet": {
         "fetched": 100,
-        "today": 2,
-        "kept": 2,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "today": 98,
+        "kept": 98,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 2.04
       },
       "septsursept": {
         "fetched": 30,
-        "today": 2,
-        "kept": 2,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "today": 30,
+        "kept": 30,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 3.33
       },
       "bx1": {
         "fetched": 0,
@@ -146802,56 +146802,56 @@
       },
       "detijd_g": {
         "fetched": 100,
-        "today": 7,
-        "kept": 7,
+        "today": 54,
+        "kept": 43,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "lesoir_g": {
         "fetched": 100,
-        "today": 8,
-        "kept": 8,
+        "today": 66,
+        "kept": 61,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "sudinfo_g": {
         "fetched": 100,
-        "today": 5,
-        "kept": 5,
+        "today": 41,
+        "kept": 41,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "lavenir_g": {
         "fetched": 100,
-        "today": 1,
-        "kept": 1,
+        "today": 43,
+        "kept": 42,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "rtl_g": {
         "fetched": 100,
-        "today": 5,
-        "kept": 5,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "today": 60,
+        "kept": 57,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 3.51
       },
       "trends_g": {
-        "fetched": 76,
-        "today": 8,
-        "kept": 2,
+        "fetched": 88,
+        "today": 38,
+        "kept": 25,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "tendances_g": {
         "fetched": 100,
-        "today": 25,
-        "kept": 7,
+        "today": 98,
+        "kept": 18,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
@@ -146880,101 +146880,347 @@
     ],
     "matches": [
       {
-        "title": "Poetin denkt dat hij de oorlog zal winnen, terwijl het Witte Huis net een knieval verwacht: onze Buitenlandspecialist analyseert die mismatch",
-        "url": "https://www.nieuwsblad.be/buitenland/poetin-denkt-dat-hij-de-oorlog-zal-winnen-terwijl-het-witte-huis-net-een-knieval-verwacht-onze-buitenlandspecialist-analyseert-die-mismatch/165643288.html",
-        "source": "nieuwsblad",
-        "name_only": false
+        "title": "Communicatiedirecteur van Donald Trump verlaat Witte Huis",
+        "url": "https://vrtnws.be/p.w708jQbKG",
+        "source": "vrt",
+        "name_only": true
+      },
+      {
+        "title": "Juridische klap voor regering-Trump: rechter in Kenia verwerpt nieuwe ontwikkelingshulp van VS",
+        "url": "https://vrtnws.be/p.3BwxpJpKJ",
+        "source": "vrt",
+        "name_only": true
+      },
+      {
+        "title": "Trump speelt blufpoker met Amerikaanse soldaten - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR05peVVRTngxMUl2TkxBTEJMR1hCczZaVm96ckk1RU1TemZscmhESmtDSlZkcXMwblVNa1l3eXFFOTR3V0djZFRFOGw4SnBuSks2ZWtBSEVLSjlKN0VnZEtUUjVySXdEWkljZG52UlNFWk1RRC04bDZtNGRac0lfOTJZUmdtLXF6SjEzVXhFYVhJel9rNDJRYmZ3cGpYams?oc=5",
+        "source": "standaard",
+        "name_only": true
+      },
+      {
+        "title": "Communicatiedirecteur van president Trump verlaat Witte Huis",
+        "url": "https://www.hln.be/buitenland/communicatiedirecteur-van-president-trump-verlaat-witte-huis~a79c6d94/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "NAVO-baas Mark Rutte heeft “alle vertrouwen” in Trump ondanks dreigementen om hulp aan Oekraïne te staken",
+        "url": "https://www.hln.be/buitenland/navo-baas-mark-rutte-heeft-alle-vertrouwen-in-trump-ondanks-dreigementen-om-hulp-aan-oekraine-te-staken~a275fcbb/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "Live - Communicatiedirecteur van Trump stapt op • Alexandria Ocasio-Cortez stelt zich kandidaat voor Senaat, presidentiële kandidatuur van de baan",
+        "url": "https://www.demorgen.be/snelnieuws/live-alexandria-ocasio-cortez-stelt-zich-kandidaat-voor-senaat-presidentiele-kandidatuur-van-de-baan-communicatiedirecteur-van-trump-stapt-op~b13cc951/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Steven Cheung, directeur de la communication de Donald Trump, quitte la Maison Blanche",
+        "url": "https://www.rtbf.be/article/steven-cheung-directeur-de-la-communication-de-donald-trump-quitte-la-maison-blanche-11827283",
+        "source": "rtbf",
+        "name_only": true
+      },
+      {
+        "title": "Le directeur de la communication de Trump quitte la Maison Blanche",
+        "url": "https://www.lalibre.be/international/amerique/2026/12/08/le-directeur-de-la-communication-de-trump-quitte-la-maison-blanche-QAZW3TG5X5GURKLETCADJMCMOA/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Le prix Nobel de la paix dans la tourmente, sur fond de polémique avec Donald Trump : \"Le comité est soumis à des influences politiques\"",
+        "url": "https://www.lalibre.be/international/2026/12/08/le-prix-nobel-de-la-paix-dans-la-tourmente-sur-fond-de-polemique-avec-donald-trump-le-comite-est-soumis-a-des-influences-politiques-3YICAOANDFE27JISU7ZKKGTJFM/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump menace de suspendre l’aide à l’Ukraine et de retirer des troupes américaines d’Europe en cas de “shutdown” gouvernemental",
+        "url": "https://www.lalibre.be/international/amerique/2026/12/08/donald-trump-menace-de-suspendre-laide-a-lukraine-et-de-retirer-des-troupes-americaines-deurope-en-cas-de-shutdown-gouvernemental-CX6XBRF32VEL3FDEAVHTW46POE/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Elle prétendait que Trump “lui avait sauvé la vie” : des experts remettent en question les dires de Natalie Harp, “l’assistante spéciale” du président",
+        "url": "https://www.lalibre.be/international/amerique/2026/12/08/elle-pretendait-que-trump-lui-avait-sauve-la-vie-des-experts-remettent-en-question-les-dires-de-natalie-harp-lassistante-speciale-du-president-5EHCKZE225HWRIK2KPANUVIU6U/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Le directeur de la communication de Trump, Steven Cheung, quitte la Maison Blanche",
+        "url": "https://www.dhnet.be/actu/monde/2026/12/08/le-directeur-de-la-communication-de-trump-steven-cheung-quitte-la-maison-blanche-M3FPJL5AVJHWBJOLRDAL7DQ53Y/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "Natalie Harp, “l’assistante spéciale” de Donald Trump aurait-elle menti en prétendant que le président lui avait \"sauvé la vie\" ?",
+        "url": "https://www.dhnet.be/actu/monde/2026/12/08/natalie-harp-lassistante-speciale-de-donald-trump-aurait-elle-menti-en-pretendant-que-le-president-lui-avait-sauve-la-vie-KYJZ5RXFOJHWFO3K2PZMYKUYQA/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "Le directeur de la communication de Trump, Steven Cheung, quitte la Maison-Blanche",
+        "url": "https://www.7sur7.be/monde/le-directeur-de-la-communication-de-trump-steven-cheung-quitte-la-maison-blanche~ac7c2de1/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump : son influence est-elle en train de s'essouffler ? - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZE80NnJoRFNmeHhjMndCc29UdUd1cTM1SUJ1TVFGSUlzb3BLcTg0Q3VidFAtVEhFQ1N0MGpkazRsLVdnTl9vT0pkdkdMTk5IQ1BJeTlhNzR2cno4MER5ZkZ4YlJXZndHQnptZndEX2k0YmJIUVRLb2hrOVVDWHBJVDZSeGlQNGt2OGgyTVBJQ0xsb0JhMVJKSnFxd0R1OUc3TGZtNEc0Qjk1WnNaX2hYdUZPa0I?oc=5",
+        "source": "rtl_g",
+        "name_only": true
+      },
+      {
+        "title": "On ne peut plus acheter des armes américaines à Donald Trump » : Paul Magnette veut ralentir les dépenses militaires - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWHUtV2QzUllaVXZET0ZJN0RLSm9PZDlId0hUUGU0RUhjRU93eDAzSElPblBZTDB4Tmo5V18zWFFxT0ktYWc2d1JmU1dvLVp0LVpvQlJqVmdERS1YTkVVWE14cWlEY3ZsZUR4R1JCNU0yWWFsN1hYSmtodFdhVmlaWlBEd2NDTjhBb3hyeURtc2x6WkY3YjgwcU1TTWxXQnJndXM2dUd6SkdoblF0M1A2MXR1V3MzbHlxbTY3SjR0MHFFVVBLZmgzWg?oc=5",
+        "source": "rtl_g",
+        "name_only": true
       }
     ],
     "wide_matches": [
       {
-        "title": "Trump dreigt met terugtrekken van troepen uit Navo en Oekraïne als Democraten shutdown van parlement veroorzaken - De Standaard",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNV3NManB0RkRMRFNMNlVLdDJtMDA3d25oWUlkYmVCN1FkUnNxLS12RU1GNW1mOVpUY3BFMzRhVVF0MDdHc1lMWURybW5wcGF2NjF3SDRpaWxVcjd6VHdNVWk4ZVpJNHRheXpsM3ozWGNVdWVpUlNLRW9hX1VwN1ZESmVGTmJlTjZxcWg2bXdlc0duTnBfWVQzSjBMTDFMTXRjR1d1bDBRZWFYMThMczA5RGoyVUZCZVpQUlRpUW5xZ3lQQWYwTk90dUNkUjNkTnQ1ZDVBTERPWE5qWUxuMGVPSmFtX24tU0tpM0ZNbHgtUjJzU3c?oc=5",
+        "title": "Trump speelt blufpoker met Amerikaanse soldaten in Europa - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMUsxU283QXpYb0VmREowUlE5cmNRWDhtVVVtNGc2WWFzWW9rMzYyU196bTNLX0M5YU8xU3R4dVVtOTFwTGdxRUswQVo2M0VhX0lUZjNVd1NxWml2bUs5cU1qNHhqcFJBajlicnlCaWlEbml2VTJpMm95bDFNVENaRDQxY1Z5V1JCVWp1ckRqX1hDMllpU3lVY3BLR2lNZVhMcF9rQ1J3bE1jUzlR?oc=5",
+        "source": "google_nl",
+        "name_only": true
+      },
+      {
+        "title": "Le directeur de la communication de Trump annonce son départ de la Maison Blanche - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU01qd24tODZ6QTEwaGpRQURkaDBIdTd5a0FyYlBDbXV2czAtZXRGWm5fV2hRZWcxWTdEcTFtTW1XaU9sQUJFTW56akoxY3JETjE5YTRMOGVDaFhDdWFHZ0l2eXJhR0NyOEpuNkdpS0RWZEtfWUZOdVR2NnF6UlFIbEcta2xQOWdoTlREb1ZVcGlqWTRZcWVud0ZzNmhNMF9DWHZjblFjTmRvd1JGMEN5UU1iYVRlbHhwTnVNS01B?oc=5",
+        "source": "google_fr",
+        "name_only": true
+      },
+      {
+        "title": "Juridische klap voor regering-Trump: rechter in Kenia verwerpt nieuwe ontwikkelingshulp van VS - VRT",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRTVpRkZ0U1R3QXNKUmNhWVZnRy1uTmQ2Q2xhMnFOZ1F1VS1zRDJxTWZKWUNNbFc5dWwxRGtTZ0tmLWlKSDdZODB5aW1iYS1SZi1rcmRaWHNiSHBoTl9aQ0M4VU5CUllXTm9LTUxoTjhQTnpDQTNuS3ItWmhnc3V2dVY5R0IxcWJHZ3pYdk9NUHcwblRIT3BLaGhJUWdVYmtVRWFSQ21QMA?oc=5",
         "source": "google_nl_politics",
         "name_only": true
       },
       {
-        "title": "Poetin denkt dat hij de oorlog zal winnen, terwijl het Witte Huis net een knieval verwacht: onze Buitenlandspecialist analyseert die mismatch",
-        "url": "https://www.nieuwsblad.be/buitenland/poetin-denkt-dat-hij-de-oorlog-zal-winnen-terwijl-het-witte-huis-net-een-knieval-verwacht-onze-buitenlandspecialist-analyseert-die-mismatch/165643288.html",
-        "source": "nieuwsblad",
-        "name_only": false
+        "title": "Trump dreigt met vertrek troepen uit Europa en stop steun Oekraïne bij shutdown - NOS",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObFRSTmRDbkI0WUlfZGxtS0tRbVJlT3ZUUkl5N1ZOU2llR0FURFlMeXB2c3p1eUNpSWQwU2pPZjg2TVVJb1QwdGJiOVcteUZITTE4eGx4cFEyXzdOWUpLRTJ6RHpBckNVYlZDcjhfeFRKN0ktNzViRnJ2SDJ4TnhwTHVPZWZBNTVUMWNaY0NOLXNXRllVMUZ3a0xBY09sdmx3TlQ3Tmd0NEp5S2NlNWZv?oc=5",
+        "source": "google_nl_politics",
+        "name_only": true
       },
       {
-        "title": "Poetin denkt dat hij de oorlog zal winnen, terwijl het Witte Huis net een knieval verwacht: onze Buitenlandspecialist analyseert die mismatch",
-        "url": "https://www.gva.be/buitenland/poetin-denkt-dat-hij-de-oorlog-zal-winnen-terwijl-het-witte-huis-net-een-knieval-verwacht-onze-buitenlandspecialist-analyseert-die-mismatch/165674206.html",
+        "title": "Nooit meer weg uit Washington? Trump aast op Rode Kruis-hoofdkwartier naast het Witte Huis - Nieuwsblad",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcVhGVV9ydFllMHM5aHR3Vl9YZERHS0w2Ykp0ekNSTEVkMXo0cUt1Sm1obWJvUnloVjFKdVNvcEFBbHNTVjhlOGx5c1ppSWR3b1lDc19xbGVLTHBSSm94R2JSVGNVYUFMSF8tTklQa25wOTdCWHVaT1FOWWI3TjJXcEcwOFl1cTNlNHNQSFdkTWRUeUFqMXRWdVpLam9BRlJ4SUJfWlZaYWZYSXBvLVlScUJhSHpqeXBfRDk5YTlBckVJZm96TVJLS2sydUZoZmlZYzVXZEhoM28?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "Communicatiedirecteur van Donald Trump verlaat Witte Huis - VRT",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ3VYb3ZTTHNKcGZoTWdFbUlvTzZRbmltRWFBTjM1YnpOVVlJWER5OXMxdkJmZ01lU3JBNkNqVlV0b2pSV2F1RXJLSTRlMHRZeHFSYUdVWE5NLTFlRkZBTGpBVVdTaFVDRk4tbTBaNHFneXBTMWtjdWVsME5vdUEwQ1VOZHZqbVdVbHhCZ3RnVVRTdGxaS2tEYWJlbw?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "Trump reageert op Zelensky’s kritiek over het uitblijven van een G20-uitnodiging: “Als hij de oorlog beëindigt, is hij de eerste die wordt uitgenodigd” - HLN",
+        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQOHEzWVo4akE1bjBmNFZsRkhZbjBzNUFWQjBnVTN6NDZlY25GR1hNU0NseFdWYXVrRU83cHV1bW9La2hnblRGaW1rWDFYWFJmY2JCekJ2blhhNFFFemJKV01wb2tZLUhaSXB0Unk4S1UxUGN6emh0ejVfMnhyVGVweU9LSl9EdGVWdHZrLTJJRDZDb3FVck5lSUFpVHE3OXlfcURrY2R6NzZGOGxRdnFoRU1IMzFCQzgyTm1oSHlsc3NMa3hlbFFHSVhybERmZVZYVTVHeHNPRFlLaEF6cjJwZmRZYVd4VGkxTEx1Q29jTUtaRWhOR0lHMDd5WjRBYXZwX1RqcjFqMGFGcDNGQ3VmZU15RHA?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "‘Menselijke printer’ Natalie Harp zegt dat ze haar leven te danken heeft aan Trump, maar er blijkt van alles te haperen aan haar verhaal - HLN",
+        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPWWtpU1NuV2RWa0hzS3hHWGhvUEo5TzRJSU81cnYtUm5ucUpPZGVsMlZ0ekdzX3NubnpkTHVnT0dZbmRiVDhzdWhvNExnU2Fqa3Jua0hXV3JHWmNCSzU0dm5IbmFXQkpuVHBuVE1qNks1dzh2TDlOekpkb0lHQU1Wel8tbGdCQjRELUJ5VGpna3c3QThrYlhuRDJSWE5FQWNDMWZqOExmZXRpenNWR1BVRUU4OUpUeU5ic1lQbkNYLWxGSFZpekdmRTdpY1psNGFvck9yNW0xQkhKTnREVG1naFFpWm9tT016a0kxcG1Dc2xHYlhiR1VIUWN2RFBtRmhzVVFV?oc=5",
+        "source": "google_nl_business",
+        "name_only": true
+      },
+      {
+        "title": "Départ pour le secteur privé | Steven Cheung, directeur de la communication de Trump, quitte la Maison-Blanche - La Presse",
+        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPdmVaSno2RklIeW56SnQ2bENQNWhDUG1uRU11MVpKRVV3TGVYanF3NF9WVnZVc1dZUl81QUxHVHd4cWladzdaZDRqVWNlaXlWY0VsNHRkTWY0U1Z6NG9JRUc0d1ZfOHo5ck9PZUxDWklHTmk3UGdwVENBOUJmQU1jQmQxdEJGcnRGajg5Q3ZZRHpGWWhsVzgtTHE0eTZYQ2d0LTIyU3FYcldqb280V3Fvay0xSmlZXzA5VVpBaE0wV0xTTXF6LXVKQllDTjNPMENvblp3SnlUYks0YmxDUEpHcjN5aE9IRDBFYkVxNGxLVFYtVWZmV1V1T2hyMUw4Qjg?oc=5",
+        "source": "google_fr_politics",
+        "name_only": true
+      },
+      {
+        "title": "Elle prétendait que Trump \"lui avait sauvé la vie\" : des experts remettent en question les dires de Natalie Harp, \"l'assistante spéciale\" du président - La Libre.be",
+        "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPVUdkV0xLZE91eDk5RlZiSVhBT0ZFWHh6TXlnVnpkTkVCLWNCM1IyT01qcWVRTGQ1TFlBeVhIUE5SVUtwZDM4MXFiVk5aQ1BOcklVVi1vZWxzTHpWUkUzenpibjNwc2hvOWtNakMybDl0U0FFeXF4QkxvS1dDU2ttUFY5aWZxUEM2M09ZSDRzV1BWS1VYV2tUTWt5MXBkYU93aHRvc2stazVNdEdjb0U0SFdyNTg5Ty03MjVPc0llNjNXUWJOLV8xLTdzX1B2Y0dDNnU0WEpCdjY0ZGZ2UEdFRHNxSUd3aXluWDlOdllzZVo3U0N3OXhHdnc1YVRnREVyT0pPcnpjTy1sUl9CU2dQb19iSXVCYlJ0WWh6UTV0dmxaS3JadWo3MWs3VEpmUzcta1BDcVBmT2ZOQ2VSYm9mTnRFWUtzTGtaYW40?oc=5",
+        "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "Le prix Nobel de la paix dans la tourmente, sur fond de polémique avec Donald Trump : \"Le comité est soumis à des influences politiques\" - La Libre.be",
+        "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQcGplQ2EzQmNzaVNHMVJyNEtYemY2VkllcUdCZlQ5MU5vRl9paXZJWE9FcGl2WDVrdHZEMnBSOXVFNXRTZ25HYVl4eUhEWVNmNGU0RFJlSHZhaE9IR2hTeE1MRkUxcUxIVi1qSFFYY1Rybmk4TDZvdVlfaDFjb3h3MjVsTTV3T0lXSFU4a080TUZZT2JUaTNrQkk1MmdCM3V5aW43OFVIWEVUMWxhS2I3M2xLTlFiUTE5M3F0NkNyVHFwaC1YMGhJVkk3dkNMSjR5QUFoZ0xaY3c0WjEwMzdhTEx1LUIweDF5XzNUR2NEcGJQMldNNElpQ2x4eDJmQWtyUFN6YnlKa2JBOWhlbU12aEpjZkYwYkRuN0JzSkRBYUxWclAwTmpwMnVWcFJqN1JW?oc=5",
+        "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "Pourquoi les Américains ont tourné le dos à Donald Trump : « Ce n’est pas d’eux qu’il s’occupe, c’est de lui-même » - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdmRkNjRxMXpqSGdCcUl5a09LblJfSHJ5R0lRUTJHeGdnWDlwUzRJSW5YV21LcDA3OHBZZWpVZzRQNGNPODdjcGZqNkRLeS1tUVM0WEZJYzE2SjhQaG1pa2pPVkFQT29jNVpvZ1ZDOGNUb3BPMUpvUEpUN2hHeC15cW9MY3N6dUtKMXZPNDRlekN6LXhoTW5zRUdNVTNwM1JoOUZIQUh3cXBybnhCdWxSLUhzMWJ0aEJMSzVGdnBqSjFQS0pDWkZ4cXIyY2RFR2x6Qm00a3RoLVlmM2QxU0dN?oc=5",
+        "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "Communicatiedirecteur van Donald Trump verlaat Witte Huis",
+        "url": "https://vrtnws.be/p.w708jQbKG",
+        "source": "vrt",
+        "name_only": true
+      },
+      {
+        "title": "Juridische klap voor regering-Trump: rechter in Kenia verwerpt nieuwe ontwikkelingshulp van VS",
+        "url": "https://vrtnws.be/p.3BwxpJpKJ",
+        "source": "vrt",
+        "name_only": true
+      },
+      {
+        "title": "Trump speelt blufpoker met Amerikaanse soldaten - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR05peVVRTngxMUl2TkxBTEJMR1hCczZaVm96ckk1RU1TemZscmhESmtDSlZkcXMwblVNa1l3eXFFOTR3V0djZFRFOGw4SnBuSks2ZWtBSEVLSjlKN0VnZEtUUjVySXdEWkljZG52UlNFWk1RRC04bDZtNGRac0lfOTJZUmdtLXF6SjEzVXhFYVhJel9rNDJRYmZ3cGpYams?oc=5",
+        "source": "standaard",
+        "name_only": true
+      },
+      {
+        "title": "Communicatiedirecteur van president Trump verlaat Witte Huis",
+        "url": "https://www.hln.be/buitenland/communicatiedirecteur-van-president-trump-verlaat-witte-huis~a79c6d94/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "NAVO-baas Mark Rutte heeft “alle vertrouwen” in Trump ondanks dreigementen om hulp aan Oekraïne te staken",
+        "url": "https://www.hln.be/buitenland/navo-baas-mark-rutte-heeft-alle-vertrouwen-in-trump-ondanks-dreigementen-om-hulp-aan-oekraine-te-staken~a275fcbb/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "Live - Communicatiedirecteur van Trump stapt op • Alexandria Ocasio-Cortez stelt zich kandidaat voor Senaat, presidentiële kandidatuur van de baan",
+        "url": "https://www.demorgen.be/snelnieuws/live-alexandria-ocasio-cortez-stelt-zich-kandidaat-voor-senaat-presidentiele-kandidatuur-van-de-baan-communicatiedirecteur-van-trump-stapt-op~b13cc951/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Nooit meer weg uit Washington? Trump aast op Rode Kruis-hoofdkwartier naast het Witte Huis",
+        "url": "https://www.gva.be/buitenland/nooit-meer-weg-uit-washington-trump-aast-op-rode-kruis-hoofdkwartier-naast-het-witte-huis/165761772.html",
         "source": "gva",
-        "name_only": false
+        "name_only": true
+      },
+      {
+        "title": "Steven Cheung, directeur de la communication de Donald Trump, quitte la Maison Blanche",
+        "url": "https://www.rtbf.be/article/steven-cheung-directeur-de-la-communication-de-donald-trump-quitte-la-maison-blanche-11827283",
+        "source": "rtbf",
+        "name_only": true
+      },
+      {
+        "title": "Le directeur de la communication de Trump quitte la Maison Blanche",
+        "url": "https://www.lalibre.be/international/amerique/2026/12/08/le-directeur-de-la-communication-de-trump-quitte-la-maison-blanche-QAZW3TG5X5GURKLETCADJMCMOA/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Le prix Nobel de la paix dans la tourmente, sur fond de polémique avec Donald Trump : \"Le comité est soumis à des influences politiques\"",
+        "url": "https://www.lalibre.be/international/2026/12/08/le-prix-nobel-de-la-paix-dans-la-tourmente-sur-fond-de-polemique-avec-donald-trump-le-comite-est-soumis-a-des-influences-politiques-3YICAOANDFE27JISU7ZKKGTJFM/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump menace de suspendre l’aide à l’Ukraine et de retirer des troupes américaines d’Europe en cas de “shutdown” gouvernemental",
+        "url": "https://www.lalibre.be/international/amerique/2026/12/08/donald-trump-menace-de-suspendre-laide-a-lukraine-et-de-retirer-des-troupes-americaines-deurope-en-cas-de-shutdown-gouvernemental-CX6XBRF32VEL3FDEAVHTW46POE/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Elle prétendait que Trump “lui avait sauvé la vie” : des experts remettent en question les dires de Natalie Harp, “l’assistante spéciale” du président",
+        "url": "https://www.lalibre.be/international/amerique/2026/12/08/elle-pretendait-que-trump-lui-avait-sauve-la-vie-des-experts-remettent-en-question-les-dires-de-natalie-harp-lassistante-speciale-du-president-5EHCKZE225HWRIK2KPANUVIU6U/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Le directeur de la communication de Trump, Steven Cheung, quitte la Maison Blanche",
+        "url": "https://www.dhnet.be/actu/monde/2026/12/08/le-directeur-de-la-communication-de-trump-steven-cheung-quitte-la-maison-blanche-M3FPJL5AVJHWBJOLRDAL7DQ53Y/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "Natalie Harp, “l’assistante spéciale” de Donald Trump aurait-elle menti en prétendant que le président lui avait \"sauvé la vie\" ?",
+        "url": "https://www.dhnet.be/actu/monde/2026/12/08/natalie-harp-lassistante-speciale-de-donald-trump-aurait-elle-menti-en-pretendant-que-le-president-lui-avait-sauve-la-vie-KYJZ5RXFOJHWFO3K2PZMYKUYQA/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "Le directeur de la communication de Trump, Steven Cheung, quitte la Maison-Blanche",
+        "url": "https://www.7sur7.be/monde/le-directeur-de-la-communication-de-trump-steven-cheung-quitte-la-maison-blanche~ac7c2de1/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump : son influence est-elle en train de s'essouffler ? - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZE80NnJoRFNmeHhjMndCc29UdUd1cTM1SUJ1TVFGSUlzb3BLcTg0Q3VidFAtVEhFQ1N0MGpkazRsLVdnTl9vT0pkdkdMTk5IQ1BJeTlhNzR2cno4MER5ZkZ4YlJXZndHQnptZndEX2k0YmJIUVRLb2hrOVVDWHBJVDZSeGlQNGt2OGgyTVBJQ0xsb0JhMVJKSnFxd0R1OUc3TGZtNEc0Qjk1WnNaX2hYdUZPa0I?oc=5",
+        "source": "rtl_g",
+        "name_only": true
+      },
+      {
+        "title": "On ne peut plus acheter des armes américaines à Donald Trump » : Paul Magnette veut ralentir les dépenses militaires - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWHUtV2QzUllaVXZET0ZJN0RLSm9PZDlId0hUUGU0RUhjRU93eDAzSElPblBZTDB4Tmo5V18zWFFxT0ktYWc2d1JmU1dvLVp0LVpvQlJqVmdERS1YTkVVWE14cWlEY3ZsZUR4R1JCNU0yWWFsN1hYSmtodFdhVmlaWlBEd2NDTjhBb3hyeURtc2x6WkY3YjgwcU1TTWxXQnJndXM2dUd6SkdoblF0M1A2MXR1V3MzbHlxbTY3SjR0MHFFVVBLZmgzWg?oc=5",
+        "source": "rtl_g",
+        "name_only": true
       }
     ],
     "comparisons": {
-      "trump": 0,
-      "putin": 2,
+      "trump": 16,
+      "putin": 1,
       "macron": 0,
-      "netanyahu": 1,
+      "netanyahu": 5,
       "zelensky": 0,
-      "rutte": 0,
+      "rutte": 1,
       "von_der_leyen": 0,
-      "de_wever": 2,
+      "de_wever": 3,
       "bouchez": 1,
-      "magnette": 0,
+      "magnette": 4,
       "prevot": 1,
-      "rousseau": 0,
+      "rousseau": 1,
       "francken": 0,
       "crevits": 0,
-      "jambon": 0,
+      "jambon": 1,
       "van_peteghem": 0,
-      "verlinden": 1
+      "verlinden": 15
     },
     "wide_comparisons": {
-      "trump": 1,
-      "putin": 3,
-      "macron": 0,
-      "netanyahu": 1,
-      "zelensky": 0,
-      "rutte": 0,
+      "trump": 29,
+      "putin": 4,
+      "macron": 3,
+      "netanyahu": 6,
+      "zelensky": 2,
+      "rutte": 1,
       "von_der_leyen": 0,
-      "de_wever": 2,
+      "de_wever": 6,
       "bouchez": 1,
-      "magnette": 0,
+      "magnette": 4,
       "prevot": 1,
-      "rousseau": 0,
+      "rousseau": 1,
       "francken": 0,
       "crevits": 0,
-      "jambon": 0,
+      "jambon": 1,
       "van_peteghem": 0,
-      "verlinden": 2
+      "verlinden": 20
     },
     "themes": {
-      "war": 7,
-      "crime": 6,
-      "eu": 3,
-      "politics": 9,
-      "be_gov": 7,
-      "culture": 5,
-      "tech": 7,
-      "economy": 7,
-      "sports": 8,
-      "health": 1,
-      "climate": 0,
-      "migration": 0,
-      "education": 1,
-      "weather": 2
+      "war": 17,
+      "crime": 54,
+      "eu": 34,
+      "politics": 50,
+      "be_gov": 39,
+      "culture": 28,
+      "tech": 26,
+      "economy": 30,
+      "sports": 44,
+      "health": 12,
+      "climate": 7,
+      "migration": 2,
+      "education": 2,
+      "weather": 11
     },
     "wide_themes": {
-      "war": 10,
-      "crime": 7,
-      "eu": 5,
-      "politics": 12,
-      "be_gov": 8,
-      "culture": 7,
-      "tech": 9,
-      "economy": 9,
-      "sports": 10,
-      "health": 2,
-      "climate": 0,
-      "migration": 0,
-      "education": 1,
-      "weather": 3
+      "war": 32,
+      "crime": 75,
+      "eu": 57,
+      "politics": 79,
+      "be_gov": 52,
+      "culture": 33,
+      "tech": 49,
+      "economy": 48,
+      "sports": 80,
+      "health": 18,
+      "climate": 15,
+      "migration": 3,
+      "education": 5,
+      "weather": 17
     }
   }
 ]
