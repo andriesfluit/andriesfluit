@@ -147222,5 +147222,574 @@
       "education": 5,
       "weather": 17
     }
+  },
+  {
+    "date": "2026-12-09",
+    "generated_at": "2026-12-09T18:18:06+01:00",
+    "last_checked_at": "2026-12-09T18:18:06+01:00",
+    "total_articles": 777,
+    "trump_articles": 10,
+    "percentage": 1.3,
+    "core_percentage": 1.3,
+    "core_percentage_name": 1.3,
+    "trump_articles_expanded": 11,
+    "core_percentage_expanded": 1.4,
+    "indirect_references": 1,
+    "wide_total_articles": 1077,
+    "wide_trump_articles": 16,
+    "wide_percentage": 1.5,
+    "wide_trump_articles_expanded": 17,
+    "wide_percentage_expanded": 1.6,
+    "macro_percentage": 1.5,
+    "qualifying_outlets": 31,
+    "core_outlets_total": 19,
+    "core_outlets_active": 19,
+    "active_core_fraction": 1.0,
+    "cross_outlet_dup_headlines": 23,
+    "cross_outlet_dup_groups": 11,
+    "cross_outlet_dup_rate": 3.0,
+    "zone": "wet",
+    "label": "The zone is getting wet",
+    "narrative": "One of the day's top two figures.",
+    "rank": 2,
+    "n_people": 17,
+    "dominance": 0.2,
+    "breadth": 0.42,
+    "deviation": 0.84,
+    "smoothed_pct": 1.36,
+    "assessment_method": "composite",
+    "thresholds_version": "natural-breakpoints-2026-07-11",
+    "pattern_version": "s-genitive-2026-07-11",
+    "theme_rank": 10,
+    "n_themes": 15,
+    "sources": {
+      "google_nl": {
+        "fetched": 34,
+        "today": 29,
+        "kept": 29,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 6.9
+      },
+      "google_fr": {
+        "fetched": 34,
+        "today": 31,
+        "kept": 31,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_politics": {
+        "fetched": 49,
+        "today": 19,
+        "kept": 16,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_world": {
+        "fetched": 70,
+        "today": 26,
+        "kept": 21,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 4.76
+      },
+      "google_nl_business": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "google_nl_tech": {
+        "fetched": 52,
+        "today": 25,
+        "kept": 23,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_sport": {
+        "fetched": 70,
+        "today": 40,
+        "kept": 37,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_politics": {
+        "fetched": 36,
+        "today": 11,
+        "kept": 11,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_world": {
+        "fetched": 65,
+        "today": 17,
+        "kept": 13,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_business": {
+        "fetched": 70,
+        "today": 33,
+        "kept": 29,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 6.9
+      },
+      "vrt": {
+        "fetched": 50,
+        "today": 48,
+        "kept": 48,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "standaard": {
+        "fetched": 100,
+        "today": 80,
+        "kept": 56,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 1.79
+      },
+      "hln": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 30,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 3.33
+      },
+      "demorgen": {
+        "fetched": 29,
+        "today": 23,
+        "kept": 23,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 8.7
+      },
+      "nieuwsblad": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "gva": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.0
+      },
+      "hbvl": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "knack": {
+        "fetched": 100,
+        "today": 54,
+        "kept": 52,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 1.92
+      },
+      "sporza": {
+        "fetched": 20,
+        "today": 17,
+        "kept": 17,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bruzz": {
+        "fetched": 100,
+        "today": 23,
+        "kept": 23,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtbf": {
+        "fetched": 20,
+        "today": 15,
+        "kept": 15,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lalibre": {
+        "fetched": 100,
+        "today": 76,
+        "kept": 76,
+        "trump": 2,
+        "trump_expanded": 3,
+        "share": 2.63
+      },
+      "lecho": {
+        "fetched": 100,
+        "today": 67,
+        "kept": 65,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 1.54
+      },
+      "dhnet": {
+        "fetched": 100,
+        "today": 92,
+        "kept": 92,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "septsursept": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 30,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bx1": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "detijd_g": {
+        "fetched": 100,
+        "today": 40,
+        "kept": 39,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.56
+      },
+      "lesoir_g": {
+        "fetched": 100,
+        "today": 49,
+        "kept": 40,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.5
+      },
+      "sudinfo_g": {
+        "fetched": 100,
+        "today": 28,
+        "kept": 27,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lavenir_g": {
+        "fetched": 100,
+        "today": 41,
+        "kept": 37,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtl_g": {
+        "fetched": 100,
+        "today": 25,
+        "kept": 21,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "trends_g": {
+        "fetched": 78,
+        "today": 27,
+        "kept": 14,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "tendances_g": {
+        "fetched": 100,
+        "today": 54,
+        "kept": 12,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      }
+    },
+    "core_sources": [
+      "demorgen",
+      "detijd_g",
+      "dhnet",
+      "hbvl",
+      "hln",
+      "knack",
+      "lalibre",
+      "lavenir_g",
+      "lecho",
+      "lesoir_g",
+      "nieuwsblad",
+      "rtbf",
+      "rtl_g",
+      "septsursept",
+      "standaard",
+      "sudinfo_g",
+      "tendances_g",
+      "trends_g",
+      "vrt"
+    ],
+    "matches": [
+      {
+        "title": "Trump speelt blufpoker met Amerikaanse soldaten in Europa: wil hij ze echt terugtrekken? - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSzdVaDRKQ0lta05pRXJpcEFlTHNnWGhWSUNsNmQtSjJoX3hJcVRfODVyTWtYR2FDOUZudTNjSWRCZVR4eU1nc25naE9VUlhDblhkT0tpUmVocDZ3LW5aemhQaW82MVBZU2dBaFJpQkhLQUVsYWM5UUtBc1JqaWF5bms0bDZUNElWTFdfdWZJQTZUMlRsSmZ6SEpybXBnN0V2RHlKUVJfemJGSE9jRzlLTTUyUW1WUG1sQ2JOY1Fmc2pvc0ROekh0QlRQdVV0NUpoRXhTM0NPdTE?oc=5",
+        "source": "standaard",
+        "name_only": true
+      },
+      {
+        "title": "Trump zou ruim drie weken wegblijven uit het Witte Huis, vermoedelijk viert hij kerstmis in luxeresort Mar-a-Lago",
+        "url": "https://www.hln.be/buitenland/trump-zou-ruim-drie-weken-wegblijven-uit-het-witte-huis-vermoedelijk-viert-hij-kerstmis-in-luxeresort-mar-a-lago~a79c6d94/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "‘Hopelijk begint hij met Trumps belastingaangiftes te airdroppen’: nieuwe woordvoerder van Witte Huis blijft toch vooral de man achter Signalgate",
+        "url": "https://www.demorgen.be/nieuws/hopelijk-begint-hij-met-trumps-belastingaangiftes-te-airdroppen-nieuwe-woordvoerder-van-witte-huis-blijft-toch-vooral-de-man-achter-signalgate~be21cfb0/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Trump laat naar alle Fed-bestuurders mail sturen om renteverlaging te eisen, terwijl verhoging op komst lijkt",
+        "url": "https://www.demorgen.be/nieuws/trump-laat-naar-alle-fed-bestuurders-mail-sturen-om-renteverlaging-te-eisen-terwijl-verhoging-op-komst-lijkt~b64e4cb7/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Mens van het Jaar: James Talarico, de man die Musk, Trump en het hele establishment in Washington versloeg - Knack",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZUx5WW1CZjZNMXgwZjhnbUZKOE5QOFlPS1cwT0JQSFlKSjltbzRvdm4zSWw3cGFBcVo2bWdXcVgzZllZMUVIbnFkczhRcnlTS2JrWG10ejc0N0tIV2M4NXBCQXhMZ0NiQnhXaGhrZzFFN3o2Rk9JTXNrUld3bk1BS2RtU3h6SGtveFZpRy02czNUNXo5bk5EY1ZNWEJYakhPVnViR19GYXEwOXJQSGk3dGVsVkhzZDBHS1VDalV0WXd0Y0tYSVJZeVRVelB0b1B0d1U4cEpR?oc=5",
+        "source": "knack",
+        "name_only": true
+      },
+      {
+        "title": "Alexandria Ocasio-Cortez ne briguera pas la Maison-Blanche en 2028… ce qui est une bonne nouvelle pour les Démocrates",
+        "url": "https://www.lalibre.be/international/amerique/2026/12/09/alexandria-ocasio-cortez-ne-briguera-pas-la-maison-blanche-en-2028-ce-qui-est-une-bonne-nouvelle-pour-les-democrates-ONAUYDFK6VCU5ENQMULDLX4T3I/",
+        "source": "lalibre",
+        "name_only": false
+      },
+      {
+        "title": "Trump envoie son assistante réclamer une baisse des taux à la Fed : \"C'est une escalade\"",
+        "url": "https://www.lalibre.be/economie/conjoncture/2026/12/09/trump-envoie-son-assistante-reclamer-une-baisse-des-taux-a-la-fed-cest-une-escalade-AG5G74K4SBHY7FL2DB4AH66PEM/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Sebastian Stan : \"Je ne suis pas vraiment surpris par ce qui se passe actuellement aux Etats-Unis. Nous avions vu juste sur Donald Trump…\"",
+        "url": "https://www.lalibre.be/culture/cinema/films/2026/12/09/sebastian-stan-je-ne-suis-pas-vraiment-surpris-par-ce-qui-se-passe-actuellement-aux-etats-unis-nous-avions-vu-juste-sur-donald-trump-Z6XD36XOB5HFHE7A75UCMYJYII/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Quand le pari à 2,5 milliards de dollars de Trump Media sur le bitcoin tourne au vinaigre - L'Echo",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNNzc0T2VieUk0dTY0MmE1dFVxYW5TeE9pTVYzZEtPNVVHXy0wQk96QUNhTzNfYWNrMTRuTHk4eDlocjRwdFZ5NnBXOHVJV2EyUE8zZm9TWm93NTh2RHJ4eGpsRWZWQ2wtME5pdndNcXJCSXVEVWtsSi1KNXlMQTBoRzBSNmNkT0ZfdFdSbmMtMEwyZzR3cnd2XzJMYjlhdXcyS01jenB5TUMwUDR0TzhyNGtxUGZERlN1QVVYZTZ3V3dpM3pHbmhzWEd2ZnRCQmNRSmE3aElUNHJteGs0blpUT0VEVUE4SDBnUXZhRzd1aWVHU1NFUWlENVBYaHQ?oc=5",
+        "source": "lecho",
+        "name_only": true
+      },
+      {
+        "title": "Trump eist in e-mail aan Fed-toplui renteverlaging - De Tijd",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa2lubTZpeDdkSy01VXpOOTlCS01TSk03a0VvSWRLdDFqYjljWGlJTHIzbWFfQUFXMXRDNGktdkJMaUszeDF4ZVR0VVRRYzFUZjYxdmFVWnl3a1RrRHpaczlIWUM0SHZ6c2pOVTJMOXlHeE9aZ0JIWXdDaGZLeU9EckJLSy11NUVwS2hkdG5DQXpBODljc0gyWm9XekQ4a1pPbzROZVVmRWRyNWQxczNWTjR2RQ?oc=5",
+        "source": "detijd_g",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump exhorte les responsables de la Fed à baisser les taux d’intérêt - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM2oxS04wZXR0N1dPMlRKODFuUGlUUV9POC1Dd2xNYXQtcGlpMG9CMTNhYjFwZzJrSDVqbEhCWGYxS2duRVdyUDU5Q2tRQ1hGQ2w4UkhQOGtMVms0QnV2ZzdkOGZEVWZZaTh6UEZXQmZNM2ZWMnZKSjZnaEFvUWc4V2U2Vk5SQmJyQ1dsZU1RUFFSTW5MSUNma25qYTFQaGZpZF9yUFFHaVp6QldsWXo1UGNGVEFUcHkwd1VuZ2t3?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      }
+    ],
+    "wide_matches": [
+      {
+        "title": "Zelensky lijkt bewust aan te sturen op een breuk met Trump. Geef hem eens ongelijk - Nieuwsblad",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSEZiRkVjYlJLelNQdVE4TFZ5YS1NMFJCZFdNc3pOTlJXdkpINERabWxYMUo2U2xqNnI5WDJwTHA1TS1WM21kRkx3azZrRmItYk5SV2Y2TjQ1WjVPYlNoWlBVa0Nlc3VxNFFBNG9KNUpISWI4MFVVOC1KRG1STkdEb3FGeTBsZHotXzZPUDE5QXZDYUxQeVo5Tk1MN0tUUWx5SHhjWXZYdklNMUJ6WUFyTXdNaC1IRFZyS2J4ZVE1OERyUmhxYUNkUllRekNtS0k?oc=5",
+        "source": "google_nl",
+        "name_only": true
+      },
+      {
+        "title": "Amerikaans Congres trekt streep door Trumps plannen voor naamsverandering 'Ministerie van Oorlog' - VRT",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM3Fpbk10c002emRIRU8tSC1ZdUFxdUdoeHF2NlZmQmd0SmtxeE9mRnhXSHZoc21tNVVUd1g2ZVZ0TUZKOU9mbEN0a0ktTFBZbnR4YTduSUpFNmo5ak1OekFQSzJWOVVBMlNsQnc2XzZmbjFpWFdUbVpnMWhpeE95ODdJb2QtRFZEWF9WbG9WWTN0M1pPQktZcmg0VjA5SGRlekd1T0FhQ2c?oc=5",
+        "source": "google_nl",
+        "name_only": true
+      },
+      {
+        "title": "Trump speelt blufpoker met Amerikaanse soldaten in Europa - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMUsxU283QXpYb0VmREowUlE5cmNRWDhtVVVtNGc2WWFzWW9rMzYyU196bTNLX0M5YU8xU3R4dVVtOTFwTGdxRUswQVo2M0VhX0lUZjNVd1NxWml2bUs5cU1qNHhqcFJBajlicnlCaWlEbml2VTJpMm95bDFNVENaRDQxY1Z5V1JCVWp1ckRqX1hDMllpU3lVY3BLR2lNZVhMcF9rQ1J3bE1jUzlR?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "Trump envoie son assistante réclamer une baisse des taux à la Fed : \"C'est une escalade\" - La Libre.be",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZmlCSjgxeW5MR1ZuTzVOQm5Ca2VEaDhQZ1dhVzZveGZkNkYycTZxOTdWbV9JR2k3VW56cTgwcU1ZR0VuX0ZHYjR3aGdiODNBa0dYRUVvVXV6UjM2WnkwcWJjSlFqREkyM3N4Yk5OUm1xWTZWaUIwQXhCSnJLRlpqemFBTmRNaTNZYlk2TG5JRDA4Ti1GS1Y3d3hRdjUzYTQyTXlPSzlOSGdvX09tbG9GUHhFWjNIUUtnQ1loNzRsanZpR0paSXhqbDlUZHAyVTZHTlp1R2NxNFdXY0FMT0dEbm9UeEhhYWhSblhqcnJIclVpM2V3VU5sVGV3?oc=5",
+        "source": "google_fr_business",
+        "name_only": true
+      },
+      {
+        "title": "Nvidia joue gros ce mercredi, Trump presse la Fed de baisser ses taux, Nexans plonge après l'annonce d'un deal de plusieurs milliards - Les Echos",
+        "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOVWVSMjB0Y0t1S0NqcUt4bEhYODJqeFp2THZqWWk2dFRSUDJIMTRhWVpGU0NVMVBTSnBOaXRna3NUb3FNdlFvZDNCQlpqRDBQOTNMUjhCeTdRMTZFclNnaHRYRXMxODRhTkxDa2pRTV8yeGZrbGVjYTFZSXVfUEJManhwZl9BblpibFJIb2tHME1mcmMzRGI2dFlnSG8xYUFKcWE2RjZKc29QTENZYzZuVVRXVUcwbUF1ZGFvWEZhMllyMnhrcVk2QkQtVFcxWDZTLXN5cmIxb0NUdkM4NTBaZS1UNjA3LU5qYWl5cFVuRE1VMXllXzFvU1huWnViWEZ3dFVEcnM1dXdZWGpLRERkcW5xVmQzNFFPU1lrelFKd2wtdllzeEdn?oc=5",
+        "source": "google_fr_business",
+        "name_only": true
+      },
+      {
+        "title": "Trump speelt blufpoker met Amerikaanse soldaten in Europa: wil hij ze echt terugtrekken? - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSzdVaDRKQ0lta05pRXJpcEFlTHNnWGhWSUNsNmQtSjJoX3hJcVRfODVyTWtYR2FDOUZudTNjSWRCZVR4eU1nc25naE9VUlhDblhkT0tpUmVocDZ3LW5aemhQaW82MVBZU2dBaFJpQkhLQUVsYWM5UUtBc1JqaWF5bms0bDZUNElWTFdfdWZJQTZUMlRsSmZ6SEpybXBnN0V2RHlKUVJfemJGSE9jRzlLTTUyUW1WUG1sQ2JOY1Fmc2pvc0ROekh0QlRQdVV0NUpoRXhTM0NPdTE?oc=5",
+        "source": "standaard",
+        "name_only": true
+      },
+      {
+        "title": "Trump zou ruim drie weken wegblijven uit het Witte Huis, vermoedelijk viert hij kerstmis in luxeresort Mar-a-Lago",
+        "url": "https://www.hln.be/buitenland/trump-zou-ruim-drie-weken-wegblijven-uit-het-witte-huis-vermoedelijk-viert-hij-kerstmis-in-luxeresort-mar-a-lago~a79c6d94/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "‘Hopelijk begint hij met Trumps belastingaangiftes te airdroppen’: nieuwe woordvoerder van Witte Huis blijft toch vooral de man achter Signalgate",
+        "url": "https://www.demorgen.be/nieuws/hopelijk-begint-hij-met-trumps-belastingaangiftes-te-airdroppen-nieuwe-woordvoerder-van-witte-huis-blijft-toch-vooral-de-man-achter-signalgate~be21cfb0/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Trump laat naar alle Fed-bestuurders mail sturen om renteverlaging te eisen, terwijl verhoging op komst lijkt",
+        "url": "https://www.demorgen.be/nieuws/trump-laat-naar-alle-fed-bestuurders-mail-sturen-om-renteverlaging-te-eisen-terwijl-verhoging-op-komst-lijkt~b64e4cb7/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Door te breken met Trump gokt Zelensky op winst, maar hij ziet één ding over het hoofd",
+        "url": "https://www.gva.be/buitenland/door-te-breken-met-trump-gokt-zelensky-op-winst-maar-hij-ziet-een-ding-over-het-hoofd/165843416.html",
+        "source": "gva",
+        "name_only": true
+      },
+      {
+        "title": "Mens van het Jaar: James Talarico, de man die Musk, Trump en het hele establishment in Washington versloeg - Knack",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZUx5WW1CZjZNMXgwZjhnbUZKOE5QOFlPS1cwT0JQSFlKSjltbzRvdm4zSWw3cGFBcVo2bWdXcVgzZllZMUVIbnFkczhRcnlTS2JrWG10ejc0N0tIV2M4NXBCQXhMZ0NiQnhXaGhrZzFFN3o2Rk9JTXNrUld3bk1BS2RtU3h6SGtveFZpRy02czNUNXo5bk5EY1ZNWEJYakhPVnViR19GYXEwOXJQSGk3dGVsVkhzZDBHS1VDalV0WXd0Y0tYSVJZeVRVelB0b1B0d1U4cEpR?oc=5",
+        "source": "knack",
+        "name_only": true
+      },
+      {
+        "title": "Alexandria Ocasio-Cortez ne briguera pas la Maison-Blanche en 2028… ce qui est une bonne nouvelle pour les Démocrates",
+        "url": "https://www.lalibre.be/international/amerique/2026/12/09/alexandria-ocasio-cortez-ne-briguera-pas-la-maison-blanche-en-2028-ce-qui-est-une-bonne-nouvelle-pour-les-democrates-ONAUYDFK6VCU5ENQMULDLX4T3I/",
+        "source": "lalibre",
+        "name_only": false
+      },
+      {
+        "title": "Trump envoie son assistante réclamer une baisse des taux à la Fed : \"C'est une escalade\"",
+        "url": "https://www.lalibre.be/economie/conjoncture/2026/12/09/trump-envoie-son-assistante-reclamer-une-baisse-des-taux-a-la-fed-cest-une-escalade-AG5G74K4SBHY7FL2DB4AH66PEM/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Sebastian Stan : \"Je ne suis pas vraiment surpris par ce qui se passe actuellement aux Etats-Unis. Nous avions vu juste sur Donald Trump…\"",
+        "url": "https://www.lalibre.be/culture/cinema/films/2026/12/09/sebastian-stan-je-ne-suis-pas-vraiment-surpris-par-ce-qui-se-passe-actuellement-aux-etats-unis-nous-avions-vu-juste-sur-donald-trump-Z6XD36XOB5HFHE7A75UCMYJYII/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Quand le pari à 2,5 milliards de dollars de Trump Media sur le bitcoin tourne au vinaigre - L'Echo",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNNzc0T2VieUk0dTY0MmE1dFVxYW5TeE9pTVYzZEtPNVVHXy0wQk96QUNhTzNfYWNrMTRuTHk4eDlocjRwdFZ5NnBXOHVJV2EyUE8zZm9TWm93NTh2RHJ4eGpsRWZWQ2wtME5pdndNcXJCSXVEVWtsSi1KNXlMQTBoRzBSNmNkT0ZfdFdSbmMtMEwyZzR3cnd2XzJMYjlhdXcyS01jenB5TUMwUDR0TzhyNGtxUGZERlN1QVVYZTZ3V3dpM3pHbmhzWEd2ZnRCQmNRSmE3aElUNHJteGs0blpUT0VEVUE4SDBnUXZhRzd1aWVHU1NFUWlENVBYaHQ?oc=5",
+        "source": "lecho",
+        "name_only": true
+      },
+      {
+        "title": "Trump eist in e-mail aan Fed-toplui renteverlaging - De Tijd",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa2lubTZpeDdkSy01VXpOOTlCS01TSk03a0VvSWRLdDFqYjljWGlJTHIzbWFfQUFXMXRDNGktdkJMaUszeDF4ZVR0VVRRYzFUZjYxdmFVWnl3a1RrRHpaczlIWUM0SHZ6c2pOVTJMOXlHeE9aZ0JIWXdDaGZLeU9EckJLSy11NUVwS2hkdG5DQXpBODljc0gyWm9XekQ4a1pPbzROZVVmRWRyNWQxczNWTjR2RQ?oc=5",
+        "source": "detijd_g",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump exhorte les responsables de la Fed à baisser les taux d’intérêt - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM2oxS04wZXR0N1dPMlRKODFuUGlUUV9POC1Dd2xNYXQtcGlpMG9CMTNhYjFwZzJrSDVqbEhCWGYxS2duRVdyUDU5Q2tRQ1hGQ2w4UkhQOGtMVms0QnV2ZzdkOGZEVWZZaTh6UEZXQmZNM2ZWMnZKSjZnaEFvUWc4V2U2Vk5SQmJyQ1dsZU1RUFFSTW5MSUNma25qYTFQaGZpZF9yUFFHaVp6QldsWXo1UGNGVEFUcHkwd1VuZ2t3?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      }
+    ],
+    "comparisons": {
+      "trump": 10,
+      "putin": 4,
+      "macron": 1,
+      "netanyahu": 2,
+      "zelensky": 0,
+      "rutte": 0,
+      "von_der_leyen": 1,
+      "de_wever": 2,
+      "bouchez": 3,
+      "magnette": 2,
+      "prevot": 0,
+      "rousseau": 0,
+      "francken": 3,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 4,
+      "verlinden": 29
+    },
+    "wide_comparisons": {
+      "trump": 16,
+      "putin": 9,
+      "macron": 1,
+      "netanyahu": 4,
+      "zelensky": 2,
+      "rutte": 0,
+      "von_der_leyen": 1,
+      "de_wever": 3,
+      "bouchez": 3,
+      "magnette": 2,
+      "prevot": 0,
+      "rousseau": 0,
+      "francken": 5,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 5,
+      "verlinden": 36
+    },
+    "themes": {
+      "war": 25,
+      "crime": 51,
+      "eu": 35,
+      "politics": 52,
+      "be_gov": 23,
+      "culture": 17,
+      "tech": 22,
+      "economy": 27,
+      "sports": 33,
+      "health": 0,
+      "climate": 9,
+      "migration": 3,
+      "education": 7,
+      "weather": 9
+    },
+    "wide_themes": {
+      "war": 40,
+      "crime": 65,
+      "eu": 47,
+      "politics": 77,
+      "be_gov": 30,
+      "culture": 26,
+      "tech": 45,
+      "economy": 37,
+      "sports": 60,
+      "health": 1,
+      "climate": 10,
+      "migration": 3,
+      "education": 10,
+      "weather": 16
+    }
   }
 ]
