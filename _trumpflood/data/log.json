@@ -147791,5 +147791,574 @@
       "education": 10,
       "weather": 16
     }
+  },
+  {
+    "date": "2026-12-10",
+    "generated_at": "2026-12-10T19:52:35+01:00",
+    "last_checked_at": "2026-12-10T19:52:35+01:00",
+    "total_articles": 873,
+    "trump_articles": 8,
+    "percentage": 0.9,
+    "core_percentage": 0.9,
+    "core_percentage_name": 0.9,
+    "trump_articles_expanded": 10,
+    "core_percentage_expanded": 1.1,
+    "indirect_references": 2,
+    "wide_total_articles": 1246,
+    "wide_trump_articles": 16,
+    "wide_percentage": 1.3,
+    "wide_trump_articles_expanded": 18,
+    "wide_percentage_expanded": 1.4,
+    "macro_percentage": 1.5,
+    "qualifying_outlets": 32,
+    "core_outlets_total": 19,
+    "core_outlets_active": 19,
+    "active_core_fraction": 1.0,
+    "cross_outlet_dup_headlines": 43,
+    "cross_outlet_dup_groups": 21,
+    "cross_outlet_dup_rate": 4.9,
+    "zone": "dry",
+    "label": "The zone is dry",
+    "narrative": "Below a normal president's ordinary day.",
+    "rank": 3,
+    "n_people": 17,
+    "dominance": 0.14,
+    "breadth": 0.37,
+    "deviation": 0.62,
+    "smoothed_pct": 1.37,
+    "assessment_method": "composite",
+    "thresholds_version": "natural-breakpoints-2026-07-11",
+    "pattern_version": "s-genitive-2026-07-11",
+    "theme_rank": 12,
+    "n_themes": 15,
+    "sources": {
+      "google_nl": {
+        "fetched": 34,
+        "today": 31,
+        "kept": 31,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr": {
+        "fetched": 34,
+        "today": 28,
+        "kept": 28,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_politics": {
+        "fetched": 49,
+        "today": 21,
+        "kept": 18,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_world": {
+        "fetched": 70,
+        "today": 39,
+        "kept": 33,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 6.06
+      },
+      "google_nl_business": {
+        "fetched": 70,
+        "today": 47,
+        "kept": 43,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_tech": {
+        "fetched": 47,
+        "today": 25,
+        "kept": 18,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_sport": {
+        "fetched": 70,
+        "today": 45,
+        "kept": 41,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.44
+      },
+      "google_fr_politics": {
+        "fetched": 36,
+        "today": 16,
+        "kept": 16,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_world": {
+        "fetched": 70,
+        "today": 31,
+        "kept": 25,
+        "trump": 3,
+        "trump_expanded": 3,
+        "share": 12.0
+      },
+      "google_fr_business": {
+        "fetched": 70,
+        "today": 32,
+        "kept": 29,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 3.45
+      },
+      "vrt": {
+        "fetched": 50,
+        "today": 43,
+        "kept": 43,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "standaard": {
+        "fetched": 100,
+        "today": 92,
+        "kept": 73,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 1.37
+      },
+      "hln": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 30,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 3.33
+      },
+      "demorgen": {
+        "fetched": 28,
+        "today": 25,
+        "kept": 25,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 8.0
+      },
+      "nieuwsblad": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "gva": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.0
+      },
+      "hbvl": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.0
+      },
+      "knack": {
+        "fetched": 100,
+        "today": 42,
+        "kept": 39,
+        "trump": 1,
+        "trump_expanded": 2,
+        "share": 2.56
+      },
+      "sporza": {
+        "fetched": 20,
+        "today": 19,
+        "kept": 19,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bruzz": {
+        "fetched": 100,
+        "today": 22,
+        "kept": 22,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtbf": {
+        "fetched": 20,
+        "today": 17,
+        "kept": 17,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lalibre": {
+        "fetched": 100,
+        "today": 88,
+        "kept": 88,
+        "trump": 1,
+        "trump_expanded": 2,
+        "share": 1.14
+      },
+      "lecho": {
+        "fetched": 100,
+        "today": 77,
+        "kept": 77,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "dhnet": {
+        "fetched": 100,
+        "today": 99,
+        "kept": 99,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "septsursept": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 30,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bx1": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "detijd_g": {
+        "fetched": 100,
+        "today": 50,
+        "kept": 43,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lesoir_g": {
+        "fetched": 100,
+        "today": 52,
+        "kept": 47,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sudinfo_g": {
+        "fetched": 100,
+        "today": 50,
+        "kept": 45,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lavenir_g": {
+        "fetched": 100,
+        "today": 40,
+        "kept": 40,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtl_g": {
+        "fetched": 100,
+        "today": 42,
+        "kept": 40,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.5
+      },
+      "trends_g": {
+        "fetched": 81,
+        "today": 25,
+        "kept": 16,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "tendances_g": {
+        "fetched": 100,
+        "today": 51,
+        "kept": 21,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      }
+    },
+    "core_sources": [
+      "demorgen",
+      "detijd_g",
+      "dhnet",
+      "hbvl",
+      "hln",
+      "knack",
+      "lalibre",
+      "lavenir_g",
+      "lecho",
+      "lesoir_g",
+      "nieuwsblad",
+      "rtbf",
+      "rtl_g",
+      "septsursept",
+      "standaard",
+      "sudinfo_g",
+      "tendances_g",
+      "trends_g",
+      "vrt"
+    ],
+    "matches": [
+      {
+        "title": "Trump is geen fanaticus, maar hij omringt zich wel met fanatici. Net dat maakt hem zo gevaarlijk - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbllMYnM0Q21SZi13NllCQmJ2elZ0QUNaMmZZWll1Z25LVHk2ZXZsckpwV3Y4bnlZSmpKOTQwYW10SjNPU3JORVRzZ1JkUGFUSjlpYVQxYVVtWG5veTN1LVFkUllBUlJFUmNRTWw3M0w3UkdDTTBxeTVXS3JkMGhiRjVCWkxONHVwVUwxZ2NzOEtwUGJxOW9ITGRKSm10Um15NllZaUdCMDA5YjdtQ3BvdzB1aUdBZmhRVFZuMzNsZmhhQmtaOHgxYWRJemlFTnNCd2I5TFZzZVVJNkk?oc=5",
+        "source": "standaard",
+        "name_only": true
+      },
+      {
+        "title": "Trump feliciteert AOC voor haar opmars van barvrouw tot mogelijk Amerikaans senator",
+        "url": "https://www.hln.be/buitenland/trump-feliciteert-aoc-voor-haar-opmars-van-barvrouw-tot-mogelijk-amerikaans-senator~a79c6d94/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "Live - Trump: ‘VS en China zullen handelsbestand verlengen’ • Regering-Trump pakt accreditatierecht rechtenfaculteiten af door diversiteitsbeleid",
+        "url": "https://www.demorgen.be/snelnieuws/live-volgens-trump-zullen-vs-en-china-handelsbestand-verlengen~b13cc951/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Trump houdt vol dat Poetin echt vrede wil. Europa gelooft er niets van",
+        "url": "https://www.demorgen.be/oorlog-in-oekraine/trump-houdt-vol-dat-poetin-echt-vrede-wil-europa-gelooft-er-niets-van~bf40aef3/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "LIVE VS. President Trump benoemd tot ere-FBI-agent",
+        "url": "https://www.hbvl.be/buitenland/live-vs.-president-trump-benoemd-tot-ere-fbi-agent/151623011.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "Waarom Alexandria ‘AOC’ Ocasio-Cortez niet voor het Witte Huis gaat - Knack",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQWJqRjFUdG42amFVQTBQbElyZE1WR00yWDBEYk1zY21zWEdaZ0QwNlZxeThxTVF6RGs0SVg0MmN0NjV6NTI4MjNuVExfQUpUcTNQM0NmeVNXVlkyTF9xT0UzVUd0UE91UGEyNzMzdUgzSmR4Z0JCOTZFMGRNN2NNTW50N25mamJmU2Q2aXpMSFN0YThLWWh2aDRuN0RLcmxsRlhn?oc=5",
+        "source": "knack",
+        "name_only": false
+      },
+      {
+        "title": "Live President Trump: Trump haalt uit naar Amerikaanse centrale bank na renteverhoging - Knack",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNanpoSk9ZTlp5aUkzT1hrSHBkeXBpaXFjYXpvNzNsMVFTbkVFQVRBdm02RW16NWF5OWFGN2h3WDlsbllhVl9RNHU1Y3BjRDlyeG1lcDUtOE1Cckhqem5LLXVXUDhJQ0lOdjNXZmVQWTk3LXNPMm1qdDJZYkg2WGtqUVZRSE90eDJJdzJWTkctVmgxZGZxRVBuNkIwb0k0ZzNvR2dUTUQyRG5OQzkya1dVaXI2ZFgwajZtaEctaGlCSHFvMElLMUc0ZHJvd0l3YlE0TTctTktfMUxuX00?oc=5",
+        "source": "knack",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump est désormais \"agent spécial du FBI\" : \"Je vais quitter la présidence et faire ça. Je préfère ce travail\"",
+        "url": "https://www.lalibre.be/international/amerique/2026/12/10/donald-trump-est-desormais-agent-special-du-fbi-je-vais-quitter-la-presidence-et-faire-ca-je-prefere-ce-travail-PYSL45BLERCC5KAQFUJ2O2H3I4/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Une Trump Tower contre des droits de douane plus bas ? Le deal qui interroge",
+        "url": "https://www.lalibre.be/economie/conjoncture/2026/12/10/une-trump-tower-pour-amadouer-donald-trump-et-faire-baisser-les-droits-de-douane-le-coup-de-poker-du-vietnam-APFM6ABLD5HNNMACMHANMKB754/",
+        "source": "lalibre",
+        "name_only": false
+      },
+      {
+        "title": "\"La plomberie vous a donné toute cette force\" : l'hommage de Trump à un héros du vol flydubai - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbGFrNEtpcDNPOWgza1M2YW8xeXNLazExTVBlRkNpWFBjU3dTbldtTThxRjBwQ0FPUjlWRzZJQzJUZTh3ZVFUSHFDbUFucXhWa2dobmxlZVU1UmVJSmU1SG1FdDZjS1Z3dHQwclREVFFiM1ZTc29WZXEwMmdaREVHMWFiNWtpcm1xM3lzU28wS3d0Tl9YckgxX0RwdTN3VDZ5UDZSVEFvTGtWZ2djY2FWX0RVWG5aMm1PQlBWVEpOQkJMbms2d3pzblln?oc=5",
+        "source": "rtl_g",
+        "name_only": true
+      }
+    ],
+    "wide_matches": [
+      {
+        "title": "“Voor het eerst tonen Republikeinen hun tanden”: Greet De Keyser ziet Trump botsen op een nieuwe politieke realiteit - HLN",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONFlEWjJjaHliSkhwcWFKNml1dlM0cWZoTzAxZUF0MDFJS2dUMVR5V1dMX19SZ05hMGIxX1R3UmxhQmZvUHNTRVp3MmJYNkpvMVF2eXFJUmN0alMtVUpYaTRXbFd2TXg2NG8tOS1pUmIxQXBqcmRJUDJ6dU5EMnJ0UTgzN3R1LXhHX0N3UldjVWs3RTkyLU0wbGFMN1NjT1I5MHBaUzlHN2lhVl9DYjkyRHM0TlhUQXlUcWxta3ZXb1JpZmgxcDdwejJhRmdybHh5T1NyNEtlQ3h0X3VXLTZRbWtnTTE3ejBM?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "Nobelprijswinnares noemt kritiek van Trump “onverantwoordelijk” - Nieuwsblad",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd3FYZWt1U0pmcFpnOEd4aWQ5aFdDT1p3RTJwMjhUVzZvMkFubEluQ1BqQjU4NVlMemFmS2dpYU1TMmpZbFV3SEdCZUQtVEdGMTJsblZvZU9BYWsybl9nMmF3OWhwMmRNcTBFWlNiTkU2YXg1Tkt0WWc3ZXdkQVBKbVhlRk9adGVEUUwza09uTTNBcE9KdFlIOHZoN1RPczByLWxYMm03Y3R0UFZXV3c?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "“Fifa reikt vredesprijs dit jaar niet uit na controverse over toewijzing aan Trump” - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdFBFenVWdUJ4aXNIaGY4U1RIdFRSdzlEbTFqVE5EbExhZ08ybTFfQ05hNm14WFdDRDhNMDI1QmlBVFpTQ3d4b3NiSldVZEhOUHRmZnFSQWlGQmRJRXFmbV9GdDE2eFRFTlFuSkNXSVh5TS1haE1mSkd3aHcyZV9kU0w4X19UVk1PUXIxYnZqallrRjZBaE9FLU83OWJzZ0dFMzdVQldBT0pfcDZNR3JQRUVkTFBzVmdtYWdWaDlJMVNMNHdDNmc?oc=5",
+        "source": "google_nl_sport",
+        "name_only": true
+      },
+      {
+        "title": "« Je vais quitter la présidence et faire ça » : Trump nommé « agent spécial du FBI » (photos) - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRjdzcncwbFdiMjdlMWV2aS15QzMwb0RlVkhEZlAzajB1MEd4M1hPN3p1ZHNZQ3VJRlRQdGdHVVB3THVrbVNMX2JFWG40dmdaVkFXQi0zdTl6NmdzZ3pnMmpNODFmTHhKR1VzY2M4dE5IZkx0WWt4NGYweTRvNXBUckVVRnBjUTlPcFo4WmNNa0RIOFVOZ1NUbmtXeHB4WXJmallBRlU1Z0xYc09ETWM5bGJ4cVRJSDdwWmhCWXgwaw?oc=5",
+        "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "« La plomberie vous a donné toute cette force » : l’hommage de Trump à un héros du vol flydubai - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcmc1ZmVGTDhRWGx1SjNTVHIyUnd5S2YzVG8tcmZjLW0xV2xvOTgybUtpNE9icVZSNTFOWk5fT3JKcUdhZlNQemYzR29SUGl6a3NFNGJjZEduWUVGSlY5bFNDV2I4V1NvWXJYSzlGWUk0b1ZFamtxMm1jQk1KRHZPVUJObzdhMUNjZ1VnVGFmVVBYd2NvTDJzYVF1TlF4SHZia2ZIdndrMmlOMHV5TEVpSEU1cTJMcG1aay1CYm5NTzYtMG1oWFFGdy13REFTTzU1a1VlZ29LaE01OUdZaHc?oc=5",
+        "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "Le mail que Trump a ignoré quelques jours avant d'attaquer l'Iran - L'essentiel",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOFgwSlpRZzJLUV9IdjhubTlrSHpoQkJ3NFlacXFSSHhNR2U2TUZ0TDM0YVYweHI1MTdKWTFFQUM1OXJBRnppMWZ4bEZfQ0FXM21vZ2ZrNjdqdW85bXlXMnAxMXdLdVJ1cHBtY250VzRITWZ0R1dGWUYwRnJ0dTFScWNvZFBycG9qWFRlOHhsVkdYUWhtV0Exb3I3Nk5yZ2xnRDBhQUV3TndMVllmR0VVVGZRRkNyWVlXeXhlLTBR?oc=5",
+        "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "“Sa toute-puissance a disparu”: Trump commence à faire face à une rébellion au sein des républicains - 7sur7.be",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdDAyTmI2Mkw5MmpFYjFZN3p0R2kxb1hxU3RSbWtQN0k3SFV5aW9wOXB5R1F1RDlsc3gwQmxnRWtVRENTTXp5ODBKYmhYNG9mMmdqMUJ1eEE0RG9PWVRtM0tzbU1la3U2R3dxSFIwd05CU3RhRjB3eUlxNlh1aWRYM1lzWnhFcHFrU1h2YkVicTlfWnpmeV9kNDNSZ1MxSHg1RjBUakhQYjVNWnd0bUlWNEphTnpyVnNfeXl1QTRkbE90WHFxMjQ3QThEXzE0c1k?oc=5",
+        "source": "google_fr_business",
+        "name_only": true
+      },
+      {
+        "title": "Trump is geen fanaticus, maar hij omringt zich wel met fanatici. Net dat maakt hem zo gevaarlijk - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbllMYnM0Q21SZi13NllCQmJ2elZ0QUNaMmZZWll1Z25LVHk2ZXZsckpwV3Y4bnlZSmpKOTQwYW10SjNPU3JORVRzZ1JkUGFUSjlpYVQxYVVtWG5veTN1LVFkUllBUlJFUmNRTWw3M0w3UkdDTTBxeTVXS3JkMGhiRjVCWkxONHVwVUwxZ2NzOEtwUGJxOW9ITGRKSm10Um15NllZaUdCMDA5YjdtQ3BvdzB1aUdBZmhRVFZuMzNsZmhhQmtaOHgxYWRJemlFTnNCd2I5TFZzZVVJNkk?oc=5",
+        "source": "standaard",
+        "name_only": true
+      },
+      {
+        "title": "Trump feliciteert AOC voor haar opmars van barvrouw tot mogelijk Amerikaans senator",
+        "url": "https://www.hln.be/buitenland/trump-feliciteert-aoc-voor-haar-opmars-van-barvrouw-tot-mogelijk-amerikaans-senator~a79c6d94/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "Live - Trump: ‘VS en China zullen handelsbestand verlengen’ • Regering-Trump pakt accreditatierecht rechtenfaculteiten af door diversiteitsbeleid",
+        "url": "https://www.demorgen.be/snelnieuws/live-volgens-trump-zullen-vs-en-china-handelsbestand-verlengen~b13cc951/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Trump houdt vol dat Poetin echt vrede wil. Europa gelooft er niets van",
+        "url": "https://www.demorgen.be/oorlog-in-oekraine/trump-houdt-vol-dat-poetin-echt-vrede-wil-europa-gelooft-er-niets-van~bf40aef3/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "LIVE VS. President Trump benoemd tot ere-FBI-agent",
+        "url": "https://www.gva.be/buitenland/live-vs.-president-trump-benoemd-tot-ere-fbi-agent/76845705.html",
+        "source": "gva",
+        "name_only": true
+      },
+      {
+        "title": "LIVE VS. President Trump benoemd tot ere-FBI-agent",
+        "url": "https://www.hbvl.be/buitenland/live-vs.-president-trump-benoemd-tot-ere-fbi-agent/151623011.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "Waarom Alexandria ‘AOC’ Ocasio-Cortez niet voor het Witte Huis gaat - Knack",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQWJqRjFUdG42amFVQTBQbElyZE1WR00yWDBEYk1zY21zWEdaZ0QwNlZxeThxTVF6RGs0SVg0MmN0NjV6NTI4MjNuVExfQUpUcTNQM0NmeVNXVlkyTF9xT0UzVUd0UE91UGEyNzMzdUgzSmR4Z0JCOTZFMGRNN2NNTW50N25mamJmU2Q2aXpMSFN0YThLWWh2aDRuN0RLcmxsRlhn?oc=5",
+        "source": "knack",
+        "name_only": false
+      },
+      {
+        "title": "Live President Trump: Trump haalt uit naar Amerikaanse centrale bank na renteverhoging - Knack",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNanpoSk9ZTlp5aUkzT1hrSHBkeXBpaXFjYXpvNzNsMVFTbkVFQVRBdm02RW16NWF5OWFGN2h3WDlsbllhVl9RNHU1Y3BjRDlyeG1lcDUtOE1Cckhqem5LLXVXUDhJQ0lOdjNXZmVQWTk3LXNPMm1qdDJZYkg2WGtqUVZRSE90eDJJdzJWTkctVmgxZGZxRVBuNkIwb0k0ZzNvR2dUTUQyRG5OQzkya1dVaXI2ZFgwajZtaEctaGlCSHFvMElLMUc0ZHJvd0l3YlE0TTctTktfMUxuX00?oc=5",
+        "source": "knack",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump est désormais \"agent spécial du FBI\" : \"Je vais quitter la présidence et faire ça. Je préfère ce travail\"",
+        "url": "https://www.lalibre.be/international/amerique/2026/12/10/donald-trump-est-desormais-agent-special-du-fbi-je-vais-quitter-la-presidence-et-faire-ca-je-prefere-ce-travail-PYSL45BLERCC5KAQFUJ2O2H3I4/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Une Trump Tower contre des droits de douane plus bas ? Le deal qui interroge",
+        "url": "https://www.lalibre.be/economie/conjoncture/2026/12/10/une-trump-tower-pour-amadouer-donald-trump-et-faire-baisser-les-droits-de-douane-le-coup-de-poker-du-vietnam-APFM6ABLD5HNNMACMHANMKB754/",
+        "source": "lalibre",
+        "name_only": false
+      },
+      {
+        "title": "\"La plomberie vous a donné toute cette force\" : l'hommage de Trump à un héros du vol flydubai - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbGFrNEtpcDNPOWgza1M2YW8xeXNLazExTVBlRkNpWFBjU3dTbldtTThxRjBwQ0FPUjlWRzZJQzJUZTh3ZVFUSHFDbUFucXhWa2dobmxlZVU1UmVJSmU1SG1FdDZjS1Z3dHQwclREVFFiM1ZTc29WZXEwMmdaREVHMWFiNWtpcm1xM3lzU28wS3d0Tl9YckgxX0RwdTN3VDZ5UDZSVEFvTGtWZ2djY2FWX0RVWG5aMm1PQlBWVEpOQkJMbms2d3pzblln?oc=5",
+        "source": "rtl_g",
+        "name_only": true
+      }
+    ],
+    "comparisons": {
+      "trump": 8,
+      "putin": 20,
+      "macron": 2,
+      "netanyahu": 1,
+      "zelensky": 8,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 8,
+      "bouchez": 1,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 0,
+      "francken": 0,
+      "crevits": 1,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 15
+    },
+    "wide_comparisons": {
+      "trump": 16,
+      "putin": 29,
+      "macron": 5,
+      "netanyahu": 3,
+      "zelensky": 10,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 14,
+      "bouchez": 1,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 0,
+      "francken": 0,
+      "crevits": 2,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 22
+    },
+    "themes": {
+      "war": 37,
+      "crime": 39,
+      "eu": 52,
+      "politics": 36,
+      "be_gov": 27,
+      "culture": 35,
+      "tech": 23,
+      "economy": 41,
+      "sports": 40,
+      "health": 15,
+      "climate": 8,
+      "migration": 2,
+      "education": 2,
+      "weather": 11
+    },
+    "wide_themes": {
+      "war": 62,
+      "crime": 52,
+      "eu": 77,
+      "politics": 61,
+      "be_gov": 39,
+      "culture": 39,
+      "tech": 39,
+      "economy": 60,
+      "sports": 70,
+      "health": 26,
+      "climate": 17,
+      "migration": 6,
+      "education": 6,
+      "weather": 16
+    }
   }
 ]
