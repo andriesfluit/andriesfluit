@@ -148360,5 +148360,622 @@
       "education": 6,
       "weather": 16
     }
+  },
+  {
+    "date": "2026-12-11",
+    "generated_at": "2026-12-11T21:03:24+01:00",
+    "last_checked_at": "2026-12-11T21:03:24+01:00",
+    "total_articles": 884,
+    "trump_articles": 14,
+    "percentage": 1.6,
+    "core_percentage": 1.6,
+    "core_percentage_name": 1.6,
+    "trump_articles_expanded": 14,
+    "core_percentage_expanded": 1.6,
+    "indirect_references": 0,
+    "wide_total_articles": 1249,
+    "wide_trump_articles": 22,
+    "wide_percentage": 1.8,
+    "wide_trump_articles_expanded": 22,
+    "wide_percentage_expanded": 1.8,
+    "macro_percentage": 2.0,
+    "qualifying_outlets": 32,
+    "core_outlets_total": 19,
+    "core_outlets_active": 19,
+    "active_core_fraction": 1.0,
+    "cross_outlet_dup_headlines": 52,
+    "cross_outlet_dup_groups": 26,
+    "cross_outlet_dup_rate": 5.9,
+    "zone": "puddles",
+    "label": "Puddles are forming",
+    "narrative": "A top-four figure in today's mix.",
+    "rank": 3,
+    "n_people": 17,
+    "dominance": 0.19,
+    "breadth": 0.47,
+    "deviation": 1.19,
+    "smoothed_pct": 1.31,
+    "assessment_method": "composite",
+    "thresholds_version": "natural-breakpoints-2026-07-11",
+    "pattern_version": "s-genitive-2026-07-11",
+    "theme_rank": 10,
+    "n_themes": 15,
+    "sources": {
+      "google_nl": {
+        "fetched": 34,
+        "today": 34,
+        "kept": 34,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.94
+      },
+      "google_fr": {
+        "fetched": 34,
+        "today": 29,
+        "kept": 29,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_politics": {
+        "fetched": 33,
+        "today": 14,
+        "kept": 13,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 7.69
+      },
+      "google_nl_world": {
+        "fetched": 70,
+        "today": 34,
+        "kept": 28,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 7.14
+      },
+      "google_nl_business": {
+        "fetched": 70,
+        "today": 47,
+        "kept": 42,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_tech": {
+        "fetched": 46,
+        "today": 26,
+        "kept": 18,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_sport": {
+        "fetched": 70,
+        "today": 34,
+        "kept": 30,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_politics": {
+        "fetched": 43,
+        "today": 24,
+        "kept": 24,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 4.17
+      },
+      "google_fr_world": {
+        "fetched": 70,
+        "today": 29,
+        "kept": 25,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 4.0
+      },
+      "google_fr_business": {
+        "fetched": 70,
+        "today": 34,
+        "kept": 28,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "vrt": {
+        "fetched": 50,
+        "today": 46,
+        "kept": 46,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "standaard": {
+        "fetched": 100,
+        "today": 93,
+        "kept": 61,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "hln": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 30,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 6.67
+      },
+      "demorgen": {
+        "fetched": 28,
+        "today": 23,
+        "kept": 23,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 4.35
+      },
+      "nieuwsblad": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 4.0
+      },
+      "gva": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 4.0
+      },
+      "hbvl": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.0
+      },
+      "knack": {
+        "fetched": 100,
+        "today": 59,
+        "kept": 59,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sporza": {
+        "fetched": 20,
+        "today": 17,
+        "kept": 17,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bruzz": {
+        "fetched": 100,
+        "today": 27,
+        "kept": 27,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtbf": {
+        "fetched": 20,
+        "today": 17,
+        "kept": 17,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lalibre": {
+        "fetched": 100,
+        "today": 78,
+        "kept": 78,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 2.56
+      },
+      "lecho": {
+        "fetched": 100,
+        "today": 73,
+        "kept": 72,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "dhnet": {
+        "fetched": 100,
+        "today": 97,
+        "kept": 97,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 2.06
+      },
+      "septsursept": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 30,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bx1": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "detijd_g": {
+        "fetched": 100,
+        "today": 59,
+        "kept": 51,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lesoir_g": {
+        "fetched": 100,
+        "today": 42,
+        "kept": 37,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 5.41
+      },
+      "sudinfo_g": {
+        "fetched": 100,
+        "today": 42,
+        "kept": 37,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.7
+      },
+      "lavenir_g": {
+        "fetched": 100,
+        "today": 60,
+        "kept": 60,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtl_g": {
+        "fetched": 100,
+        "today": 42,
+        "kept": 38,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "trends_g": {
+        "fetched": 81,
+        "today": 37,
+        "kept": 28,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "tendances_g": {
+        "fetched": 100,
+        "today": 49,
+        "kept": 20,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 5.0
+      }
+    },
+    "core_sources": [
+      "demorgen",
+      "detijd_g",
+      "dhnet",
+      "hbvl",
+      "hln",
+      "knack",
+      "lalibre",
+      "lavenir_g",
+      "lecho",
+      "lesoir_g",
+      "nieuwsblad",
+      "rtbf",
+      "rtl_g",
+      "septsursept",
+      "standaard",
+      "sudinfo_g",
+      "tendances_g",
+      "trends_g",
+      "vrt"
+    ],
+    "matches": [
+      {
+        "title": "Trump kondigt tijdelijk bestand in Oekraïne aan, maar kolonel Housen is sceptisch: “De kans op vredige feestdagen is bijzonder klein”",
+        "url": "https://www.hln.be/buitenland/trump-kondigt-tijdelijk-bestand-in-oekraine-aan-maar-kolonel-housen-is-sceptisch-de-kans-op-vredige-feestdagen-is-bijzonder-klein~aefc8ae0/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "Trump: “Poetin heeft ingestemd met staakt-het-vuren tijdens de jaarwisseling”",
+        "url": "https://www.hln.be/buitenland/trump-poetin-heeft-ingestemd-met-staakt-het-vuren-tijdens-de-jaarwisseling~a93df6b5/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "Live - Rusland akkoord met staakt-het-vuren rond jaarwisseling • Trump belt na Poetin nu ook Zelensky",
+        "url": "https://www.demorgen.be/oorlog-in-oekraine/live-rusland-akkoord-met-staakt-het-vuren-rond-jaarwisseling-trump-belt-na-poetin-nu-ook-zelensky~b38bed0a/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Poetin en Trump komen tot akkoord over dubbel staakt-het-vuren in Oekraïne tijdens jaarwisseling",
+        "url": "https://www.nieuwsblad.be/buitenland/poetin-en-trump-komen-tot-akkoord-over-dubbel-staakt-het-vuren-in-oekrane-tijdens-jaarwisseling/166033498.html",
+        "source": "nieuwsblad",
+        "name_only": true
+      },
+      {
+        "title": "LIVE OORLOG IN OEKRAÏNE. Trump overlegt met Zelensky nadat Poetin akkoord gaat met staakt-het-vuren tijdens jaarwisseling",
+        "url": "https://www.nieuwsblad.be/buitenland/live-oorlog-in-oekraine.-trump-overlegt-met-zelensky-nadat-poetin-akkoord-gaat-met-staakt-het-vuren-tijdens-jaarwisseling/27532830.html",
+        "source": "nieuwsblad",
+        "name_only": true
+      },
+      {
+        "title": "LIVE OORLOG IN OEKRAÏNE. Trump overlegt met Zelensky nadat Poetin akkoord gaat met staakt-het-vuren tijdens jaarwisseling",
+        "url": "https://www.hbvl.be/buitenland/live-oorlog-in-oekraine.-trump-overlegt-met-zelensky-nadat-poetin-akkoord-gaat-met-staakt-het-vuren-tijdens-jaarwisseling/44960637.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "Trump annonce un échange de 3.404 prisonniers et deux trèves entre la Russie et l'Ukraine",
+        "url": "https://www.lalibre.be/international/europe/guerre-ukraine-russie/2026/12/11/trump-annonce-un-echange-de-3404-prisonniers-et-deux-treves-entre-la-russie-et-lukraine-D5QLDBQTGNG7LETAT7VGULZ4II/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Le nouveau Premier ministre israélien tend la main à Donald Trump",
+        "url": "https://www.lalibre.be/international/moyen-orient/2026/12/11/le-nouveau-premier-ministre-israelien-tend-la-main-a-donald-trump-3QYDTZZWNZAM3PQURMWBUOLQBA/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Guerre en Ukraine : Donald Trump dit que Vladimir Poutine a accepté deux courtes trêves pour les fêtes, des échanges de prisonniers prévus",
+        "url": "https://www.dhnet.be/actu/monde/2026/12/11/guerre-en-ukraine-donald-trump-dit-que-vladimir-poutine-a-accepte-deux-courtes-treves-pour-les-fetes-des-echanges-de-prisonniers-prevus-YLV5UZNODNE57EZTVRPJIRIRIY/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "De nouveaux soupçons d’ingérence à la FIFA ? Un haut responsable de la sécurité aurait été viré sous ordre de Donald Trump",
+        "url": "https://www.dhnet.be/sports/football/2026/12/11/de-nouveaux-soupcons-dingerence-a-la-fifa-un-haut-responsable-de-la-securite-aurait-ete-vire-sous-ordre-de-donald-trump-VVSV6JP5VZEMNO7R7XSN4KZGYY/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "Nouveau gouvernement en Israël : Eisenkot reçoit les félicitations européennes et s’entretient avec Donald Trump - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQUlsdXBfSHl3bE5FZm1jeDBnXzRac05HbXZDdUxpZUk5Ujd0NjFlZHVKaVg0LUZoaWl6OG52NXQtanBfWUpSLXpBTmxWQlp4SmZsaEtnSzMxbkdjaExxVV9xR2VaczFfZ0FudTNnYmNQWmRwdm1BTjhxekJQT0pyWnl5N242R0lfQTFCS21sVndOdGN2ZXNEbGZfWll4ZkxFdWZNNVBiRXJNUUJ6TW0zcU1WeG02aW0wVzJGWGg4NkJjZ3B6Y1E?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      },
+      {
+        "title": "Conférence/débat : Trump, Poutine, Xi Jinping : l'U.E. au défi du… - Ath, 11 janv. 2027 - agenda lesoir",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUGJ1cTRBa0hVZ1BMbE1XbWowOTV3aVM4V01XLV80ZnpwMXlteVoyX2gzem81aXM1ZHV1LWNMTDhqN000MHhVa3lGYVZiWWdnNnNqM0cwSXRqSUhuXzRDMlZ5RW8waUxsdkNndkQ4V0FvM1RQUGdIeDNzNmRza3FJOV9rY2lKdzdXNHNDX1FSUUt0X2VxOVFMQ0ppeU8wQmtGOWF1RG1KTkdSdEtZNHJUb3R3X1JkSkdnbEVDcEQ0cEJndkVjUVVfU0s2aWJHUTd4Mk8wdA?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      },
+      {
+        "title": "Vers une accalmie dans la guerre en Ukraine durant les fêtes ? Donald Trump annonce que Vladimir Poutine a accepté deux courtes trêves - Sudinfo",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPREx4ckdhQkx2QzBDOEtKSTZrR0M4NlhFMEo0WkxNcUNTVWp5MW5TTE52LW1LUVlpZ2NiUDlhMGpfeC1ISGs2RHh6WmplZEVyaEdnXzlHZzlXWHZRZTFvanpmZE5PeXlubE9BNXdxMEVrX29WZDRBNWdJaUVKR3JYWHJpcmhucVYxaUxoSkh2Wk80VWNBZ3VSZkRfalUtTENjbGMzYkFwVHJoc2tFd0J5VWQwQ1FWWWdBVnJsU2ZocnZPRWs?oc=5",
+        "source": "sudinfo_g",
+        "name_only": true
+      },
+      {
+        "title": "La Fed défie Trump, et après ? “On devrait atteindre un pic d’ici le mois de juin 2027” - Trends-Tendances",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT21aWFoyNnVjSlVmWDE1SUI4X1dyV1NNUWxMU2NJX2x3QW5hejJxVzVMTkRkVjYwbXJJcjJtbGl0dVhpY0hhbl9ia1VxSlRXT1pweEVnbGlNS1lQU1ZOZ3k2NmpLVTRGYTZYS05VWk5TSW96NEF3ZUVTUHlsWGdweG5hRGVmdDhIT0J5dS1GUU9ENFI4S0Q1Y1RmRWJzS3QweWc?oc=5",
+        "source": "tendances_g",
+        "name_only": true
+      }
+    ],
+    "wide_matches": [
+      {
+        "title": "Poetin en Trump komen tot akkoord over dubbel staakt-het-vuren in Oekraïne tijdens jaarwisseling - Nieuwsblad",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNFotU3ZQWHhCTHdGZElRQm5QQVBXU21XbEZJMWdLaFpFckFIYzkxbEJTMWtvVnhRRzBMbUtXcTdsSnBOVE5HMTFLVVprYkY5MHRfMHNmUlJPaC00N1cxeVhQNXZTWW1sa1BiSWNudXBmdmJSNi13WGNLTUJXMjZYMEU0bVZnSnpLNzUyQVQ4UlVLT2Q5VXRZQzR0a0NMb0tKbXdmVDBxNFdQTHVyMXFheFR1ajR6cFJkb01walNlaHJQeVlJTy1zTnFQUE10YjNHMmJTUk82akd2WFgyb0RBNA?oc=5",
+        "source": "google_nl",
+        "name_only": true
+      },
+      {
+        "title": "Hoe Trump Oekraïne gebruikt als chantagemiddel bij onderhandelingen over begroting - NOS",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMFBsRldWUmNyeVllTE1zQ01ZY1ZrcjZIT0IwNkRoaF9ZTUVVNW5GTThaYlFiaDU4YVpxaTBIV2N4S2ZnWEliQmRRU2llbDdqLU0xd3BQTU9leTJOcG9nWTJoZDNXT2Y2T3F3a05aYWYyTUlJMjU0Nm5qWmpJV3dLVExWRXoyenRaVDAwbkp0TXVRZW54RTFxNlM0Q1BvMUJZU2N1cjRTby13ZUd4d0FFQ2ZGSQ?oc=5",
+        "source": "google_nl_politics",
+        "name_only": true
+      },
+      {
+        "title": "Trump heeft met Xi gebeld over moord op Chinese chef-kok, die in elkaar werd geslagen door tieners in New Yorkse metro - HLN",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONEJ3UTQ4d0J6UFZmYXZST1VqTU02RmVuSHVJWTNGTmpXaFI2VU96QXUzOXlpTzAzLTlxWkoxZ2dKZjFONHlDcHZkOEtWRExqVWhLcWJ2M3ZlS3U4aE9rZUUzbEdLMkhmOVl2Y2QzQ3hkd3V6ejhNUEtVTmZiUDZQNmJ6LW9BaENZWXpjTTVLeDRpbGtLcGVLd09iVW12WGVPT3RtLWlXZk1RVWQ5bG1WZUluTVhuQWhaRlU3NW9GTDlueFoxaDNPZ3gxXzh1X2IyZko2QWlMTXlOMmlKWUU0ZnduOS1TemdtY1FfaXR3?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "Ocasio-Cortez lijkt soms een beetje op Trump in zijn vroege politieke jaren (maar dan zonder racisme en corruptie) - De Morgen",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVzg5VW1GQUFxUndZbGY5LXRKaHYwc1lic1JmMWtnQjRfNkw3VzRSeW5TMzZrdVJISGpDM0dPQzhYZWIxMk9DWHcxV3VSSWtNU3YyLTZiQmd3dy11VGFjYmNmZERSY2ZJRmhNQ0hpZXpCM2s4cUpjWUdGNDl5NXpub1BBZXhNdVdiRlFYOTRVcGFMRTNPRm9kVS02QTlvUFA3eVdobUg5Z1BONktyY09LV00yUmR3dWtoYVQ0bk5LTmRWLWh0OUpWVmRiel9Xb19BNVd2Z05kX0pOSW9ieDJtOEo4T0JiNXBwLVZv?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "Floride | La Maison-Blanche défend la décision d’accueillir le G20 sur une propriété de Trump - La Presse",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQc2lOcFB1c2YzMU5JczAwSmw5YjNOZ0o2d3VVQzBrTVd3TXlnZ1hIVTE1TGtyM0ViWWM5d2pYMmh2T0ppeEhOVHJVZWwyeXdhNDRvNzZuWnRLRmVNNmx5enVhRk1GcHJ6UVFyVTBWYzZrcHJQdGZ0LUlDRS1LaXpQS0JrbUxpYkxEWlQxZ1NfLW8wRWZmOUxMMVVQX3ZrSXNjeXRrbUY5bXJPYmJ2M0N2UUpvNy1BdWc2M3lIZVJZbEpVM3Y5emkzdVpqOVdPLVFyMGlueHdkcjJFYmVHb0Vha3Z4VTg5ZEVxVU13?oc=5",
+        "source": "google_fr_politics",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump indique avoir eu une discussion « très productive » avec Vladimir Poutine et fait une annonce à propos de la guerre en Ukraine - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUHIxR2drSnYwcnRwU0FnQ3JvRFIzM2x1YzMzaXJRZk5zRm11NC1uTWozZmFyWHFDUlEzeVhOUDRuOHdnd2s3X21RdTh2QkUxWFBGNS13NzlQaDIxRnNheGtGWE9xMThrQ2NSUGhtWUV4c2ktcG9DaUZ6V2FBQi1tcXNfOFRpeEd6UjlaNDVYY1NKUW9xSk9RS1ljTG1pY3pRdFQ4NHIyR0RoV3ktOHdxYXhjTE9qLUg5Sk42Z1VrV1RfQUJyT0Eta3I5QnMyWDdpZjdyM1NtWVRLZEFl?oc=5",
+        "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "Trump kondigt tijdelijk bestand in Oekraïne aan, maar kolonel Housen is sceptisch: “De kans op vredige feestdagen is bijzonder klein”",
+        "url": "https://www.hln.be/buitenland/trump-kondigt-tijdelijk-bestand-in-oekraine-aan-maar-kolonel-housen-is-sceptisch-de-kans-op-vredige-feestdagen-is-bijzonder-klein~aefc8ae0/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "Trump: “Poetin heeft ingestemd met staakt-het-vuren tijdens de jaarwisseling”",
+        "url": "https://www.hln.be/buitenland/trump-poetin-heeft-ingestemd-met-staakt-het-vuren-tijdens-de-jaarwisseling~a93df6b5/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "Live - Rusland akkoord met staakt-het-vuren rond jaarwisseling • Trump belt na Poetin nu ook Zelensky",
+        "url": "https://www.demorgen.be/oorlog-in-oekraine/live-rusland-akkoord-met-staakt-het-vuren-rond-jaarwisseling-trump-belt-na-poetin-nu-ook-zelensky~b38bed0a/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Poetin en Trump komen tot akkoord over dubbel staakt-het-vuren in Oekraïne tijdens jaarwisseling",
+        "url": "https://www.nieuwsblad.be/buitenland/poetin-en-trump-komen-tot-akkoord-over-dubbel-staakt-het-vuren-in-oekrane-tijdens-jaarwisseling/166033498.html",
+        "source": "nieuwsblad",
+        "name_only": true
+      },
+      {
+        "title": "LIVE OORLOG IN OEKRAÏNE. Trump overlegt met Zelensky nadat Poetin akkoord gaat met staakt-het-vuren tijdens jaarwisseling",
+        "url": "https://www.nieuwsblad.be/buitenland/live-oorlog-in-oekraine.-trump-overlegt-met-zelensky-nadat-poetin-akkoord-gaat-met-staakt-het-vuren-tijdens-jaarwisseling/27532830.html",
+        "source": "nieuwsblad",
+        "name_only": true
+      },
+      {
+        "title": "Poetin en Trump komen tot akkoord over dubbel staakt-het-vuren in Oekraïne tijdens jaarwisseling",
+        "url": "https://www.gva.be/buitenland/poetin-en-trump-komen-tot-akkoord-over-dubbel-staakt-het-vuren-in-oekrane-tijdens-jaarwisseling/166036386.html",
+        "source": "gva",
+        "name_only": true
+      },
+      {
+        "title": "LIVE OORLOG IN OEKRAÏNE. Trump overlegt met Zelensky nadat Poetin akkoord gaat met staakt-het-vuren tijdens jaarwisseling",
+        "url": "https://www.gva.be/buitenland/live-oorlog-in-oekraine.-trump-overlegt-met-zelensky-nadat-poetin-akkoord-gaat-met-staakt-het-vuren-tijdens-jaarwisseling/76695337.html",
+        "source": "gva",
+        "name_only": true
+      },
+      {
+        "title": "LIVE OORLOG IN OEKRAÏNE. Trump overlegt met Zelensky nadat Poetin akkoord gaat met staakt-het-vuren tijdens jaarwisseling",
+        "url": "https://www.hbvl.be/buitenland/live-oorlog-in-oekraine.-trump-overlegt-met-zelensky-nadat-poetin-akkoord-gaat-met-staakt-het-vuren-tijdens-jaarwisseling/44960637.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "Trump annonce un échange de 3.404 prisonniers et deux trèves entre la Russie et l'Ukraine",
+        "url": "https://www.lalibre.be/international/europe/guerre-ukraine-russie/2026/12/11/trump-annonce-un-echange-de-3404-prisonniers-et-deux-treves-entre-la-russie-et-lukraine-D5QLDBQTGNG7LETAT7VGULZ4II/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Le nouveau Premier ministre israélien tend la main à Donald Trump",
+        "url": "https://www.lalibre.be/international/moyen-orient/2026/12/11/le-nouveau-premier-ministre-israelien-tend-la-main-a-donald-trump-3QYDTZZWNZAM3PQURMWBUOLQBA/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Guerre en Ukraine : Donald Trump dit que Vladimir Poutine a accepté deux courtes trêves pour les fêtes, des échanges de prisonniers prévus",
+        "url": "https://www.dhnet.be/actu/monde/2026/12/11/guerre-en-ukraine-donald-trump-dit-que-vladimir-poutine-a-accepte-deux-courtes-treves-pour-les-fetes-des-echanges-de-prisonniers-prevus-YLV5UZNODNE57EZTVRPJIRIRIY/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "De nouveaux soupçons d’ingérence à la FIFA ? Un haut responsable de la sécurité aurait été viré sous ordre de Donald Trump",
+        "url": "https://www.dhnet.be/sports/football/2026/12/11/de-nouveaux-soupcons-dingerence-a-la-fifa-un-haut-responsable-de-la-securite-aurait-ete-vire-sous-ordre-de-donald-trump-VVSV6JP5VZEMNO7R7XSN4KZGYY/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "Nouveau gouvernement en Israël : Eisenkot reçoit les félicitations européennes et s’entretient avec Donald Trump - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQUlsdXBfSHl3bE5FZm1jeDBnXzRac05HbXZDdUxpZUk5Ujd0NjFlZHVKaVg0LUZoaWl6OG52NXQtanBfWUpSLXpBTmxWQlp4SmZsaEtnSzMxbkdjaExxVV9xR2VaczFfZ0FudTNnYmNQWmRwdm1BTjhxekJQT0pyWnl5N242R0lfQTFCS21sVndOdGN2ZXNEbGZfWll4ZkxFdWZNNVBiRXJNUUJ6TW0zcU1WeG02aW0wVzJGWGg4NkJjZ3B6Y1E?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      },
+      {
+        "title": "Conférence/débat : Trump, Poutine, Xi Jinping : l'U.E. au défi du… - Ath, 11 janv. 2027 - agenda lesoir",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUGJ1cTRBa0hVZ1BMbE1XbWowOTV3aVM4V01XLV80ZnpwMXlteVoyX2gzem81aXM1ZHV1LWNMTDhqN000MHhVa3lGYVZiWWdnNnNqM0cwSXRqSUhuXzRDMlZ5RW8waUxsdkNndkQ4V0FvM1RQUGdIeDNzNmRza3FJOV9rY2lKdzdXNHNDX1FSUUt0X2VxOVFMQ0ppeU8wQmtGOWF1RG1KTkdSdEtZNHJUb3R3X1JkSkdnbEVDcEQ0cEJndkVjUVVfU0s2aWJHUTd4Mk8wdA?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      },
+      {
+        "title": "Vers une accalmie dans la guerre en Ukraine durant les fêtes ? Donald Trump annonce que Vladimir Poutine a accepté deux courtes trêves - Sudinfo",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPREx4ckdhQkx2QzBDOEtKSTZrR0M4NlhFMEo0WkxNcUNTVWp5MW5TTE52LW1LUVlpZ2NiUDlhMGpfeC1ISGs2RHh6WmplZEVyaEdnXzlHZzlXWHZRZTFvanpmZE5PeXlubE9BNXdxMEVrX29WZDRBNWdJaUVKR3JYWHJpcmhucVYxaUxoSkh2Wk80VWNBZ3VSZkRfalUtTENjbGMzYkFwVHJoc2tFd0J5VWQwQ1FWWWdBVnJsU2ZocnZPRWs?oc=5",
+        "source": "sudinfo_g",
+        "name_only": true
+      },
+      {
+        "title": "La Fed défie Trump, et après ? “On devrait atteindre un pic d’ici le mois de juin 2027” - Trends-Tendances",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT21aWFoyNnVjSlVmWDE1SUI4X1dyV1NNUWxMU2NJX2x3QW5hejJxVzVMTkRkVjYwbXJJcjJtbGl0dVhpY0hhbl9ia1VxSlRXT1pweEVnbGlNS1lQU1ZOZ3k2NmpLVTRGYTZYS05VWk5TSW96NEF3ZUVTUHlsWGdweG5hRGVmdDhIT0J5dS1GUU9ENFI4S0Q1Y1RmRWJzS3QweWc?oc=5",
+        "source": "tendances_g",
+        "name_only": true
+      }
+    ],
+    "comparisons": {
+      "trump": 14,
+      "putin": 10,
+      "macron": 3,
+      "netanyahu": 8,
+      "zelensky": 3,
+      "rutte": 0,
+      "von_der_leyen": 1,
+      "de_wever": 11,
+      "bouchez": 15,
+      "magnette": 0,
+      "prevot": 2,
+      "rousseau": 0,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 21
+    },
+    "wide_comparisons": {
+      "trump": 22,
+      "putin": 19,
+      "macron": 7,
+      "netanyahu": 10,
+      "zelensky": 5,
+      "rutte": 0,
+      "von_der_leyen": 1,
+      "de_wever": 13,
+      "bouchez": 18,
+      "magnette": 0,
+      "prevot": 2,
+      "rousseau": 0,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 27
+    },
+    "themes": {
+      "war": 29,
+      "crime": 29,
+      "eu": 34,
+      "politics": 48,
+      "be_gov": 33,
+      "culture": 22,
+      "tech": 29,
+      "economy": 23,
+      "sports": 41,
+      "health": 6,
+      "climate": 4,
+      "migration": 3,
+      "education": 10,
+      "weather": 11
+    },
+    "wide_themes": {
+      "war": 50,
+      "crime": 46,
+      "eu": 55,
+      "politics": 76,
+      "be_gov": 46,
+      "culture": 34,
+      "tech": 44,
+      "economy": 36,
+      "sports": 73,
+      "health": 9,
+      "climate": 9,
+      "migration": 7,
+      "education": 14,
+      "weather": 15
+    }
   }
 ]
