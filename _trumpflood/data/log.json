@@ -149917,5 +149917,610 @@
       "education": 2,
       "weather": 9
     }
+  },
+  {
+    "date": "2026-12-14",
+    "generated_at": "2026-12-14T20:58:48+01:00",
+    "last_checked_at": "2026-12-14T20:58:48+01:00",
+    "total_articles": 951,
+    "trump_articles": 14,
+    "percentage": 1.5,
+    "core_percentage": 1.5,
+    "core_percentage_name": 1.5,
+    "trump_articles_expanded": 14,
+    "core_percentage_expanded": 1.5,
+    "indirect_references": 0,
+    "wide_total_articles": 1299,
+    "wide_trump_articles": 20,
+    "wide_percentage": 1.5,
+    "wide_trump_articles_expanded": 20,
+    "wide_percentage_expanded": 1.5,
+    "macro_percentage": 1.4,
+    "qualifying_outlets": 30,
+    "core_outlets_total": 19,
+    "core_outlets_active": 18,
+    "active_core_fraction": 0.947,
+    "cross_outlet_dup_headlines": 52,
+    "cross_outlet_dup_groups": 26,
+    "cross_outlet_dup_rate": 5.5,
+    "zone": "wet",
+    "label": "The zone is getting wet",
+    "narrative": "One of the day's top two figures.",
+    "rank": 2,
+    "n_people": 17,
+    "dominance": 0.16,
+    "breadth": 0.44,
+    "deviation": 1.25,
+    "smoothed_pct": 1.19,
+    "assessment_method": "composite",
+    "thresholds_version": "natural-breakpoints-2026-07-11",
+    "pattern_version": "s-genitive-2026-07-11",
+    "theme_rank": 10,
+    "n_themes": 15,
+    "sources": {
+      "google_nl": {
+        "fetched": 34,
+        "today": 33,
+        "kept": 33,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr": {
+        "fetched": 34,
+        "today": 30,
+        "kept": 30,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_politics": {
+        "fetched": 28,
+        "today": 14,
+        "kept": 13,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_world": {
+        "fetched": 70,
+        "today": 36,
+        "kept": 33,
+        "trump": 3,
+        "trump_expanded": 3,
+        "share": 9.09
+      },
+      "google_nl_business": {
+        "fetched": 70,
+        "today": 47,
+        "kept": 42,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.38
+      },
+      "google_nl_tech": {
+        "fetched": 58,
+        "today": 24,
+        "kept": 19,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_sport": {
+        "fetched": 65,
+        "today": 36,
+        "kept": 33,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_politics": {
+        "fetched": 13,
+        "today": 4,
+        "kept": 4,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 25.0
+      },
+      "google_fr_world": {
+        "fetched": 57,
+        "today": 22,
+        "kept": 17,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 5.88
+      },
+      "google_fr_business": {
+        "fetched": 70,
+        "today": 35,
+        "kept": 30,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "vrt": {
+        "fetched": 50,
+        "today": 47,
+        "kept": 47,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "standaard": {
+        "fetched": 100,
+        "today": 93,
+        "kept": 57,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 3.51
+      },
+      "hln": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 30,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 3.33
+      },
+      "demorgen": {
+        "fetched": 27,
+        "today": 24,
+        "kept": 24,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 4.17
+      },
+      "nieuwsblad": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "gva": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "hbvl": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "knack": {
+        "fetched": 100,
+        "today": 61,
+        "kept": 61,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sporza": {
+        "fetched": 20,
+        "today": 15,
+        "kept": 15,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bruzz": {
+        "fetched": 100,
+        "today": 29,
+        "kept": 29,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtbf": {
+        "fetched": 20,
+        "today": 17,
+        "kept": 17,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lalibre": {
+        "fetched": 100,
+        "today": 77,
+        "kept": 77,
+        "trump": 3,
+        "trump_expanded": 3,
+        "share": 3.9
+      },
+      "lecho": {
+        "fetched": 100,
+        "today": 98,
+        "kept": 96,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 1.04
+      },
+      "dhnet": {
+        "fetched": 100,
+        "today": 98,
+        "kept": 98,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "septsursept": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 30,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bx1": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "detijd_g": {
+        "fetched": 100,
+        "today": 80,
+        "kept": 71,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lesoir_g": {
+        "fetched": 100,
+        "today": 67,
+        "kept": 65,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 1.54
+      },
+      "sudinfo_g": {
+        "fetched": 100,
+        "today": 77,
+        "kept": 71,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 2.82
+      },
+      "lavenir_g": {
+        "fetched": 100,
+        "today": 32,
+        "kept": 32,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtl_g": {
+        "fetched": 100,
+        "today": 66,
+        "kept": 61,
+        "trump": 3,
+        "trump_expanded": 3,
+        "share": 4.92
+      },
+      "trends_g": {
+        "fetched": 47,
+        "today": 25,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "tendances_g": {
+        "fetched": 100,
+        "today": 89,
+        "kept": 14,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      }
+    },
+    "core_sources": [
+      "demorgen",
+      "detijd_g",
+      "dhnet",
+      "hbvl",
+      "hln",
+      "knack",
+      "lalibre",
+      "lavenir_g",
+      "lecho",
+      "lesoir_g",
+      "nieuwsblad",
+      "rtbf",
+      "rtl_g",
+      "septsursept",
+      "standaard",
+      "sudinfo_g",
+      "tendances_g",
+      "trends_g",
+      "vrt"
+    ],
+    "matches": [
+      {
+        "title": "De G20-top begint in Florida: “De boodschap is: ‘Ga erheen, luister naar Trump, glimlach, en vertrek’” - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOVAxbnBZYXd2WWlhcDMwTVh1Y1c2RzYxeXdoMnFDV1ZnTEdiNUhkMVNralhDUGlYbldLeVpkOXM2NXdpT2ZhaUJjUkhSMFAyZTNKRXM2ZXJVRG50S0RIeUF3dnBNZG5rUEx3WF9kQV9tdER1SXhpOTNLcEVzSXhGWFV1Z1BsWGJjV3dwRnNWdkYxaUJKZ2F0dTlsVGlfQzNjd003RmNfYTZpZGYtMnZXMFVBTTdQTjVTM1ZJMURCVTAtSllBMHZCZnhMQ1I1QUVFeDRoVFlrWUdybUl0?oc=5",
+        "source": "standaard",
+        "name_only": true
+      },
+      {
+        "title": "De G20-top begint in Florida: een Trump-show waar deelnemers weinig van verwachten - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSjdTVzB4bzE3RWpRNzFOc214Z0E0VjBydGh1TC01LUNxOUpiVzlyS2Izb0F2d1habE9qRTlLck05X2xDdjhvaUhsYkR2SG1HaDZ6RE5uMURLVmtWenlieUhpcE9YTFFTUzZmeldVYlZuc1YwcjMtdmlLS08zbUhyRVZXM3cwcGRISDZzY1AxTkJtd1REaVl3WV9pY2dDUHdUVk9CMTNXZmZJTEE5OXFjbmh2WlFJUkZ6ZzdqbTlWWFdfSS1aTExOWkJ3Snk?oc=5",
+        "source": "standaard",
+        "name_only": true
+      },
+      {
+        "title": "Zoveel bladgoud dat de volledige Amerikaanse voorraad uitgeput raakte: het verhaal achter Mar-a-Lago, waar Trump de G20 ontvangt",
+        "url": "https://www.hln.be/buitenland/zoveel-bladgoud-dat-de-volledige-amerikaanse-voorraad-uitgeput-raakte-het-verhaal-achter-mar-a-lago-waar-trump-de-g20-ontvangt~a2e1b903/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "Spanning tussen VS en Oekraïne loopt op na verhit telefoongesprek tussen Trump en Zelensky",
+        "url": "https://www.demorgen.be/oorlog-in-oekraine/spanning-tussen-vs-en-oekraine-loopt-op-na-verhit-telefoongesprek-tussen-trump-en-zelensky~bf6256fd/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Trump ouvre un sommet du G20 marqué par l'intervention à distance de Poutine",
+        "url": "https://www.lalibre.be/international/2026/12/14/trump-ouvre-un-sommet-du-g20-marque-par-lintervention-a-distance-de-poutine-HKRSPLJLDJF2LFJBBQVC6KLZZI/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Le G20 débarque chez Trump : un sommet sous tension en Floride",
+        "url": "https://www.lalibre.be/international/amerique/2026/12/14/le-g20-debarque-chez-trump-un-sommet-sous-tension-en-floride-WFMLX7ZSUVHFTMNRJWGBWYETII/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump dit penser à nommer sa fille à l'ONU, elle refuse : \"J'adore la vie que Jared et moi avons bâtie à Miami\"",
+        "url": "https://www.lalibre.be/international/amerique/2026/12/14/donald-trump-dit-penser-a-nommer-sa-fille-a-lonu-elle-refuse-6UFSV7K3BNBN7K4XUQ73H7O7AA/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Trump déroule le tapis rouge à Poutine au G20, l’Europe durcit ses sanctions - L'Echo",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSjJpVTlSRXRHQVlYcFM3cXpVZDhHOTU3RjNMY1FXWWxFbE1aVmJXTGh6b3pMdkdtZnlYMkMxanlZVHhBUl9GRkZGZDhLcGFwY2owV0F1aDdodXlTLXFUZGVkOE1BZVVRWkxFQllIT3ZESDZWU2FRZ3UtQjktR0d2akVpOTdWVFptSWpaOUJsMEtYa2RDeDlSYzdSRWpQZUJNSkV3bmJRZ3llV1B5d25Oa1BoTlk5SDB6a21TQ0lab05rNG9vNWY2bzB3ejVvWno5RG01MTRERGRKQQ?oc=5",
+        "source": "lecho",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump ouvre le sommet du G20 à Miami sur fond de tensions entre les Européens et Poutine - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZUh1V3dXR3Uwa2dOMmpmYUdrR08ycHptLVBjN2RFaVVvaXNleUxOUmhDU3JfVWNxLW5vdmZPVDNxeGZONFVteU55SlZhcXBST2JlejY1WGlnWFhjLW1JRm1xc21aZUJyN0F6MWRDUWVNT09lMTliYnBUenBZTlBSZ3RQTFliTGRWZC1JTXMtVXB0QmFpRXl1QzhXUXpWNVZkd1hOLWc0U3BuT2JDYTZBd1JPWHoyQTh4N2o0RQ?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      },
+      {
+        "title": "La nouvelle idée folle de Donald Trump : le président américain veut nommer sa fille ou sa femme à l’ONU, « il y aurait la paix partout dans le monde » - Sudinfo",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOenRHTGJTcTd3VzlNUDVWSXdKMDZub2xXVHNTUjRRNC1hbzZvWnh5V3ZOYWM0SFJSTXctbG81NUFyVzc1UGpMczBzVE5FeFJnV3RBMUs4THhmaEVqYUZHeTU2WUd2UHRGZUJhQmJLVWVYWm5tTjFtbnBnODlCUGFtZS1BSTVRWWNOV1M3S2xhSnVNMEpVZTRTLXlGc3kwTms1VEZvdzRudDQwVUFvOXBtWjFmdTJwWHJwQXNTRGQ3dHJBOWlIb09V?oc=5",
+        "source": "sudinfo_g",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump accueille dans son golf un sommet du G20 sur fond de tensions avec Vladimir Poutine : l’Ukraine et l’Arabie saoudite absentes, la Chine bien présente - Sudinfo",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSHdJV2JWWWVFOWxPbEkxSk9mSUZYLUpaLXNKSk9FTlU2VXVkUHVQdW9wUlhvRVpKUjEtQXZxSEZPU19Wd1VhUVMwNU54WjUzajFWWVliWm9wZkhsQjEzMGZFNUtiNlI2MXBnSFprQ2pQZXVLbGctblhvbUt4aUxuNjJzdjhYRm1XVHduaDkzc1ZUVDRhcGFVNDc1cV9sLUktVjFBRDg5WWlMeldWazNGcThYWjhDaTVGem1wbDBONGlRb2dfQXF5d2UtTQ?oc=5",
+        "source": "sudinfo_g",
+        "name_only": true
+      },
+      {
+        "title": "Un absent remarqué sur la photo de famille du G20 organisé dans un golf de Donald Trump - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcGFOcEZHbVFUNGpIZ2xwY1VmMUQzVnZsT2NYS0ZpaWUzTTZ2RUtyN0ZhNlN2OG9Hd0k3ZGJFdERqOXowbFJkOFd2c2tabUNhSG9nNFFySnFQVEQ5T01XX0pSdUw2U3owLVg4MkFyNjhqd2FISDNrcEo2by1ETnFfVFdJZ0VRb0JNZFNCdFE0dlJNam12V0hGZXpOUkVKNENiejBkWmVfWHdieEd2VmdWOGoyMHZQNVgwNjQ2QzdycS04endlLXJLa2FUQWZDczBxZk14cFM2STlycTNC?oc=5",
+        "source": "rtl_g",
+        "name_only": true
+      },
+      {
+        "title": "Nouveau moment très important pour Donald Trump : la Chine, la Russie et les Européens réunis dans son golf en Floride - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQ1E5NWpFVDFuT0NZYWstdWtCTy1kNS05N2t6a3pVYjI1RVNCZVhseEN3SHVXT2VhbXBaSmZtX1Q3anYzMXg1VUhrQTUyZ2VkUWk3cTMwNmdudElWMWxsclhNXzFidmZ1OHc0OEMyYXNaWDQxT1ZJYjF0amw1MFpPb255SUlOa002OTJoeFRRbl9wMEI1VW9UOTNpOHNjT3BJaEZ1WmFTbm5JZzhqYUdjVnRnelZKT3dERHpTc2phREJHOW93YzFnNHM4QXZYeWx0UTY3SUloSUJfUDg?oc=5",
+        "source": "rtl_g",
+        "name_only": true
+      },
+      {
+        "title": "Guerre en Ukraine : Macron dit avoir insisté auprès de Trump sur le « soutien » à l’Ukraine à la veille du G20 - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV0daSHlyU0J6bFl2Z2pUM2p3SG9NaU1MdmVZeDNoVXpRUlo4eXNPakdxRzF0enNhRWlldnc5MGFTTE1BVVlhTGl5N0NIbXRuRUprWnotajVTR0E1SzBSY0N1SWZZNUEzbGFvYnRrWG9Jakc1eU1xYmsyb2hjdzZrbG5zNmc1dFRkTXVaaWZEZ0wyZ0hocFF0MFo5MDRQOUtEU3FXSUczUDJDQ2RyNGphMjhHVHhGN3NHU010Y0RHUEFyVmlHaC0xMWh0ZER5bmxlY2x4a0ZYdXROWDQ?oc=5",
+        "source": "rtl_g",
+        "name_only": true
+      }
+    ],
+    "wide_matches": [
+      {
+        "title": "Normaal is een G20-top nogal saai, maar die van Trump zit vol spanning en controverse: “Houd het beleefd” - Nieuwsblad",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcExwZzRLekh3c0hSZkw1UGI0cnRJY3l4Z2VBS3l1UkE5QTVSY2hldUpSNE5iZkprbVVCT1NQckhNbEFhcjlnRUtMV1I4M0ZVYk9SeU56dFViUm94dXFiNHcwbUFJWWRXSnFpNVhVcFVVYmJja3psQnpISWFFdzU1NHRVdl9ZeFVydFZRS0tIM05PX0FRR0I2NlBwQ3l6MWowSk15cWd2eGY0bEJjM3BIcE1nMjFIT0pGbi03dXlnWlRxTjNmYWp6WGJCMmpDVU93NUk2Z1NLYjYtdlQxRDZwYzlTWGRFNkU5?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "Spanning tussen VS en Oekraïne loopt op na verhit telefoongesprek tussen Trump en Zelensky - De Morgen",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUXgxZE9pUWhqLW5RT2c1bUpMbzlUQXlsWklXUEo3dVJfakR6ZlRkanpORURvdVNPZWtFWVkzYm00V25rekRDc09DVy1SdWhpdEtIcl9fT19DOUp6VUpSNDRkbEFuSFdkdDZ0S3FzaTR5WlhrZ0xSZDVzdVYwcHUwekwzNlRraTVtUDBXblhybVhtWHJ1VTFVX3p6X19EX2ZGVEJVUFVhMU5LcERGM283VjZ4NWhRT1IwcElkSHRPaUxGcnhxMklRUlhydUVROFdLUHFIU2MzdG1PLUk?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump denkt aan dochter Ivanka als ambassadeur bij de Verenigde Naties, maar zij zegt onmiddellijk nee - HBVL",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcEsxRGo4QzBzaTI4eUc4YXR0R2hUMlJlbWFkdVdaNmJQdXJmUGJRcGdaT2RKbEVidmg3VkJtZmtQUUlpbWp5dG11bFdYNE04N25ONzJ2NVNySlhwblFPbUZmSWZlQ0ttSVppaVFMNlp2SlB3Y0JKWEdUdEZiTGVpNFpQOWVnV3NBemFoQzNPTDY3UHIwRUlyLThBVEhUeEJTWGZCX0RjVHpjLVZEcWdMRUY3YTQ1WExOcGt3bkd4MFVpaERkZml3cklETncyc2UxalF2Vi1nbmM3VTlrMkh6NjlVci0tMzNfWFE?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "Organisatorisch een ramp én vol met spanning en conflict: meer ‘Trump’ kan een G20-top niet worden - Nieuwsblad",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQN04yWmM1MzdmQnVWcGhkS0NCbmdGT1padDNuRWFhaVJOSGg1ME5ibFFscy02R3dxc0JKbmpwM0lXd0hxMVhWZjM5RFBLaFhfdWFoVjloVFpHMk5ralNLVFNielRNZWd5MnpraVVlVkhheE1XNE5hYXpRbmYxeU5wMXRtTjV5emxTNHFfTnhfdEtZbFFJRVBfTlJTMWNkQ3Izc1k2bnFrM0lKV1VRU2hELUZpWVI1cEZ6eDlGTFU0MXFpNFZabVI2Y0xkZnd1SFRBOEd2N01nM3ROUVRhcEUycGhBejJqQU0?oc=5",
+        "source": "google_nl_business",
+        "name_only": true
+      },
+      {
+        "title": "Ambassadrice à l’ONU | Trump dit avoir pensé à nommer sa fille Invanka, qui a refusé - La Presse",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORUxYaDg2WWs3bV9WYlloOXNfbkx4NFh4N3luQTFOMXc5c1pmSFhVdU5ZX01IM0taN1l0elNsY2luLUZsemkzUzdjZENrMTdhNElmenQ3QWh6S2p1bnB6WGlzQ0NiSlFMQmNiRnZNVkRHYVRvN29FS1ZCUThpYUhpUGJwM2JIR0ZnWHVSelRMMFpkTDFhdEJERWFzYjRGcVgtdk5TUUFNY3V0WWpKeTRWVkFNdEZtTTFpS3F3eld4dVpvTXZ6WUJDNk5oWUIwVmxRQzVvWjUyOTk4TTJzRmc?oc=5",
+        "source": "google_fr_politics",
+        "name_only": true
+      },
+      {
+        "title": "La nouvelle idée folle de Donald Trump: le président américain dit penser à nommer sa fille à l'ONU, \"Ivanka serait formidable\" - DHnet",
+        "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOSWNld1VvR2lzcWotTEttSlB2RDktU0s3bW9aVWtMQVpJZEotQXF1TWczazVvSl8xUk1qWXF2S2ZjaG9uOFVSQ2tzWVpncENtem5pR3BwVEtsYmdpNmJTOEFGekE3aEJPcmJJX20wSUtGaGF0c0FXby13UWxWSVRvTEJnLVRWQ2xQbGxsal9sc01aeU45RWZrbnhxR1JRbXZHSnRkOFA0QkpuLUs1amVaWmdoWkFtd0x5SXNJZVJTRktzRzhBTmtsX1NGaWJPUlJtMGgtR1NXUXVTaDNWUDIwSFJJaUdSSjVUSk9rRzJsRjZsOGlTQU1mbnduMVFRenExUGF4dmJyUE1NbXlHWFVmZm1SNTkySlpoZjByVkZ3?oc=5",
+        "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "De G20-top begint in Florida: “De boodschap is: ‘Ga erheen, luister naar Trump, glimlach, en vertrek’” - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOVAxbnBZYXd2WWlhcDMwTVh1Y1c2RzYxeXdoMnFDV1ZnTEdiNUhkMVNralhDUGlYbldLeVpkOXM2NXdpT2ZhaUJjUkhSMFAyZTNKRXM2ZXJVRG50S0RIeUF3dnBNZG5rUEx3WF9kQV9tdER1SXhpOTNLcEVzSXhGWFV1Z1BsWGJjV3dwRnNWdkYxaUJKZ2F0dTlsVGlfQzNjd003RmNfYTZpZGYtMnZXMFVBTTdQTjVTM1ZJMURCVTAtSllBMHZCZnhMQ1I1QUVFeDRoVFlrWUdybUl0?oc=5",
+        "source": "standaard",
+        "name_only": true
+      },
+      {
+        "title": "De G20-top begint in Florida: een Trump-show waar deelnemers weinig van verwachten - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSjdTVzB4bzE3RWpRNzFOc214Z0E0VjBydGh1TC01LUNxOUpiVzlyS2Izb0F2d1habE9qRTlLck05X2xDdjhvaUhsYkR2SG1HaDZ6RE5uMURLVmtWenlieUhpcE9YTFFTUzZmeldVYlZuc1YwcjMtdmlLS08zbUhyRVZXM3cwcGRISDZzY1AxTkJtd1REaVl3WV9pY2dDUHdUVk9CMTNXZmZJTEE5OXFjbmh2WlFJUkZ6ZzdqbTlWWFdfSS1aTExOWkJ3Snk?oc=5",
+        "source": "standaard",
+        "name_only": true
+      },
+      {
+        "title": "Zoveel bladgoud dat de volledige Amerikaanse voorraad uitgeput raakte: het verhaal achter Mar-a-Lago, waar Trump de G20 ontvangt",
+        "url": "https://www.hln.be/buitenland/zoveel-bladgoud-dat-de-volledige-amerikaanse-voorraad-uitgeput-raakte-het-verhaal-achter-mar-a-lago-waar-trump-de-g20-ontvangt~a2e1b903/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "Spanning tussen VS en Oekraïne loopt op na verhit telefoongesprek tussen Trump en Zelensky",
+        "url": "https://www.demorgen.be/oorlog-in-oekraine/spanning-tussen-vs-en-oekraine-loopt-op-na-verhit-telefoongesprek-tussen-trump-en-zelensky~bf6256fd/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Trump ouvre un sommet du G20 marqué par l'intervention à distance de Poutine",
+        "url": "https://www.lalibre.be/international/2026/12/14/trump-ouvre-un-sommet-du-g20-marque-par-lintervention-a-distance-de-poutine-HKRSPLJLDJF2LFJBBQVC6KLZZI/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Le G20 débarque chez Trump : un sommet sous tension en Floride",
+        "url": "https://www.lalibre.be/international/amerique/2026/12/14/le-g20-debarque-chez-trump-un-sommet-sous-tension-en-floride-WFMLX7ZSUVHFTMNRJWGBWYETII/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump dit penser à nommer sa fille à l'ONU, elle refuse : \"J'adore la vie que Jared et moi avons bâtie à Miami\"",
+        "url": "https://www.lalibre.be/international/amerique/2026/12/14/donald-trump-dit-penser-a-nommer-sa-fille-a-lonu-elle-refuse-6UFSV7K3BNBN7K4XUQ73H7O7AA/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Trump déroule le tapis rouge à Poutine au G20, l’Europe durcit ses sanctions - L'Echo",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSjJpVTlSRXRHQVlYcFM3cXpVZDhHOTU3RjNMY1FXWWxFbE1aVmJXTGh6b3pMdkdtZnlYMkMxanlZVHhBUl9GRkZGZDhLcGFwY2owV0F1aDdodXlTLXFUZGVkOE1BZVVRWkxFQllIT3ZESDZWU2FRZ3UtQjktR0d2akVpOTdWVFptSWpaOUJsMEtYa2RDeDlSYzdSRWpQZUJNSkV3bmJRZ3llV1B5d25Oa1BoTlk5SDB6a21TQ0lab05rNG9vNWY2bzB3ejVvWno5RG01MTRERGRKQQ?oc=5",
+        "source": "lecho",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump ouvre le sommet du G20 à Miami sur fond de tensions entre les Européens et Poutine - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZUh1V3dXR3Uwa2dOMmpmYUdrR08ycHptLVBjN2RFaVVvaXNleUxOUmhDU3JfVWNxLW5vdmZPVDNxeGZONFVteU55SlZhcXBST2JlejY1WGlnWFhjLW1JRm1xc21aZUJyN0F6MWRDUWVNT09lMTliYnBUenBZTlBSZ3RQTFliTGRWZC1JTXMtVXB0QmFpRXl1QzhXUXpWNVZkd1hOLWc0U3BuT2JDYTZBd1JPWHoyQTh4N2o0RQ?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      },
+      {
+        "title": "La nouvelle idée folle de Donald Trump : le président américain veut nommer sa fille ou sa femme à l’ONU, « il y aurait la paix partout dans le monde » - Sudinfo",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOenRHTGJTcTd3VzlNUDVWSXdKMDZub2xXVHNTUjRRNC1hbzZvWnh5V3ZOYWM0SFJSTXctbG81NUFyVzc1UGpMczBzVE5FeFJnV3RBMUs4THhmaEVqYUZHeTU2WUd2UHRGZUJhQmJLVWVYWm5tTjFtbnBnODlCUGFtZS1BSTVRWWNOV1M3S2xhSnVNMEpVZTRTLXlGc3kwTms1VEZvdzRudDQwVUFvOXBtWjFmdTJwWHJwQXNTRGQ3dHJBOWlIb09V?oc=5",
+        "source": "sudinfo_g",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump accueille dans son golf un sommet du G20 sur fond de tensions avec Vladimir Poutine : l’Ukraine et l’Arabie saoudite absentes, la Chine bien présente - Sudinfo",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSHdJV2JWWWVFOWxPbEkxSk9mSUZYLUpaLXNKSk9FTlU2VXVkUHVQdW9wUlhvRVpKUjEtQXZxSEZPU19Wd1VhUVMwNU54WjUzajFWWVliWm9wZkhsQjEzMGZFNUtiNlI2MXBnSFprQ2pQZXVLbGctblhvbUt4aUxuNjJzdjhYRm1XVHduaDkzc1ZUVDRhcGFVNDc1cV9sLUktVjFBRDg5WWlMeldWazNGcThYWjhDaTVGem1wbDBONGlRb2dfQXF5d2UtTQ?oc=5",
+        "source": "sudinfo_g",
+        "name_only": true
+      },
+      {
+        "title": "Un absent remarqué sur la photo de famille du G20 organisé dans un golf de Donald Trump - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcGFOcEZHbVFUNGpIZ2xwY1VmMUQzVnZsT2NYS0ZpaWUzTTZ2RUtyN0ZhNlN2OG9Hd0k3ZGJFdERqOXowbFJkOFd2c2tabUNhSG9nNFFySnFQVEQ5T01XX0pSdUw2U3owLVg4MkFyNjhqd2FISDNrcEo2by1ETnFfVFdJZ0VRb0JNZFNCdFE0dlJNam12V0hGZXpOUkVKNENiejBkWmVfWHdieEd2VmdWOGoyMHZQNVgwNjQ2QzdycS04endlLXJLa2FUQWZDczBxZk14cFM2STlycTNC?oc=5",
+        "source": "rtl_g",
+        "name_only": true
+      },
+      {
+        "title": "Nouveau moment très important pour Donald Trump : la Chine, la Russie et les Européens réunis dans son golf en Floride - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQ1E5NWpFVDFuT0NZYWstdWtCTy1kNS05N2t6a3pVYjI1RVNCZVhseEN3SHVXT2VhbXBaSmZtX1Q3anYzMXg1VUhrQTUyZ2VkUWk3cTMwNmdudElWMWxsclhNXzFidmZ1OHc0OEMyYXNaWDQxT1ZJYjF0amw1MFpPb255SUlOa002OTJoeFRRbl9wMEI1VW9UOTNpOHNjT3BJaEZ1WmFTbm5JZzhqYUdjVnRnelZKT3dERHpTc2phREJHOW93YzFnNHM4QXZYeWx0UTY3SUloSUJfUDg?oc=5",
+        "source": "rtl_g",
+        "name_only": true
+      },
+      {
+        "title": "Guerre en Ukraine : Macron dit avoir insisté auprès de Trump sur le « soutien » à l’Ukraine à la veille du G20 - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV0daSHlyU0J6bFl2Z2pUM2p3SG9NaU1MdmVZeDNoVXpRUlo4eXNPakdxRzF0enNhRWlldnc5MGFTTE1BVVlhTGl5N0NIbXRuRUprWnotajVTR0E1SzBSY0N1SWZZNUEzbGFvYnRrWG9Jakc1eU1xYmsyb2hjdzZrbG5zNmc1dFRkTXVaaWZEZ0wyZ0hocFF0MFo5MDRQOUtEU3FXSUczUDJDQ2RyNGphMjhHVHhGN3NHU010Y0RHUEFyVmlHaC0xMWh0ZER5bmxlY2x4a0ZYdXROWDQ?oc=5",
+        "source": "rtl_g",
+        "name_only": true
+      }
+    ],
+    "comparisons": {
+      "trump": 14,
+      "putin": 10,
+      "macron": 1,
+      "netanyahu": 1,
+      "zelensky": 1,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 42,
+      "bouchez": 14,
+      "magnette": 5,
+      "prevot": 0,
+      "rousseau": 14,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "wide_comparisons": {
+      "trump": 20,
+      "putin": 13,
+      "macron": 2,
+      "netanyahu": 3,
+      "zelensky": 2,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 48,
+      "bouchez": 16,
+      "magnette": 5,
+      "prevot": 0,
+      "rousseau": 17,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "themes": {
+      "war": 25,
+      "crime": 42,
+      "eu": 56,
+      "politics": 96,
+      "be_gov": 72,
+      "culture": 21,
+      "tech": 21,
+      "economy": 18,
+      "sports": 43,
+      "health": 8,
+      "climate": 6,
+      "migration": 3,
+      "education": 7,
+      "weather": 6
+    },
+    "wide_themes": {
+      "war": 42,
+      "crime": 53,
+      "eu": 71,
+      "politics": 122,
+      "be_gov": 88,
+      "culture": 26,
+      "tech": 33,
+      "economy": 28,
+      "sports": 76,
+      "health": 11,
+      "climate": 8,
+      "migration": 3,
+      "education": 10,
+      "weather": 11
+    }
   }
 ]
