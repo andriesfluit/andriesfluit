@@ -150522,5 +150522,418 @@
       "education": 10,
       "weather": 11
     }
+  },
+  {
+    "date": "2026-12-16",
+    "generated_at": "2026-12-16T00:45:59+01:00",
+    "last_checked_at": "2026-12-16T00:45:59+01:00",
+    "total_articles": 17,
+    "trump_articles": 1,
+    "percentage": 5.9,
+    "core_percentage": 5.9,
+    "core_percentage_name": 5.9,
+    "trump_articles_expanded": 1,
+    "core_percentage_expanded": 5.9,
+    "indirect_references": 0,
+    "wide_total_articles": 21,
+    "wide_trump_articles": 1,
+    "wide_percentage": 4.8,
+    "wide_trump_articles_expanded": 1,
+    "wide_percentage_expanded": 4.8,
+    "macro_percentage": 7.7,
+    "qualifying_outlets": 1,
+    "core_outlets_total": 19,
+    "core_outlets_active": 1,
+    "active_core_fraction": 0.053,
+    "cross_outlet_dup_headlines": 2,
+    "cross_outlet_dup_groups": 1,
+    "cross_outlet_dup_rate": 11.8,
+    "zone": "soaked",
+    "label": "The zone is soaked",
+    "narrative": "Alone out-mentions the sixteen other figures combined.",
+    "rank": 1,
+    "n_people": 17,
+    "dominance": 1.0,
+    "breadth": 1.0,
+    "deviation": 4.37,
+    "smoothed_pct": 1.79,
+    "assessment_method": "composite",
+    "thresholds_version": "natural-breakpoints-2026-07-11",
+    "pattern_version": "s-genitive-2026-07-11",
+    "theme_rank": 2,
+    "n_themes": 15,
+    "sources": {
+      "google_nl": {
+        "fetched": 34,
+        "today": 1,
+        "kept": 1,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr": {
+        "fetched": 34,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "google_nl_politics": {
+        "fetched": 44,
+        "today": 1,
+        "kept": 1,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_world": {
+        "fetched": 70,
+        "today": 1,
+        "kept": 1,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_business": {
+        "fetched": 70,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "google_nl_tech": {
+        "fetched": 65,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "google_nl_sport": {
+        "fetched": 70,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "google_fr_politics": {
+        "fetched": 21,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "google_fr_world": {
+        "fetched": 67,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "google_fr_business": {
+        "fetched": 70,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "vrt": {
+        "fetched": 50,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "standaard": {
+        "fetched": 100,
+        "today": 15,
+        "kept": 13,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 7.69
+      },
+      "hln": {
+        "fetched": 30,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "demorgen": {
+        "fetched": 25,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "nieuwsblad": {
+        "fetched": 50,
+        "today": 1,
+        "kept": 1,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "gva": {
+        "fetched": 50,
+        "today": 1,
+        "kept": 1,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "hbvl": {
+        "fetched": 50,
+        "today": 1,
+        "kept": 1,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "knack": {
+        "fetched": 100,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "sporza": {
+        "fetched": 20,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "bruzz": {
+        "fetched": 100,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "rtbf": {
+        "fetched": 20,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "lalibre": {
+        "fetched": 100,
+        "today": 1,
+        "kept": 1,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lecho": {
+        "fetched": 100,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "dhnet": {
+        "fetched": 100,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "septsursept": {
+        "fetched": 30,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "bx1": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "detijd_g": {
+        "fetched": 100,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "lesoir_g": {
+        "fetched": 100,
+        "today": 1,
+        "kept": 1,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sudinfo_g": {
+        "fetched": 100,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "lavenir_g": {
+        "fetched": 100,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "rtl_g": {
+        "fetched": 100,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "trends_g": {
+        "fetched": 100,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "tendances_g": {
+        "fetched": 100,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      }
+    },
+    "core_sources": [
+      "demorgen",
+      "detijd_g",
+      "dhnet",
+      "hbvl",
+      "hln",
+      "knack",
+      "lalibre",
+      "lavenir_g",
+      "lecho",
+      "lesoir_g",
+      "nieuwsblad",
+      "rtbf",
+      "rtl_g",
+      "septsursept",
+      "standaard",
+      "sudinfo_g",
+      "tendances_g",
+      "trends_g",
+      "vrt"
+    ],
+    "matches": [
+      {
+        "title": "Nu Trump voor Poetin kiest, werpt Burnham zich op als nieuwe stem van Europa - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNFJPTGwtOHN6alZpS1lrWlo5NjNnNXRtUzl0R2ZBMjNtV0dHcHNoSk9EU1NJUGJpR3hTUHMydDNfdXNobENxNVVocGV1RTBaT1cyUDBzazJpNFFMczNseVdZSEVwVWlBZEpuS3U2ZTQzNUp2Y0RDYU1DTjVvek5hM1B4ZXNOSnZrTmtySEdvU0FkQlJmQjQxOUxIREpLcFNrNHpieHFGd1JTbmg2UkZxZTZFSElHdHBLdVJZUWlRUEdZV0Z1?oc=5",
+        "source": "standaard",
+        "name_only": true
+      }
+    ],
+    "wide_matches": [
+      {
+        "title": "Nu Trump voor Poetin kiest, werpt Burnham zich op als nieuwe stem van Europa - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNFJPTGwtOHN6alZpS1lrWlo5NjNnNXRtUzl0R2ZBMjNtV0dHcHNoSk9EU1NJUGJpR3hTUHMydDNfdXNobENxNVVocGV1RTBaT1cyUDBzazJpNFFMczNseVdZSEVwVWlBZEpuS3U2ZTQzNUp2Y0RDYU1DTjVvek5hM1B4ZXNOSnZrTmtySEdvU0FkQlJmQjQxOUxIREpLcFNrNHpieHFGd1JTbmg2UkZxZTZFSElHdHBLdVJZUWlRUEdZV0Z1?oc=5",
+        "source": "standaard",
+        "name_only": true
+      }
+    ],
+    "comparisons": {
+      "trump": 1,
+      "putin": 1,
+      "macron": 0,
+      "netanyahu": 0,
+      "zelensky": 0,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 0,
+      "bouchez": 0,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 0,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "wide_comparisons": {
+      "trump": 1,
+      "putin": 1,
+      "macron": 0,
+      "netanyahu": 0,
+      "zelensky": 0,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 1,
+      "bouchez": 0,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 0,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "themes": {
+      "war": 0,
+      "crime": 1,
+      "eu": 3,
+      "politics": 0,
+      "be_gov": 0,
+      "culture": 1,
+      "tech": 0,
+      "economy": 0,
+      "sports": 0,
+      "health": 0,
+      "climate": 0,
+      "migration": 0,
+      "education": 0,
+      "weather": 0
+    },
+    "wide_themes": {
+      "war": 0,
+      "crime": 2,
+      "eu": 3,
+      "politics": 0,
+      "be_gov": 1,
+      "culture": 2,
+      "tech": 0,
+      "economy": 0,
+      "sports": 0,
+      "health": 0,
+      "climate": 0,
+      "migration": 0,
+      "education": 0,
+      "weather": 0
+    }
   }
 ]
