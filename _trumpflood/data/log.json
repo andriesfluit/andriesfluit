@@ -151348,5 +151348,520 @@
       "education": 0,
       "weather": 0
     }
+  },
+  {
+    "date": "2026-12-18",
+    "generated_at": "2026-12-18T11:00:25+01:00",
+    "last_checked_at": "2026-12-18T11:00:25+01:00",
+    "total_articles": 479,
+    "trump_articles": 7,
+    "percentage": 1.5,
+    "core_percentage": 1.5,
+    "core_percentage_name": 1.5,
+    "trump_articles_expanded": 7,
+    "core_percentage_expanded": 1.5,
+    "indirect_references": 0,
+    "wide_total_articles": 662,
+    "wide_trump_articles": 12,
+    "wide_percentage": 1.8,
+    "wide_trump_articles_expanded": 12,
+    "wide_percentage_expanded": 1.8,
+    "macro_percentage": 2.2,
+    "qualifying_outlets": 25,
+    "core_outlets_total": 19,
+    "core_outlets_active": 19,
+    "active_core_fraction": 1.0,
+    "cross_outlet_dup_headlines": 26,
+    "cross_outlet_dup_groups": 13,
+    "cross_outlet_dup_rate": 5.4,
+    "zone": "wet",
+    "label": "The zone is getting wet",
+    "narrative": "One of the day's top two figures.",
+    "rank": 2,
+    "n_people": 17,
+    "dominance": 0.32,
+    "breadth": 0.32,
+    "deviation": 1.07,
+    "smoothed_pct": 2.57,
+    "assessment_method": "composite",
+    "thresholds_version": "natural-breakpoints-2026-07-11",
+    "pattern_version": "s-genitive-2026-07-11",
+    "theme_rank": 11,
+    "n_themes": 15,
+    "sources": {
+      "google_nl": {
+        "fetched": 34,
+        "today": 24,
+        "kept": 24,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 4.17
+      },
+      "google_fr": {
+        "fetched": 34,
+        "today": 18,
+        "kept": 18,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 5.56
+      },
+      "google_nl_politics": {
+        "fetched": 50,
+        "today": 12,
+        "kept": 10,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 10.0
+      },
+      "google_nl_world": {
+        "fetched": 70,
+        "today": 12,
+        "kept": 7,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 14.29
+      },
+      "google_nl_business": {
+        "fetched": 70,
+        "today": 24,
+        "kept": 22,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_tech": {
+        "fetched": 58,
+        "today": 8,
+        "kept": 4,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_sport": {
+        "fetched": 70,
+        "today": 18,
+        "kept": 15,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_politics": {
+        "fetched": 33,
+        "today": 3,
+        "kept": 3,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_world": {
+        "fetched": 70,
+        "today": 12,
+        "kept": 11,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 9.09
+      },
+      "google_fr_business": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "vrt": {
+        "fetched": 50,
+        "today": 31,
+        "kept": 31,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "standaard": {
+        "fetched": 100,
+        "today": 44,
+        "kept": 31,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "hln": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 30,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 3.33
+      },
+      "demorgen": {
+        "fetched": 28,
+        "today": 19,
+        "kept": 19,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 5.26
+      },
+      "nieuwsblad": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "gva": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "hbvl": {
+        "fetched": 50,
+        "today": 49,
+        "kept": 49,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.04
+      },
+      "knack": {
+        "fetched": 100,
+        "today": 32,
+        "kept": 32,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sporza": {
+        "fetched": 20,
+        "today": 9,
+        "kept": 9,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bruzz": {
+        "fetched": 100,
+        "today": 10,
+        "kept": 10,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtbf": {
+        "fetched": 20,
+        "today": 14,
+        "kept": 14,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 7.14
+      },
+      "lalibre": {
+        "fetched": 100,
+        "today": 28,
+        "kept": 28,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lecho": {
+        "fetched": 100,
+        "today": 25,
+        "kept": 25,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "dhnet": {
+        "fetched": 100,
+        "today": 61,
+        "kept": 61,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 1.64
+      },
+      "septsursept": {
+        "fetched": 30,
+        "today": 27,
+        "kept": 27,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 7.41
+      },
+      "bx1": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "detijd_g": {
+        "fetched": 100,
+        "today": 12,
+        "kept": 10,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lesoir_g": {
+        "fetched": 100,
+        "today": 9,
+        "kept": 7,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sudinfo_g": {
+        "fetched": 100,
+        "today": 7,
+        "kept": 6,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lavenir_g": {
+        "fetched": 100,
+        "today": 22,
+        "kept": 22,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtl_g": {
+        "fetched": 100,
+        "today": 17,
+        "kept": 16,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "trends_g": {
+        "fetched": 87,
+        "today": 21,
+        "kept": 10,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "tendances_g": {
+        "fetched": 100,
+        "today": 16,
+        "kept": 11,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      }
+    },
+    "core_sources": [
+      "demorgen",
+      "detijd_g",
+      "dhnet",
+      "hbvl",
+      "hln",
+      "knack",
+      "lalibre",
+      "lavenir_g",
+      "lecho",
+      "lesoir_g",
+      "nieuwsblad",
+      "rtbf",
+      "rtl_g",
+      "septsursept",
+      "standaard",
+      "sudinfo_g",
+      "tendances_g",
+      "trends_g",
+      "vrt"
+    ],
+    "matches": [
+      {
+        "title": "Europese Unie legt sancties op aan Russische oligarch die meebetaalde aan huwelijk van Trumps zoon",
+        "url": "https://www.hln.be/buitenland/europese-unie-legt-sancties-op-aan-russische-oligarch-die-meebetaalde-aan-huwelijk-van-trumps-zoon~acbf4b69/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "Live - Egypte gaat Palestijnse agenten voor Gaza opleiden, meldt Trumps Vredesraad • Vijftien betogers tegen Israëlische regering gearresteerd",
+        "url": "https://www.demorgen.be/snelnieuws/live-egypte-gaat-palestijnse-politieagenten-voor-gaza-opleiden-meldt-trumps-vredesraad-vijftien-betogers-tegen-israelische-regering-gearresteerd~ba7f8873/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "LIVE MIDDEN-OOSTEN. Egypte gaat Palestijnse politieagenten voor Gaza opleiden, meldt Trumps Vredesraad",
+        "url": "https://www.hbvl.be/buitenland/live-midden-oosten.-egypte-gaat-palestijnse-politieagenten-voor-gaza-opleiden-meldt-trumps-vredesraad/159603018.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "Affaire Epstein : le Congrès américain contourne officiellement le veto de Trump après un vote au Sénat",
+        "url": "https://www.rtbf.be/article/affaire-epstein-le-congres-americain-contourne-officiellement-le-veto-de-trump-apres-un-vote-au-senat-11831836",
+        "source": "rtbf",
+        "name_only": true
+      },
+      {
+        "title": "Trump, un lauréat auquel personne ne veut succéder",
+        "url": "https://www.dhnet.be/actu/edito/2026/12/18/trump-un-laureat-auquel-personne-ne-veut-succeder-FDZ3R5OIWVF5TJYXFU7ZSABESM/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "Trump évoque la présidentielle de 2028: “Qui pourrait battre ce duo?”",
+        "url": "https://www.7sur7.be/monde/trump-evoque-la-presidentielle-de-2028-qui-pourrait-battre-ce-duo~a39ae11c/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "Jimmy Kimmel prolonge son émission... et tacle Trump: “Sans vous, je serais chez moi à profiter de la vie”",
+        "url": "https://www.7sur7.be/tele/jimmy-kimmel-prolonge-son-emission-et-tacle-trump-sans-vous-je-serais-chez-moi-a-profiter-de-la-vie~aad850f4/",
+        "source": "septsursept",
+        "name_only": true
+      }
+    ],
+    "wide_matches": [
+      {
+        "title": "Europese Unie legt sancties op aan Russische oligarch die meebetaalde aan huwelijk van Trumps zoon - HLN",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ21VZjFBd1BXU1Q0M193Xzl2RXktazZlWVV6aTFkUkQyRHZCeVFjSkxOUDNKaHI3VDcySE9xem9MdlNFN0oyeW4tVjgwSHdvZlExRlZPQWlZd1pJc2F1eXlfZC1OWlFydkNTWVVsMzBlQlJKdlFZdGUyb3NrSFRmQURtVE16SWw0elNnMEppUTljd2NDUTV5Rzl2dzB0ekFWVG9sdmxUVzRqZnNzcEhsbGlFQVlTLXFxNnlrMVFtV05RYzBOQUhsaWhoNGh5X3VhbVA3RA?oc=5",
+        "source": "google_nl",
+        "name_only": true
+      },
+      {
+        "title": "Le Congrès américain balaie le veto de Trump et impose la publication des derniers dossiers Epstein - Euronews.com",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdFVWSmhid2ZkQzlvTGxpV1BsWjRmTjJsT2k3SXVHbkl1ejJWZmJiaTVIT29HTFlkbXI3UkJEVUJuUU43bUR1SFZSZmlENHRrcjJsTUFnajdGR1VoR3c1R0s4a2ZScUdpV0YtaXpRQkdoZDdtMVlGMEJKOFU1N2dPX1dzUl9IRDlQMlJsUVNBY080VDRuZWNhRzFpbG9WNXV5WldDbnhQLTdDWEJPN1BzR2tZZzdiWkl5VEc5SmRMbjFPUm8?oc=5",
+        "source": "google_fr",
+        "name_only": true
+      },
+      {
+        "title": "Zeldzaam Republikeins verzet is teken aan de wand voor Trump - De Morgen",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbmJrTGl5T0ZNaE8xSWdHZ2daMkRYYzJkVlZkbmpuQzQtVzRCVGMtVzlDSjNSeG5iS2xYMkVqdThrN3kwMlgxbFJFSHl4R1pHRUJRUy1HZVhmc2swWGt3OEtRX1BtTDRMZEI5RnR3Smw3X1dNLVpUMEt0QldJWDdfQTl4ckkzSl9BZ0QyeUdfVE9UZkgweTJodEdEckg5b0RDaHFj?oc=5",
+        "source": "google_nl_politics",
+        "name_only": true
+      },
+      {
+        "title": "“Denk niet dat die twee te verslaan zijn”: Trump vindt duo Vance-Rubio voor de presidentsverkiezingen van 2028 “super” - Nieuwsblad",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPUnZYTGJWNkQwMFZraXF5dU8wcjJUc213c3A2NjJ6NFJxV3ZvTjA3dGRTWWk4WjM3MnlXcjRyMTl4UlR4Uzc0ekczUmZORWJLOU1xdkhVdVVtb3hJQzRwRjQyZE1CQTcwVTN4Y081VDNYTzRyZ3NfaXZQLXFkcG9Eb2ZDZUlPVnl5em8tajhlQ2JMbjlhaDRiZi1GYkNHSkRoUkRJSEI3S1NGS0hsQ3E2cFFCcFVHd0w0QWFxUzFtMTZ1aWZJQ1JkSEVpeWQ1NlkwZFFESEpmclI5cFJFWlRtQVEwcjBpczFERDJkRXpwN3F4TXo4MEl4cg?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump voulait voir son visage partout, mais il y a finalement un endroit où il disparaît - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaGZyLVc3Tmp2bk5scmJvNFdOSUEtdndfTWxyRm5Tcy1Eb29WTWtsci1idmxRaENOQnBKbmkwNGFnYnpUQ3hyT0t3aVd4cnZXRlZLZGlETm1kOGM1STdoeWVnMWRLMDdsbV9pU3haTlJ4anBxQ0RBcUNNY0YzUmpBalFCYjV5Yk1oNlR5Q3N4ZXM3d0dxMjRRcE5oR2ZGbGRoWWRGQy10dDNTNnp3bkVrUDh2a2lTSmtDLTR4bjRLOXM3QTJGUTRjdkgwaUFmWFly?oc=5",
+        "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "Europese Unie legt sancties op aan Russische oligarch die meebetaalde aan huwelijk van Trumps zoon",
+        "url": "https://www.hln.be/buitenland/europese-unie-legt-sancties-op-aan-russische-oligarch-die-meebetaalde-aan-huwelijk-van-trumps-zoon~acbf4b69/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "Live - Egypte gaat Palestijnse agenten voor Gaza opleiden, meldt Trumps Vredesraad • Vijftien betogers tegen Israëlische regering gearresteerd",
+        "url": "https://www.demorgen.be/snelnieuws/live-egypte-gaat-palestijnse-politieagenten-voor-gaza-opleiden-meldt-trumps-vredesraad-vijftien-betogers-tegen-israelische-regering-gearresteerd~ba7f8873/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "LIVE MIDDEN-OOSTEN. Egypte gaat Palestijnse politieagenten voor Gaza opleiden, meldt Trumps Vredesraad",
+        "url": "https://www.hbvl.be/buitenland/live-midden-oosten.-egypte-gaat-palestijnse-politieagenten-voor-gaza-opleiden-meldt-trumps-vredesraad/159603018.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "Affaire Epstein : le Congrès américain contourne officiellement le veto de Trump après un vote au Sénat",
+        "url": "https://www.rtbf.be/article/affaire-epstein-le-congres-americain-contourne-officiellement-le-veto-de-trump-apres-un-vote-au-senat-11831836",
+        "source": "rtbf",
+        "name_only": true
+      },
+      {
+        "title": "Trump, un lauréat auquel personne ne veut succéder",
+        "url": "https://www.dhnet.be/actu/edito/2026/12/18/trump-un-laureat-auquel-personne-ne-veut-succeder-FDZ3R5OIWVF5TJYXFU7ZSABESM/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "Trump évoque la présidentielle de 2028: “Qui pourrait battre ce duo?”",
+        "url": "https://www.7sur7.be/monde/trump-evoque-la-presidentielle-de-2028-qui-pourrait-battre-ce-duo~a39ae11c/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "Jimmy Kimmel prolonge son émission... et tacle Trump: “Sans vous, je serais chez moi à profiter de la vie”",
+        "url": "https://www.7sur7.be/tele/jimmy-kimmel-prolonge-son-emission-et-tacle-trump-sans-vous-je-serais-chez-moi-a-profiter-de-la-vie~aad850f4/",
+        "source": "septsursept",
+        "name_only": true
+      }
+    ],
+    "comparisons": {
+      "trump": 7,
+      "putin": 1,
+      "macron": 2,
+      "netanyahu": 0,
+      "zelensky": 0,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 5,
+      "bouchez": 3,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 1,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 10
+    },
+    "wide_comparisons": {
+      "trump": 12,
+      "putin": 2,
+      "macron": 3,
+      "netanyahu": 0,
+      "zelensky": 0,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 8,
+      "bouchez": 3,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 1,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 12
+    },
+    "themes": {
+      "war": 12,
+      "crime": 33,
+      "eu": 8,
+      "politics": 22,
+      "be_gov": 24,
+      "culture": 12,
+      "tech": 13,
+      "economy": 16,
+      "sports": 26,
+      "health": 3,
+      "climate": 0,
+      "migration": 1,
+      "education": 6,
+      "weather": 12
+    },
+    "wide_themes": {
+      "war": 20,
+      "crime": 43,
+      "eu": 17,
+      "politics": 38,
+      "be_gov": 29,
+      "culture": 14,
+      "tech": 22,
+      "economy": 19,
+      "sports": 42,
+      "health": 8,
+      "climate": 0,
+      "migration": 1,
+      "education": 9,
+      "weather": 13
+    }
   }
 ]
