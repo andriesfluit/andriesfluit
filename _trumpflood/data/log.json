@@ -151863,5 +151863,490 @@
       "education": 9,
       "weather": 13
     }
+  },
+  {
+    "date": "2026-12-19",
+    "generated_at": "2026-12-19T10:37:06+01:00",
+    "last_checked_at": "2026-12-19T10:37:06+01:00",
+    "total_articles": 373,
+    "trump_articles": 4,
+    "percentage": 1.1,
+    "core_percentage": 1.1,
+    "core_percentage_name": 1.1,
+    "trump_articles_expanded": 4,
+    "core_percentage_expanded": 1.1,
+    "indirect_references": 0,
+    "wide_total_articles": 516,
+    "wide_trump_articles": 10,
+    "wide_percentage": 1.9,
+    "wide_trump_articles_expanded": 10,
+    "wide_percentage_expanded": 1.9,
+    "macro_percentage": 1.5,
+    "qualifying_outlets": 16,
+    "core_outlets_total": 19,
+    "core_outlets_active": 18,
+    "active_core_fraction": 0.947,
+    "cross_outlet_dup_headlines": 31,
+    "cross_outlet_dup_groups": 15,
+    "cross_outlet_dup_rate": 8.3,
+    "zone": "dry",
+    "label": "The zone is dry",
+    "narrative": "Below a normal president's ordinary day.",
+    "rank": 2,
+    "n_people": 17,
+    "dominance": 0.31,
+    "breadth": 0.22,
+    "deviation": 0.73,
+    "smoothed_pct": 2.5,
+    "assessment_method": "composite",
+    "thresholds_version": "natural-breakpoints-2026-07-11",
+    "pattern_version": "s-genitive-2026-07-11",
+    "theme_rank": 12,
+    "n_themes": 15,
+    "sources": {
+      "google_nl": {
+        "fetched": 34,
+        "today": 18,
+        "kept": 18,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 5.56
+      },
+      "google_fr": {
+        "fetched": 34,
+        "today": 9,
+        "kept": 9,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_politics": {
+        "fetched": 51,
+        "today": 3,
+        "kept": 3,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_world": {
+        "fetched": 70,
+        "today": 9,
+        "kept": 6,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 33.33
+      },
+      "google_nl_business": {
+        "fetched": 70,
+        "today": 16,
+        "kept": 14,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_tech": {
+        "fetched": 57,
+        "today": 8,
+        "kept": 7,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_sport": {
+        "fetched": 70,
+        "today": 10,
+        "kept": 7,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_politics": {
+        "fetched": 36,
+        "today": 7,
+        "kept": 7,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 28.57
+      },
+      "google_fr_world": {
+        "fetched": 70,
+        "today": 4,
+        "kept": 4,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 25.0
+      },
+      "google_fr_business": {
+        "fetched": 70,
+        "today": 6,
+        "kept": 4,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "vrt": {
+        "fetched": 50,
+        "today": 14,
+        "kept": 14,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 7.14
+      },
+      "standaard": {
+        "fetched": 100,
+        "today": 53,
+        "kept": 48,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "hln": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 30,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "demorgen": {
+        "fetched": 27,
+        "today": 19,
+        "kept": 19,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 5.26
+      },
+      "nieuwsblad": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "gva": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "hbvl": {
+        "fetched": 50,
+        "today": 32,
+        "kept": 32,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "knack": {
+        "fetched": 100,
+        "today": 16,
+        "kept": 16,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sporza": {
+        "fetched": 20,
+        "today": 6,
+        "kept": 6,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bruzz": {
+        "fetched": 100,
+        "today": 8,
+        "kept": 8,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtbf": {
+        "fetched": 20,
+        "today": 17,
+        "kept": 17,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 5.88
+      },
+      "lalibre": {
+        "fetched": 100,
+        "today": 20,
+        "kept": 20,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lecho": {
+        "fetched": 100,
+        "today": 38,
+        "kept": 37,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "dhnet": {
+        "fetched": 100,
+        "today": 29,
+        "kept": 29,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "septsursept": {
+        "fetched": 30,
+        "today": 9,
+        "kept": 9,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 11.11
+      },
+      "bx1": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "detijd_g": {
+        "fetched": 100,
+        "today": 4,
+        "kept": 3,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lesoir_g": {
+        "fetched": 100,
+        "today": 7,
+        "kept": 7,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sudinfo_g": {
+        "fetched": 100,
+        "today": 10,
+        "kept": 10,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lavenir_g": {
+        "fetched": 100,
+        "today": 11,
+        "kept": 11,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtl_g": {
+        "fetched": 100,
+        "today": 10,
+        "kept": 9,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "trends_g": {
+        "fetched": 74,
+        "today": 11,
+        "kept": 5,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "tendances_g": {
+        "fetched": 100,
+        "today": 29,
+        "kept": 7,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      }
+    },
+    "core_sources": [
+      "demorgen",
+      "detijd_g",
+      "dhnet",
+      "hbvl",
+      "hln",
+      "knack",
+      "lalibre",
+      "lavenir_g",
+      "lecho",
+      "lesoir_g",
+      "nieuwsblad",
+      "rtbf",
+      "rtl_g",
+      "septsursept",
+      "standaard",
+      "sudinfo_g",
+      "tendances_g",
+      "trends_g",
+      "vrt"
+    ],
+    "matches": [
+      {
+        "title": "Donald Trump wil Kim Jong Un in 2027 opnieuw ontmoeten, vertelt hij aan journalisten",
+        "url": "https://vrtnws.be/p.43pBXQlQo",
+        "source": "vrt",
+        "name_only": true
+      },
+      {
+        "title": "‘Het grootste mysterie? Wat er aan de hand zou kunnen zijn tussen Donald Trump en Rusland’: drie Amerika-experts blikken terug en vooruit",
+        "url": "https://www.demorgen.be/nieuws/het-grootste-mysterie-wat-er-aan-de-hand-zou-kunnen-zijn-tussen-donald-trump-en-rusland-drie-amerika-experts-blikken-terug-en-vooruit~bee19122/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Impopularité record, fronde républicaine et menace de destitution… Donald Trump ira-t-il au bout de son mandat ?",
+        "url": "https://www.rtbf.be/article/impopularite-record-fronde-republicaine-et-menace-de-destitution-donald-trump-ira-t-il-au-bout-de-son-mandat-11832366",
+        "source": "rtbf",
+        "name_only": true
+      },
+      {
+        "title": "Coup d’arrêt pour Trump: la détention de migrants à Guantanamo jugée illégale",
+        "url": "https://www.7sur7.be/monde/coup-darret-pour-trump-la-detention-de-migrants-a-guantanamo-jugee-illegale~a229cd0a/",
+        "source": "septsursept",
+        "name_only": true
+      }
+    ],
+    "wide_matches": [
+      {
+        "title": "Republikeinen hakken de trossen los rond Trump - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS2RJVEI1SnZ2a2oyZ0Jhb2Jzcl9WQmVXbUZaNHRENEs0SHdLcHVUcV9YY2ljRVh5VE9IRG5SV2NlSjNHMEdtZzNrRXF0RFk1WlBQaGdzOHNzZkprS0FBdGRxejRoVjZqVHM4Sy1HdG9wRVFmVlFNN0RVR0dmbDdNdmpNeEZvdEczalVwZmZHVjhHT3ozWGM1YXpMYlJzUQ?oc=5",
+        "source": "google_nl",
+        "name_only": true
+      },
+      {
+        "title": "Trump omzeilt Congres voor wapenverkoop van bijna 7 miljard dollar aan Israël - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZncwWmtHV3BvZEp6dV9xdk93VU9oM2JkQ3FkblVXOUdsZnVuVWJiUzI5dWhITENfR0VBeUt2ZnFYai02c0syNlQ0Sm5weEk2cHI4eHBlM1BYMUt2VmxpdUF3WUxiRG9RaWtMaGEwN0NWUHVNeHBvdTN6X0VPMHNmTTU2VE1rN1NYLXVnZzJmY1dLV01rYUN6SEpGSktWc3FOTHRhOXpDUFprend6RnBTYlJ2cnM2LWtZazBiY1hDOTFsNmNnS0E?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "‘Het grootste mysterie? Wat er aan de hand zou kunnen zijn tussen Donald Trump en Rusland’: drie Amerika-experts blikken terug en vooruit - De Morgen",
+        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQN21KRUQ4RWF6M0oxNGQyWkI2dXk0bktYYllYbHFuU2dodmJUQkRvTW8yak1HZGNjRm1WdHJYS0lSM1ZFWXlRc1FFVzRVWHl4S0Q2RkdVbGphYVVyZXFfUkdkbDZOM0hiZ2RHT3RDNjl4UnZ6T0cwekowM3J1NzdPckVUc21EbjAzN1YwQ1lOemlUY1lXNUpSVmlpQTkyTDlNNzZPb25MaGphRldpVnRwTGo1T1MzQXBUSWR6TXJlVHBHaDJ4bXdGWUY0Y01jVlVVWUI0cW5mSkpqdUh5UjRVUUdoc2JwQlBZa25mS1FNUkhDYkQyN3BQU1lBbTU3QVRqQ09BUA?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump rencontrera Kim Jong-un l’année prochaine - La Presse",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQUVfTU9QTzJmbFBIckFTcHdqSjgySklmdGsxWjVzTFZNbE0yc1BJMzIwZHRyV1B5dUhaYm5yRzdod3IyMWE3NEw3b1h2Tkd6a1RZdUpyUDhSZTVCTEJoRHdsTXlWbVZCQmRvTDFwYk9BSXg0STZ1WHc5VXM5M21Gc2lMWV9hM3NZdGszSWQyWEVqS21RSEtiRzhHcE1HT1l4NXBua2NQNzhIVTQ?oc=5",
+        "source": "google_fr_politics",
+        "name_only": true
+      },
+      {
+        "title": "Trump affirme que des puces faites à Taïwan sont « fabriquées en Chine » - La Presse",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWU1lN2Y2Tmo5NXdLOE9ITDEtMmVOSEVDbHIzY1p1M2F3WktUeTlkUjZJSTJLQVVabnRnTGxTQVVOLTNaT3MzRGlxZThQbU56MXBTYTJXSDhIQWFya2M3X0dqWmxaSllCT2tmZF9hT3A1MzNMaS1QeGdVQWtrRHdlS3I4RGN6MmtxbnhpQjE3cjlMRFVnU01CWDhvSXh6UjhaNFNROWxXNFJGaHIwSGg5bjFSdW1lSXc5aXE2bzRR?oc=5",
+        "source": "google_fr_politics",
+        "name_only": true
+      },
+      {
+        "title": "Nouveau revers judiciaire pour l’administration Trump - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZmhOdjUweW5FeEdEOFNpNnR3OVR0SXhSN1pSQWhlTzVkSGFNdlNHZ1RYSVVyam9jQkxhUFlsUlUycDRmOTVFbVRTUHBnT3IyMmN2NVlHdWI4bjVPTm0yZWZaUVVXZEIxSUFCSFFqWTR5a3VtOW5rV1hzZEFSclpYc2NkRmR3WjZiMXlyek04c0ZBaFZ2RnBKd19qdWdpb21hcHc?oc=5",
+        "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump wil Kim Jong Un in 2027 opnieuw ontmoeten, vertelt hij aan journalisten",
+        "url": "https://vrtnws.be/p.43pBXQlQo",
+        "source": "vrt",
+        "name_only": true
+      },
+      {
+        "title": "‘Het grootste mysterie? Wat er aan de hand zou kunnen zijn tussen Donald Trump en Rusland’: drie Amerika-experts blikken terug en vooruit",
+        "url": "https://www.demorgen.be/nieuws/het-grootste-mysterie-wat-er-aan-de-hand-zou-kunnen-zijn-tussen-donald-trump-en-rusland-drie-amerika-experts-blikken-terug-en-vooruit~bee19122/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Impopularité record, fronde républicaine et menace de destitution… Donald Trump ira-t-il au bout de son mandat ?",
+        "url": "https://www.rtbf.be/article/impopularite-record-fronde-republicaine-et-menace-de-destitution-donald-trump-ira-t-il-au-bout-de-son-mandat-11832366",
+        "source": "rtbf",
+        "name_only": true
+      },
+      {
+        "title": "Coup d’arrêt pour Trump: la détention de migrants à Guantanamo jugée illégale",
+        "url": "https://www.7sur7.be/monde/coup-darret-pour-trump-la-detention-de-migrants-a-guantanamo-jugee-illegale~a229cd0a/",
+        "source": "septsursept",
+        "name_only": true
+      }
+    ],
+    "comparisons": {
+      "trump": 4,
+      "putin": 2,
+      "macron": 0,
+      "netanyahu": 0,
+      "zelensky": 0,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 6,
+      "bouchez": 3,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 2,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "wide_comparisons": {
+      "trump": 10,
+      "putin": 2,
+      "macron": 0,
+      "netanyahu": 0,
+      "zelensky": 0,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 10,
+      "bouchez": 3,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 3,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "themes": {
+      "war": 10,
+      "crime": 12,
+      "eu": 10,
+      "politics": 10,
+      "be_gov": 11,
+      "culture": 14,
+      "tech": 11,
+      "economy": 13,
+      "sports": 28,
+      "health": 4,
+      "climate": 2,
+      "migration": 4,
+      "education": 8,
+      "weather": 9
+    },
+    "wide_themes": {
+      "war": 16,
+      "crime": 18,
+      "eu": 12,
+      "politics": 17,
+      "be_gov": 15,
+      "culture": 18,
+      "tech": 21,
+      "economy": 17,
+      "sports": 43,
+      "health": 5,
+      "climate": 2,
+      "migration": 4,
+      "education": 10,
+      "weather": 14
+    }
   }
 ]
