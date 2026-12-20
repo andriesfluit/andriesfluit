@@ -152315,38 +152315,38 @@
   },
   {
     "date": "2026-12-20",
-    "generated_at": "2026-12-20T16:48:32+01:00",
-    "last_checked_at": "2026-12-20T16:48:32+01:00",
-    "total_articles": 618,
-    "trump_articles": 4,
-    "percentage": 0.6,
-    "core_percentage": 0.6,
-    "core_percentage_name": 0.6,
-    "trump_articles_expanded": 7,
+    "generated_at": "2026-12-20T21:16:43+01:00",
+    "last_checked_at": "2026-12-20T21:16:43+01:00",
+    "total_articles": 750,
+    "trump_articles": 6,
+    "percentage": 0.8,
+    "core_percentage": 0.8,
+    "core_percentage_name": 0.8,
+    "trump_articles_expanded": 8,
     "core_percentage_expanded": 1.1,
-    "indirect_references": 3,
-    "wide_total_articles": 834,
-    "wide_trump_articles": 7,
-    "wide_percentage": 0.8,
-    "wide_trump_articles_expanded": 11,
-    "wide_percentage_expanded": 1.3,
+    "indirect_references": 2,
+    "wide_total_articles": 1021,
+    "wide_trump_articles": 9,
+    "wide_percentage": 0.9,
+    "wide_trump_articles_expanded": 12,
+    "wide_percentage_expanded": 1.2,
     "macro_percentage": 1.1,
-    "qualifying_outlets": 25,
+    "qualifying_outlets": 27,
     "core_outlets_total": 19,
-    "core_outlets_active": 18,
-    "active_core_fraction": 0.947,
-    "cross_outlet_dup_headlines": 46,
-    "cross_outlet_dup_groups": 23,
-    "cross_outlet_dup_rate": 7.4,
+    "core_outlets_active": 19,
+    "active_core_fraction": 1.0,
+    "cross_outlet_dup_headlines": 64,
+    "cross_outlet_dup_groups": 32,
+    "cross_outlet_dup_rate": 8.5,
     "zone": "dry",
     "label": "The zone is dry",
     "narrative": "Below a normal president's ordinary day.",
-    "rank": 1,
+    "rank": 2,
     "n_people": 17,
-    "dominance": 0.4,
-    "breadth": 0.22,
-    "deviation": 0.43,
-    "smoothed_pct": 2.5,
+    "dominance": 0.3,
+    "breadth": 0.26,
+    "deviation": 0.57,
+    "smoothed_pct": 2.53,
     "assessment_method": "composite",
     "thresholds_version": "natural-breakpoints-2026-07-11",
     "pattern_version": "s-genitive-2026-07-11",
@@ -152355,96 +152355,96 @@
     "sources": {
       "google_nl": {
         "fetched": 34,
-        "today": 24,
-        "kept": 24,
+        "today": 31,
+        "kept": 31,
         "trump": 1,
         "trump_expanded": 1,
-        "share": 4.17
+        "share": 3.23
       },
       "google_fr": {
         "fetched": 34,
-        "today": 24,
-        "kept": 24,
+        "today": 30,
+        "kept": 30,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "google_nl_politics": {
-        "fetched": 45,
-        "today": 4,
-        "kept": 4,
+        "fetched": 42,
+        "today": 8,
+        "kept": 8,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "google_nl_world": {
         "fetched": 70,
-        "today": 24,
-        "kept": 19,
-        "trump": 2,
-        "trump_expanded": 3,
-        "share": 10.53
+        "today": 26,
+        "kept": 22,
+        "trump": 1,
+        "trump_expanded": 2,
+        "share": 4.55
       },
       "google_nl_business": {
         "fetched": 70,
-        "today": 27,
-        "kept": 23,
+        "today": 32,
+        "kept": 28,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "google_nl_tech": {
-        "fetched": 60,
-        "today": 10,
-        "kept": 5,
+        "fetched": 59,
+        "today": 13,
+        "kept": 8,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "google_nl_sport": {
-        "fetched": 70,
-        "today": 25,
-        "kept": 21,
+        "fetched": 69,
+        "today": 29,
+        "kept": 24,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "google_fr_politics": {
-        "fetched": 32,
-        "today": 2,
-        "kept": 2,
+        "fetched": 29,
+        "today": 4,
+        "kept": 4,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "google_fr_world": {
-        "fetched": 58,
-        "today": 16,
-        "kept": 11,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "fetched": 67,
+        "today": 26,
+        "kept": 20,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 5.0
       },
       "google_fr_business": {
         "fetched": 70,
-        "today": 10,
-        "kept": 8,
+        "today": 18,
+        "kept": 16,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "vrt": {
         "fetched": 50,
-        "today": 35,
-        "kept": 35,
+        "today": 46,
+        "kept": 46,
         "trump": 1,
         "trump_expanded": 2,
-        "share": 2.86
+        "share": 2.17
       },
       "standaard": {
-        "fetched": 82,
-        "today": 55,
-        "kept": 14,
+        "fetched": 81,
+        "today": 59,
+        "kept": 19,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
@@ -152459,11 +152459,11 @@
       },
       "demorgen": {
         "fetched": 26,
-        "today": 14,
-        "kept": 14,
-        "trump": 1,
-        "trump_expanded": 1,
-        "share": 7.14
+        "today": 18,
+        "kept": 18,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
       },
       "nieuwsblad": {
         "fetched": 50,
@@ -152491,13 +152491,29 @@
       },
       "knack": {
         "fetched": 100,
-        "today": 50,
-        "kept": 49,
+        "today": 58,
+        "kept": 53,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "sporza": {
+        "fetched": 20,
+        "today": 20,
+        "kept": 20,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bruzz": {
+        "fetched": 100,
+        "today": 10,
+        "kept": 10,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtbf": {
         "fetched": 20,
         "today": 18,
         "kept": 18,
@@ -152505,42 +152521,26 @@
         "trump_expanded": 0,
         "share": 0.0
       },
-      "bruzz": {
-        "fetched": 100,
-        "today": 7,
-        "kept": 7,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
-      },
-      "rtbf": {
-        "fetched": 20,
-        "today": 17,
-        "kept": 17,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
-      },
       "lalibre": {
         "fetched": 100,
-        "today": 29,
-        "kept": 29,
+        "today": 49,
+        "kept": 49,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "lecho": {
         "fetched": 100,
-        "today": 45,
-        "kept": 44,
+        "today": 53,
+        "kept": 51,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "dhnet": {
         "fetched": 100,
-        "today": 95,
-        "kept": 95,
+        "today": 98,
+        "kept": 98,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
@@ -152549,9 +152549,9 @@
         "fetched": 30,
         "today": 30,
         "kept": 30,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 6.67
       },
       "bx1": {
         "fetched": 0,
@@ -152563,59 +152563,59 @@
       },
       "detijd_g": {
         "fetched": 100,
-        "today": 13,
-        "kept": 12,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "today": 26,
+        "kept": 24,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 4.17
       },
       "lesoir_g": {
         "fetched": 100,
-        "today": 58,
-        "kept": 54,
+        "today": 73,
+        "kept": 64,
         "trump": 0,
         "trump_expanded": 1,
         "share": 0.0
       },
       "sudinfo_g": {
         "fetched": 100,
-        "today": 28,
-        "kept": 23,
+        "today": 36,
+        "kept": 34,
         "trump": 0,
-        "trump_expanded": 1,
+        "trump_expanded": 0,
         "share": 0.0
       },
       "lavenir_g": {
         "fetched": 100,
-        "today": 39,
-        "kept": 39,
+        "today": 64,
+        "kept": 63,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "rtl_g": {
         "fetched": 100,
-        "today": 24,
-        "kept": 21,
+        "today": 44,
+        "kept": 37,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "trends_g": {
-        "fetched": 63,
-        "today": 20,
-        "kept": 4,
+        "fetched": 66,
+        "today": 24,
+        "kept": 7,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "tendances_g": {
         "fetched": 100,
-        "today": 17,
-        "kept": 8,
+        "today": 25,
+        "kept": 9,
         "trump": 1,
         "trump_expanded": 1,
-        "share": 12.5
+        "share": 11.11
       }
     },
     "core_sources": [
@@ -152653,27 +152653,33 @@
         "name_only": false
       },
       {
-        "title": "Trump trekt verkiezingen in twijfel: “Rapport ingediend over verkiezingsfraude en buitenlandse inmenging”",
-        "url": "https://www.hln.be/buitenland/trump-trekt-verkiezingen-in-twijfel-rapport-ingediend-over-verkiezingsfraude-en-buitenlandse-inmenging~a79c6d94/",
+        "title": "Wie volgt Trump op? Boegeroep tegen Vance legt strijd bij Republikei­nen bloot, zegt Greet De Keyser: “Een andere naam werd luid gescandeerd. Onthou die”",
+        "url": "https://www.hln.be/buitenland/wie-volgt-trump-op-boegeroep-tegen-vance-legt-strijd-bij-republikeinen-bloot-zegt-greet-de-keyser-een-andere-naam-werd-luid-gescandeerd-onthou-die~ab4a4977/",
         "source": "hln",
         "name_only": true
       },
       {
-        "title": "Live - Trump heeft rapport ingediend ‘over verkiezingsfraude en buitenlandse inmenging’ • Amerikaanse senaat stemt voor exportcontroles op AI-chips",
-        "url": "https://www.demorgen.be/snelnieuws/live-trump-heeft-rapport-ingediend-over-verkiezingsfraude-en-buitenlandse-inmenging-amerikaanse-senaat-stemt-voor-exportcontroles-op-ai-chips~b13cc951/",
-        "source": "demorgen",
+        "title": "Qui succédera à Trump? Hué, JD Vance révèle les fractures au sein du Parti républicain",
+        "url": "https://www.7sur7.be/monde/qui-succedera-a-trump-hue-jd-vance-revele-les-fractures-au-sein-du-parti-republicain~ab4a4977/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "Trump met en doute les midterms: “Un rapport a été déposé sur la fraude électorale et les ingérences étrangères”",
+        "url": "https://www.7sur7.be/monde/trump-met-en-doute-les-midterms-un-rapport-a-ete-depose-sur-la-fraude-electorale-et-les-ingerences-etrangeres~a51bf62e/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "De week die komt: inflatie, Anthropic, Eisenkot en Trump, Kerstmis en Maradona - De Tijd",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZjB1a3FIWXM2MUpweTZKcFF5T3FyM25VS2xIUTFfczZObmp1YTdvWTFiRU56MXZ3djlvMjFXa1ZONnFmcjc4VUpXaktuT2xrODNqV0hvYkpJaUpXc19tb2t3Q1RDMC1Ibk8ybzRteS0yTlkxSFpwUXJkLTIwR3lHR1RnSWRPWmluLUFKZW01M2hib1V5VmllczY4LW9Ra1NRdTFLOUhIbXRlbXBScWFKbUE4b1FpeWlJeHhKNE56R0oxMm93aTFQQUZRdEtVaUU?oc=5",
+        "source": "detijd_g",
         "name_only": true
       },
       {
         "title": "Le vice-président américain J.D. Vance interrompu et hué lors d’un discours - Le Soir",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT3dhNnRMcTVWSHF3blRRcWhDNC1kMzVOb05mcmo2X1JNVExQSi03aHlDSWQ4dFZ6S3ZfejBCbWZNWDFteWtMSk1MWW1wd2sxakthc0toU3F2ZFNrdTlJdmthbDNXbFg2U25UdEFDRHI1VmhZUy14ZFhCckttbERMaWg1ZE1tS1YyWk5pcnIyLVc3SkM5cDBIazFvT2hZb1VyOHJIZWxFa0d4ZG03MTN1djkwc0JMUVVybVhhaw?oc=5",
         "source": "lesoir_g",
-        "name_only": false
-      },
-      {
-        "title": "Affaire Epstein : Melania Trump exige des excuses d’un député républicain, « vos accusations sont des sous-entendus et des mensonges » - Sudinfo",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVEo5dnVNRHJyQ0VsYURnQkxDcHczRjV3bmNjWUJGMDhvOWt0OS1BNUNWNEhWQ2V4UENtUkJUNmd5eWE3cWlNOE9RbExhZGxRcUpuUjVHMmMzTEI0SUxWNWlhc3NuUXF6ckRjYWk0VmkxRE5kZUtPNWhMekoxRXBZcmdWSTc0T2FRc2hWUW1zY25DNVYzRmtDZW5kUDJJd3l1QVlGOFlBWjdfVHZZblFHREFNVUo4anpNbDRWTnAzQzZic1lz?oc=5",
-        "source": "sudinfo_g",
         "name_only": false
       },
       {
@@ -152685,8 +152691,8 @@
     ],
     "wide_matches": [
       {
-        "title": "Wie volgt Trump op? Boegeroep tegen Vance legt strijd om de toekomst van MAGA bloot - VRT",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLTRWSGZIOEJwa2tIUUhuU0huOW1US194VE1hOUYwTFpsMzlvME03MnNsWGRQdjJTNHVUWVlsNmUzSmlDcjh6NzVCSTUzTEprTkVjSG9PYjRuRmJPRktobnJScFRGU2REdGJhczJoVkRUQmlCMnE5anpaQy1ncFZWaGM3SzlNM205dEFEalRDU2JVYVh5ZVduRUxBV25aaVdiTU1jMXpkU1Y?oc=5",
+        "title": "Wie volgt Trump op? Boegeroep tegen Vance legt strijd bij Republikeinen bloot, zegt Greet De Keyser: “Een andere naam werd luid gescandeerd. Onthou die” - HLN",
+        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNZnRyVkhwUzhpNDBBZXNLVFFKZ19RbER5aVVzdGY0YlgxaTJoZFJncFRYaXRBSnN6ai1qSkJrWE5xaVd1UkdySlhCQ1Y1ZVczbW9PamVudWxTSG1iTm96WE45Y2VMdW5id0p1VnhDSVJZSHRVX2UtdlVzMFVzdXd5c00yN3dkOWZVRTRQSlJHRFVwREo5MVN3SnFhRWFkUE5POE9pSXlidnBiRF9QMFlKR2c2aWYtVWN4OHBmbTVyUEozNDMxR0RVUHp1Rk9henpYX2dzVERSU0dkLWM2NkhnNkZTODJkVWYwOWxjTkFsV0ZHZ05wd3dadkhxYmJTRjdVd1FqYk5lR1ZacDQwUTZRRDJZblE?oc=5",
         "source": "google_nl",
         "name_only": true
       },
@@ -152703,9 +152709,9 @@
         "name_only": true
       },
       {
-        "title": "Nieuw conflict in de maak? Cubaanse president dreigt met “hel op aarde” als Trump eiland aanvalt - HLN",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX0oxZGhGeExkUWcyUkhILUVORUk5ZnJuOEFwenloX0wtVnJZZ2ZBMzVuc3JhRUJWYkxENHdQS0tJYWVFWXdhSHFJVUNuWGk4Wm9XMzYxSC16VExqMW5MRjhZTGdWcmNZTVREZ1U4YlBCdUJ2U0RrY3dQeDc3NHBXRl84aDc3SHhfajdwSDVlYnk2V3NjNkRrOW4xdEZaV2d0Q1lOMjZvQnpYYjR4c3Zoam9TVnhxRjd3VVZudTdkaDlqeWtkNGhJM1Rvc2RBZw?oc=5",
-        "source": "google_nl_world",
+        "title": "Donald Trump remet en question les résultats les élections américaines : « Nous avons déposé un rapport sur la fraude électorale et l’ingérence étrangère » - Sudinfo",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQW5aRGRVQ3ZRLW5qMmd1emxJc0FXY3R1cjJoZGMzNFB1UERXaGplbUtsUjI4c2YzWV84ZjJoSWU3V05IaVpoc0hweDN1LXdNTmNURzh3Z1hGWTZFaFJmWVRaREV5a01BWHgyVXhiNVU1ZHNXYTlmYV93ZXNMYjJJYXRfU2RZR3EwV056RDNTY2hVTGU2QnQ3QXREVGhISzRxQUZQNEt2aTVCOW81bFU1UVduV2hVUGdOZEZ5Z1NXU2drWDhVemc?oc=5",
+        "source": "google_fr_world",
         "name_only": true
       },
       {
@@ -152721,27 +152727,33 @@
         "name_only": false
       },
       {
-        "title": "Trump trekt verkiezingen in twijfel: “Rapport ingediend over verkiezingsfraude en buitenlandse inmenging”",
-        "url": "https://www.hln.be/buitenland/trump-trekt-verkiezingen-in-twijfel-rapport-ingediend-over-verkiezingsfraude-en-buitenlandse-inmenging~a79c6d94/",
+        "title": "Wie volgt Trump op? Boegeroep tegen Vance legt strijd bij Republikei­nen bloot, zegt Greet De Keyser: “Een andere naam werd luid gescandeerd. Onthou die”",
+        "url": "https://www.hln.be/buitenland/wie-volgt-trump-op-boegeroep-tegen-vance-legt-strijd-bij-republikeinen-bloot-zegt-greet-de-keyser-een-andere-naam-werd-luid-gescandeerd-onthou-die~ab4a4977/",
         "source": "hln",
         "name_only": true
       },
       {
-        "title": "Live - Trump heeft rapport ingediend ‘over verkiezingsfraude en buitenlandse inmenging’ • Amerikaanse senaat stemt voor exportcontroles op AI-chips",
-        "url": "https://www.demorgen.be/snelnieuws/live-trump-heeft-rapport-ingediend-over-verkiezingsfraude-en-buitenlandse-inmenging-amerikaanse-senaat-stemt-voor-exportcontroles-op-ai-chips~b13cc951/",
-        "source": "demorgen",
+        "title": "Qui succédera à Trump? Hué, JD Vance révèle les fractures au sein du Parti républicain",
+        "url": "https://www.7sur7.be/monde/qui-succedera-a-trump-hue-jd-vance-revele-les-fractures-au-sein-du-parti-republicain~ab4a4977/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "Trump met en doute les midterms: “Un rapport a été déposé sur la fraude électorale et les ingérences étrangères”",
+        "url": "https://www.7sur7.be/monde/trump-met-en-doute-les-midterms-un-rapport-a-ete-depose-sur-la-fraude-electorale-et-les-ingerences-etrangeres~a51bf62e/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "De week die komt: inflatie, Anthropic, Eisenkot en Trump, Kerstmis en Maradona - De Tijd",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZjB1a3FIWXM2MUpweTZKcFF5T3FyM25VS2xIUTFfczZObmp1YTdvWTFiRU56MXZ3djlvMjFXa1ZONnFmcjc4VUpXaktuT2xrODNqV0hvYkpJaUpXc19tb2t3Q1RDMC1Ibk8ybzRteS0yTlkxSFpwUXJkLTIwR3lHR1RnSWRPWmluLUFKZW01M2hib1V5VmllczY4LW9Ra1NRdTFLOUhIbXRlbXBScWFKbUE4b1FpeWlJeHhKNE56R0oxMm93aTFQQUZRdEtVaUU?oc=5",
+        "source": "detijd_g",
         "name_only": true
       },
       {
         "title": "Le vice-président américain J.D. Vance interrompu et hué lors d’un discours - Le Soir",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT3dhNnRMcTVWSHF3blRRcWhDNC1kMzVOb05mcmo2X1JNVExQSi03aHlDSWQ4dFZ6S3ZfejBCbWZNWDFteWtMSk1MWW1wd2sxakthc0toU3F2ZFNrdTlJdmthbDNXbFg2U25UdEFDRHI1VmhZUy14ZFhCckttbERMaWg1ZE1tS1YyWk5pcnIyLVc3SkM5cDBIazFvT2hZb1VyOHJIZWxFa0d4ZG03MTN1djkwc0JMUVVybVhhaw?oc=5",
         "source": "lesoir_g",
-        "name_only": false
-      },
-      {
-        "title": "Affaire Epstein : Melania Trump exige des excuses d’un député républicain, « vos accusations sont des sous-entendus et des mensonges » - Sudinfo",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVEo5dnVNRHJyQ0VsYURnQkxDcHczRjV3bmNjWUJGMDhvOWt0OS1BNUNWNEhWQ2V4UENtUkJUNmd5eWE3cWlNOE9RbExhZGxRcUpuUjVHMmMzTEI0SUxWNWlhc3NuUXF6ckRjYWk0VmkxRE5kZUtPNWhMekoxRXBZcmdWSTc0T2FRc2hWUW1zY25DNVYzRmtDZW5kUDJJd3l1QVlGOFlBWjdfVHZZblFHREFNVUo4anpNbDRWTnAzQzZic1lz?oc=5",
-        "source": "sudinfo_g",
         "name_only": false
       },
       {
@@ -152752,74 +152764,74 @@
       }
     ],
     "comparisons": {
-      "trump": 4,
-      "putin": 2,
+      "trump": 6,
+      "putin": 3,
       "macron": 0,
       "netanyahu": 4,
       "zelensky": 0,
       "rutte": 0,
       "von_der_leyen": 0,
-      "de_wever": 4,
-      "bouchez": 0,
+      "de_wever": 3,
+      "bouchez": 2,
       "magnette": 0,
-      "prevot": 0,
+      "prevot": 7,
       "rousseau": 0,
       "francken": 0,
       "crevits": 0,
       "jambon": 0,
       "van_peteghem": 0,
-      "verlinden": 0
+      "verlinden": 1
     },
     "wide_comparisons": {
-      "trump": 7,
-      "putin": 4,
+      "trump": 9,
+      "putin": 6,
       "macron": 0,
-      "netanyahu": 5,
+      "netanyahu": 4,
       "zelensky": 1,
       "rutte": 0,
       "von_der_leyen": 0,
       "de_wever": 5,
-      "bouchez": 0,
+      "bouchez": 3,
       "magnette": 0,
-      "prevot": 0,
-      "rousseau": 0,
+      "prevot": 12,
+      "rousseau": 1,
       "francken": 0,
       "crevits": 0,
       "jambon": 0,
       "van_peteghem": 0,
-      "verlinden": 0
+      "verlinden": 1
     },
     "themes": {
-      "war": 28,
-      "crime": 32,
-      "eu": 14,
-      "politics": 19,
-      "be_gov": 11,
-      "culture": 8,
-      "tech": 12,
-      "economy": 7,
-      "sports": 71,
-      "health": 4,
-      "climate": 2,
-      "migration": 1,
-      "education": 3,
-      "weather": 7
-    },
-    "wide_themes": {
-      "war": 41,
-      "crime": 41,
+      "war": 25,
+      "crime": 34,
       "eu": 19,
       "politics": 27,
-      "be_gov": 13,
-      "culture": 11,
-      "tech": 14,
+      "be_gov": 12,
+      "culture": 7,
+      "tech": 15,
       "economy": 11,
-      "sports": 101,
-      "health": 5,
-      "climate": 3,
+      "sports": 99,
+      "health": 6,
+      "climate": 0,
       "migration": 1,
       "education": 5,
-      "weather": 9
+      "weather": 11
+    },
+    "wide_themes": {
+      "war": 37,
+      "crime": 50,
+      "eu": 26,
+      "politics": 38,
+      "be_gov": 15,
+      "culture": 10,
+      "tech": 23,
+      "economy": 18,
+      "sports": 147,
+      "health": 9,
+      "climate": 1,
+      "migration": 2,
+      "education": 6,
+      "weather": 13
     }
   }
 ]
