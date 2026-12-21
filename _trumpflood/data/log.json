@@ -152833,5 +152833,460 @@
       "education": 6,
       "weather": 13
     }
+  },
+  {
+    "date": "2026-12-21",
+    "generated_at": "2026-12-21T12:09:41+01:00",
+    "last_checked_at": "2026-12-21T12:09:41+01:00",
+    "total_articles": 481,
+    "trump_articles": 3,
+    "percentage": 0.6,
+    "core_percentage": 0.6,
+    "core_percentage_name": 0.6,
+    "trump_articles_expanded": 3,
+    "core_percentage_expanded": 0.6,
+    "indirect_references": 0,
+    "wide_total_articles": 667,
+    "wide_trump_articles": 6,
+    "wide_percentage": 0.9,
+    "wide_trump_articles_expanded": 6,
+    "wide_percentage_expanded": 0.9,
+    "macro_percentage": 0.7,
+    "qualifying_outlets": 20,
+    "core_outlets_total": 19,
+    "core_outlets_active": 15,
+    "active_core_fraction": 0.789,
+    "cross_outlet_dup_headlines": 38,
+    "cross_outlet_dup_groups": 19,
+    "cross_outlet_dup_rate": 7.9,
+    "zone": "dry",
+    "label": "The zone is dry",
+    "narrative": "Below a normal president's ordinary day.",
+    "rank": 1,
+    "n_people": 17,
+    "dominance": 0.38,
+    "breadth": 0.13,
+    "deviation": 0.48,
+    "smoothed_pct": 2.53,
+    "assessment_method": "composite",
+    "thresholds_version": "natural-breakpoints-2026-07-11",
+    "pattern_version": "s-genitive-2026-07-11",
+    "theme_rank": 13,
+    "n_themes": 15,
+    "sources": {
+      "google_nl": {
+        "fetched": 34,
+        "today": 25,
+        "kept": 25,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 4.0
+      },
+      "google_fr": {
+        "fetched": 34,
+        "today": 22,
+        "kept": 22,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_politics": {
+        "fetched": 40,
+        "today": 6,
+        "kept": 5,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_world": {
+        "fetched": 70,
+        "today": 13,
+        "kept": 8,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_business": {
+        "fetched": 70,
+        "today": 26,
+        "kept": 21,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_tech": {
+        "fetched": 50,
+        "today": 11,
+        "kept": 6,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_sport": {
+        "fetched": 66,
+        "today": 16,
+        "kept": 12,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_politics": {
+        "fetched": 28,
+        "today": 3,
+        "kept": 3,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_world": {
+        "fetched": 67,
+        "today": 12,
+        "kept": 9,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 22.22
+      },
+      "google_fr_business": {
+        "fetched": 70,
+        "today": 10,
+        "kept": 7,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "vrt": {
+        "fetched": 50,
+        "today": 28,
+        "kept": 28,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "standaard": {
+        "fetched": 100,
+        "today": 61,
+        "kept": 34,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "hln": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "demorgen": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "nieuwsblad": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "gva": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "hbvl": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "knack": {
+        "fetched": 100,
+        "today": 25,
+        "kept": 23,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sporza": {
+        "fetched": 20,
+        "today": 13,
+        "kept": 13,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bruzz": {
+        "fetched": 100,
+        "today": 5,
+        "kept": 5,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtbf": {
+        "fetched": 20,
+        "today": 16,
+        "kept": 16,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 6.25
+      },
+      "lalibre": {
+        "fetched": 100,
+        "today": 36,
+        "kept": 36,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lecho": {
+        "fetched": 100,
+        "today": 32,
+        "kept": 31,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "dhnet": {
+        "fetched": 100,
+        "today": 55,
+        "kept": 55,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "septsursept": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "bx1": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "detijd_g": {
+        "fetched": 100,
+        "today": 48,
+        "kept": 45,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 4.44
+      },
+      "lesoir_g": {
+        "fetched": 100,
+        "today": 52,
+        "kept": 47,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sudinfo_g": {
+        "fetched": 100,
+        "today": 12,
+        "kept": 11,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lavenir_g": {
+        "fetched": 100,
+        "today": 22,
+        "kept": 22,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtl_g": {
+        "fetched": 99,
+        "today": 26,
+        "kept": 24,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "trends_g": {
+        "fetched": 60,
+        "today": 8,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "tendances_g": {
+        "fetched": 88,
+        "today": 13,
+        "kept": 9,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      }
+    },
+    "core_sources": [
+      "demorgen",
+      "detijd_g",
+      "dhnet",
+      "hbvl",
+      "hln",
+      "knack",
+      "lalibre",
+      "lavenir_g",
+      "lecho",
+      "lesoir_g",
+      "nieuwsblad",
+      "rtbf",
+      "rtl_g",
+      "septsursept",
+      "standaard",
+      "sudinfo_g",
+      "tendances_g",
+      "trends_g",
+      "vrt"
+    ],
+    "matches": [
+      {
+        "title": "À quelle heure le père Noël survolera-t-il la Belgique ? Demandez à l’armée américaine, elle le traque depuis 71 ans et même Donald Trump s’est prêté au jeu",
+        "url": "https://www.rtbf.be/article/a-quelle-heure-le-pere-noel-survolera-t-il-la-belgique-demandez-a-l-armee-americaine-elle-le-traque-depuis-71-ans-et-meme-donald-trump-s-est-prete-au-jeu-11833048",
+        "source": "rtbf",
+        "name_only": true
+      },
+      {
+        "title": "Vooruitblik met Rik Van Cauwelaert | Bereidt regering verkiezingen of doorstart voor? | Trump ontmoet Eisenkot - De Tijd",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPXzJuV3pQNWgyTnRtemdZOUFfOWNteDNiMFZORzZHYmdtZWI4dmJ0ZWVmeTBfdWFvT1BNNHUxYTFMWUthamZDT2JfS2ZoVXZSYlphZlB2clk1c243RWJtN3ZDUTBvMEE4LUo1V0ZwSEVlR0xXcHpfWG13MXFOTG9DSENZa0VySUVJV0RId1g5V3g5NWlXeEU0SUoyS29UZGhxUzUyOXF3dW40VEZNUDhGdTdiX3hua1RCcUtocWxyd2VCTktKbUdWVGs1V2JRMm1LYXdjZWtTRWtyaXhpWEhrQW5EbmpWb2FneWFfV1N3b0pzYU9RMUNaX1VweG5qb29EWlRFcmo1eUhOQ05tN0NDZFdR?oc=5",
+        "source": "detijd_g",
+        "name_only": true
+      },
+      {
+        "title": "Weekvooruitblik met Rik Van Cauwelaert | Bereidt regering tijdens kerstreces verkiezingen voor, of doorstart? | Trump ontmoet Eisenkort - De Tijd",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPOTZGZXBsYmRVR1Z5LWFzaXNfa2VoMzRlOFhrb0pWVXI1dDFUSDNTNVJYVHlvUzhDQmh0YmlZMkVSNUswX29hNmNHV3V2VG1wVGJSeFVMNEhyeTJrNHhkVjBhUElhT1BQU2VxY2F6NTRmSGxYVWpiOTB0OS1uTFR1UllGZ3RLaHBsQkdpWlVsS0E3R2J2bExjbmk0V3VHRl9NY2RmeV82d2l5OUY0S05pVGpzaENobmJ6X2hNRERtNUdWX3FIVUd5NzJ0Mm5oVkxqV3ozQl9LaU1fWWEzeVBlZEQ1QkQtdUJJZno0Uy01SkpNMUdhSmF4dEZuUzJQOUxHRmtVS21sVWE?oc=5",
+        "source": "detijd_g",
+        "name_only": true
+      }
+    ],
+    "wide_matches": [
+      {
+        "title": "Nieuwe Witte Huis-medewerkster Caroline Wren (39) haalde in 2012 nog stevig uit naar Trump, maar noemt hem nu de “beste president aller tijden” - HLN",
+        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRjlKNEJIYnZmNGRSa29zMXFfWFUxREtWOWJ0OWpVS2JaczloRGMzbW40RDZ5R1U2aEhwaFVRQzF2T0hOenhkNnc0OXRNREstQ2QzWEUwdzh4T2FyX1hRb0tpUHgwRTNBRElvSjI0Z0h5R2xyWEs5cmVkRW82YTJFcEkxcjJLYWNNU0JCZVpnelg3ZkpXbXBjQlRRa2IyTzZQbkdTWDVaMXFPNmJ3YU01NWUtdFhaMURGNG5WQVJRajNHNlpOT19zOGpRei12bVBpV2x4OHA2T0hCMHNWU0ctVGJiM2FSWjhKczZjVlFSQnBadlhSTlpOSDVxRjVhVFRaVGpFZlRpenNPb3M?oc=5",
+        "source": "google_nl",
+        "name_only": true
+      },
+      {
+        "title": "Outré, Trump cloue au pilori des républicains qui se sont rebellés contre lui - 7sur7.be",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPelR4a1k4STZGT0h1MzdzTmNwYThOek5FMXRfYkdCRms2WjQ5UVMteTdnT0lLanAtSGh4Mmo5cWlhME1DelQ0djIzVDU5UWh2SDBPTVl5S3pyVjFZLTZYSkVadEpZUUpPYUFFYlpWOEZMZlRfTk8xSFJmOV83OEZ2SFlYeWV4LW0wNFBhOFhqZzdfSGtzU0pSS29ZQ3BDQkxRVHlRU1kxTFpPWXJxbFZQWlBZUQ?oc=5",
+        "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "À quelle heure le père Noël survolera-t-il la Belgique ? Demandez à l’armée américaine, elle le traque depuis 71 ans et même Donald Trump s’est prêté au jeu - RTBF",
+        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOTVNBQmVZZVZwUU9qQUQ5enA5bDJOZVE5aXZ6NlFJT0pReWpzbzhpdnlsMnFBOGNuUnRZLTQ0bUstUFJZd3QzblZqZERoZjFzX0RWRG1XYTJtbmtSVmpIQXNOaDhtTS1SeG9TMExkTGp2c0wxU092eWJKcEEtUzBqZGlHVjZjS0stOVpUYXMxT2VlWnhlRkhXMm04TFBKM2VRbTRKSFYzZlo4R1FIRUJwUEJqSWltc0JuSkowamJtWXNYWTZhZWwzQ3hxWVNsOGJuNTduRk9qdzh6NUZyemNucHozM1RqcHM1b1hwRU0xMFJTMkl3YlRlbVdfdGt4U3BDQjVMeVl3eEw5dklSUE9vWmhIeXZTSmJac0E?oc=5",
+        "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "À quelle heure le père Noël survolera-t-il la Belgique ? Demandez à l’armée américaine, elle le traque depuis 71 ans et même Donald Trump s’est prêté au jeu",
+        "url": "https://www.rtbf.be/article/a-quelle-heure-le-pere-noel-survolera-t-il-la-belgique-demandez-a-l-armee-americaine-elle-le-traque-depuis-71-ans-et-meme-donald-trump-s-est-prete-au-jeu-11833048",
+        "source": "rtbf",
+        "name_only": true
+      },
+      {
+        "title": "Vooruitblik met Rik Van Cauwelaert | Bereidt regering verkiezingen of doorstart voor? | Trump ontmoet Eisenkot - De Tijd",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPXzJuV3pQNWgyTnRtemdZOUFfOWNteDNiMFZORzZHYmdtZWI4dmJ0ZWVmeTBfdWFvT1BNNHUxYTFMWUthamZDT2JfS2ZoVXZSYlphZlB2clk1c243RWJtN3ZDUTBvMEE4LUo1V0ZwSEVlR0xXcHpfWG13MXFOTG9DSENZa0VySUVJV0RId1g5V3g5NWlXeEU0SUoyS29UZGhxUzUyOXF3dW40VEZNUDhGdTdiX3hua1RCcUtocWxyd2VCTktKbUdWVGs1V2JRMm1LYXdjZWtTRWtyaXhpWEhrQW5EbmpWb2FneWFfV1N3b0pzYU9RMUNaX1VweG5qb29EWlRFcmo1eUhOQ05tN0NDZFdR?oc=5",
+        "source": "detijd_g",
+        "name_only": true
+      },
+      {
+        "title": "Weekvooruitblik met Rik Van Cauwelaert | Bereidt regering tijdens kerstreces verkiezingen voor, of doorstart? | Trump ontmoet Eisenkort - De Tijd",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPOTZGZXBsYmRVR1Z5LWFzaXNfa2VoMzRlOFhrb0pWVXI1dDFUSDNTNVJYVHlvUzhDQmh0YmlZMkVSNUswX29hNmNHV3V2VG1wVGJSeFVMNEhyeTJrNHhkVjBhUElhT1BQU2VxY2F6NTRmSGxYVWpiOTB0OS1uTFR1UllGZ3RLaHBsQkdpWlVsS0E3R2J2bExjbmk0V3VHRl9NY2RmeV82d2l5OUY0S05pVGpzaENobmJ6X2hNRERtNUdWX3FIVUd5NzJ0Mm5oVkxqV3ozQl9LaU1fWWEzeVBlZEQ1QkQtdUJJZno0Uy01SkpNMUdhSmF4dEZuUzJQOUxHRmtVS21sVWE?oc=5",
+        "source": "detijd_g",
+        "name_only": true
+      }
+    ],
+    "comparisons": {
+      "trump": 3,
+      "putin": 0,
+      "macron": 0,
+      "netanyahu": 0,
+      "zelensky": 0,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 1,
+      "bouchez": 0,
+      "magnette": 0,
+      "prevot": 1,
+      "rousseau": 2,
+      "francken": 0,
+      "crevits": 1,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 3
+    },
+    "wide_comparisons": {
+      "trump": 6,
+      "putin": 0,
+      "macron": 0,
+      "netanyahu": 3,
+      "zelensky": 1,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 4,
+      "bouchez": 2,
+      "magnette": 0,
+      "prevot": 2,
+      "rousseau": 2,
+      "francken": 0,
+      "crevits": 1,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 4
+    },
+    "themes": {
+      "war": 17,
+      "crime": 15,
+      "eu": 16,
+      "politics": 23,
+      "be_gov": 23,
+      "culture": 13,
+      "tech": 16,
+      "economy": 10,
+      "sports": 25,
+      "health": 7,
+      "climate": 3,
+      "migration": 1,
+      "education": 4,
+      "weather": 10
+    },
+    "wide_themes": {
+      "war": 25,
+      "crime": 23,
+      "eu": 20,
+      "politics": 40,
+      "be_gov": 35,
+      "culture": 15,
+      "tech": 24,
+      "economy": 12,
+      "sports": 38,
+      "health": 9,
+      "climate": 5,
+      "migration": 1,
+      "education": 4,
+      "weather": 13
+    }
   }
 ]
