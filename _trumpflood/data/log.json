@@ -153704,38 +153704,38 @@
   },
   {
     "date": "2026-12-23",
-    "generated_at": "2026-12-23T11:50:37+01:00",
-    "last_checked_at": "2026-12-23T11:50:37+01:00",
-    "total_articles": 494,
-    "trump_articles": 7,
-    "percentage": 1.4,
-    "core_percentage": 1.4,
-    "core_percentage_name": 1.4,
-    "trump_articles_expanded": 7,
-    "core_percentage_expanded": 1.4,
+    "generated_at": "2026-12-23T22:31:20+01:00",
+    "last_checked_at": "2026-12-23T22:31:20+01:00",
+    "total_articles": 674,
+    "trump_articles": 10,
+    "percentage": 1.5,
+    "core_percentage": 1.5,
+    "core_percentage_name": 1.5,
+    "trump_articles_expanded": 10,
+    "core_percentage_expanded": 1.5,
     "indirect_references": 0,
-    "wide_total_articles": 673,
-    "wide_trump_articles": 12,
-    "wide_percentage": 1.8,
-    "wide_trump_articles_expanded": 12,
-    "wide_percentage_expanded": 1.8,
-    "macro_percentage": 1.7,
-    "qualifying_outlets": 23,
+    "wide_total_articles": 993,
+    "wide_trump_articles": 22,
+    "wide_percentage": 2.2,
+    "wide_trump_articles_expanded": 22,
+    "wide_percentage_expanded": 2.2,
+    "macro_percentage": 3.3,
+    "qualifying_outlets": 24,
     "core_outlets_total": 19,
-    "core_outlets_active": 18,
-    "active_core_fraction": 0.947,
-    "cross_outlet_dup_headlines": 36,
-    "cross_outlet_dup_groups": 18,
-    "cross_outlet_dup_rate": 7.3,
-    "zone": "soaked",
-    "label": "The zone is soaked",
-    "narrative": "Alone out-mentions the sixteen other figures combined.",
+    "core_outlets_active": 14,
+    "active_core_fraction": 0.737,
+    "cross_outlet_dup_headlines": 84,
+    "cross_outlet_dup_groups": 42,
+    "cross_outlet_dup_rate": 12.5,
+    "zone": "wet",
+    "label": "The zone is getting wet",
+    "narrative": "One of the day's top two figures.",
     "rank": 1,
     "n_people": 17,
-    "dominance": 1.0,
-    "breadth": 0.33,
-    "deviation": 1.0,
-    "smoothed_pct": 2.31,
+    "dominance": 0.48,
+    "breadth": 0.5,
+    "deviation": 1.07,
+    "smoothed_pct": 2.33,
     "assessment_method": "composite",
     "thresholds_version": "natural-breakpoints-2026-07-11",
     "pattern_version": "s-genitive-2026-07-11",
@@ -153744,21 +153744,13 @@
     "sources": {
       "google_nl": {
         "fetched": 34,
-        "today": 26,
-        "kept": 26,
+        "today": 32,
+        "kept": 32,
         "trump": 1,
         "trump_expanded": 1,
-        "share": 3.85
+        "share": 3.12
       },
       "google_fr": {
-        "fetched": 34,
-        "today": 19,
-        "kept": 19,
-        "trump": 2,
-        "trump_expanded": 2,
-        "share": 10.53
-      },
-      "google_nl_politics": {
         "fetched": 0,
         "today": 0,
         "kept": 0,
@@ -153766,93 +153758,101 @@
         "trump_expanded": 0,
         "share": 0
       },
+      "google_nl_politics": {
+        "fetched": 49,
+        "today": 15,
+        "kept": 14,
+        "trump": 3,
+        "trump_expanded": 3,
+        "share": 21.43
+      },
       "google_nl_world": {
         "fetched": 70,
-        "today": 18,
-        "kept": 11,
+        "today": 39,
+        "kept": 33,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "google_nl_business": {
         "fetched": 70,
-        "today": 25,
-        "kept": 20,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "today": 49,
+        "kept": 44,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.27
       },
       "google_nl_tech": {
-        "fetched": 47,
-        "today": 11,
-        "kept": 7,
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
         "trump": 0,
         "trump_expanded": 0,
-        "share": 0.0
+        "share": 0
       },
       "google_nl_sport": {
         "fetched": 70,
-        "today": 13,
-        "kept": 12,
+        "today": 45,
+        "kept": 41,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "google_fr_politics": {
-        "fetched": 38,
-        "today": 7,
-        "kept": 6,
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
         "trump": 0,
         "trump_expanded": 0,
-        "share": 0.0
+        "share": 0
       },
       "google_fr_world": {
-        "fetched": 66,
-        "today": 8,
-        "kept": 5,
-        "trump": 2,
-        "trump_expanded": 2,
-        "share": 40.0
+        "fetched": 67,
+        "today": 25,
+        "kept": 25,
+        "trump": 5,
+        "trump_expanded": 5,
+        "share": 20.0
       },
       "google_fr_business": {
         "fetched": 70,
-        "today": 8,
-        "kept": 5,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "today": 39,
+        "kept": 39,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 5.13
       },
       "vrt": {
         "fetched": 50,
-        "today": 35,
-        "kept": 35,
-        "trump": 1,
-        "trump_expanded": 1,
-        "share": 2.86
-      },
-      "standaard": {
-        "fetched": 100,
-        "today": 60,
+        "today": 45,
         "kept": 45,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
+      "standaard": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
       "hln": {
         "fetched": 30,
         "today": 30,
         "kept": 30,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 3.33
       },
       "demorgen": {
         "fetched": 28,
-        "today": 19,
-        "kept": 19,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "today": 24,
+        "kept": 24,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 4.17
       },
       "nieuwsblad": {
         "fetched": 50,
@@ -153872,75 +153872,75 @@
       },
       "hbvl": {
         "fetched": 50,
-        "today": 48,
-        "kept": 48,
-        "trump": 1,
-        "trump_expanded": 1,
-        "share": 2.08
-      },
-      "knack": {
-        "fetched": 100,
-        "today": 31,
-        "kept": 31,
+        "today": 50,
+        "kept": 50,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
+      "knack": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
       "sporza": {
         "fetched": 20,
-        "today": 10,
-        "kept": 10,
+        "today": 19,
+        "kept": 19,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "bruzz": {
         "fetched": 100,
-        "today": 8,
-        "kept": 8,
+        "today": 22,
+        "kept": 22,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "rtbf": {
         "fetched": 20,
-        "today": 15,
-        "kept": 15,
+        "today": 16,
+        "kept": 16,
         "trump": 1,
         "trump_expanded": 1,
-        "share": 6.67
+        "share": 6.25
       },
       "lalibre": {
         "fetched": 100,
-        "today": 29,
-        "kept": 29,
-        "trump": 1,
-        "trump_expanded": 1,
-        "share": 3.45
+        "today": 78,
+        "kept": 78,
+        "trump": 3,
+        "trump_expanded": 3,
+        "share": 3.85
       },
       "lecho": {
         "fetched": 100,
-        "today": 40,
-        "kept": 38,
+        "today": 86,
+        "kept": 84,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "dhnet": {
         "fetched": 100,
-        "today": 55,
-        "kept": 55,
+        "today": 98,
+        "kept": 98,
         "trump": 1,
         "trump_expanded": 1,
-        "share": 1.82
+        "share": 1.02
       },
       "septsursept": {
         "fetched": 30,
-        "today": 27,
-        "kept": 27,
-        "trump": 2,
-        "trump_expanded": 2,
-        "share": 7.41
+        "today": 30,
+        "kept": 30,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 3.33
       },
       "bx1": {
         "fetched": 0,
@@ -153951,60 +153951,60 @@
         "share": 0
       },
       "detijd_g": {
-        "fetched": 100,
-        "today": 19,
-        "kept": 14,
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
         "trump": 0,
         "trump_expanded": 0,
-        "share": 0.0
+        "share": 0
       },
       "lesoir_g": {
         "fetched": 100,
-        "today": 20,
-        "kept": 18,
+        "today": 58,
+        "kept": 53,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "sudinfo_g": {
         "fetched": 100,
-        "today": 7,
-        "kept": 7,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "today": 48,
+        "kept": 43,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 4.65
       },
       "lavenir_g": {
         "fetched": 100,
-        "today": 13,
-        "kept": 13,
+        "today": 51,
+        "kept": 51,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "rtl_g": {
-        "fetched": 100,
-        "today": 12,
-        "kept": 11,
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
         "trump": 0,
         "trump_expanded": 0,
-        "share": 0.0
+        "share": 0
       },
       "trends_g": {
-        "fetched": 63,
-        "today": 12,
-        "kept": 2,
+        "fetched": 61,
+        "today": 22,
+        "kept": 22,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "tendances_g": {
-        "fetched": 89,
-        "today": 14,
-        "kept": 7,
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
         "trump": 0,
         "trump_expanded": 0,
-        "share": 0.0
+        "share": 0
       }
     },
     "core_sources": [
@@ -154030,21 +154030,33 @@
     ],
     "matches": [
       {
-        "title": "Eisenkot vindt het een eer om Trump voor het eerst te ontmoeten: \"Beste vriend van Israël\"",
-        "url": "https://vrtnws.be/p.ew497eZBB",
-        "source": "vrt",
+        "title": "Europese gasprijs daalt na Trumps uitspraken over Iran - Benzine donderdag iets duurder",
+        "url": "https://www.hln.be/economie/europese-gasprijs-daalt-na-trumps-uitspraken-over-iran-benzine-donderdag-iets-duurder~a634e96a/",
+        "source": "hln",
         "name_only": true
       },
       {
-        "title": "LIVE MIDDEN-OOSTEN. Trump ontvangt nieuwe Israëlische premier in Mar-a-Lago: “Geen plannen voor nieuwe aanval op Iran”",
-        "url": "https://www.hbvl.be/buitenland/live-midden-oosten.-trump-ontvangt-nieuwe-israelische-premier-in-mar-a-lago-geen-plannen-voor-nieuwe-aanval-op-iran/159603018.html",
-        "source": "hbvl",
+        "title": "Trump en Eisenkot vinden elkaar in eerste ontmoeting: voorlopig geen nieuwe aanvallen op Iran",
+        "url": "https://www.demorgen.be/nieuws/trump-en-eisenkot-vinden-elkaar-in-eerste-ontmoeting-voorlopig-geen-nieuwe-aanvallen-op-iran~be6c0460/",
+        "source": "demorgen",
         "name_only": true
       },
       {
-        "title": "Relation Etats-Unis / Israël : lors de sa première visite chez Trump, Eisenkot met en garde l’Iran, l’Américain écarte une reprise de la guerre",
-        "url": "https://www.rtbf.be/article/relation-etats-unis-israel-lors-de-sa-premiere-visite-chez-trump-eisenkot-met-en-garde-l-iran-l-americain-ecarte-une-reprise-de-la-guerre-11834065",
+        "title": "Menaces sur Cuba : Donald Trump prépare-t-il une invasion de l’île ?",
+        "url": "https://www.rtbf.be/article/menaces-sur-cuba-donald-trump-prepare-t-il-une-invasion-de-l-ile-11834296",
         "source": "rtbf",
+        "name_only": true
+      },
+      {
+        "title": "Le prix du gaz européen à la baisse après les propos de Trump sur l'Iran",
+        "url": "https://www.lalibre.be/economie/conjoncture/2026/12/23/le-prix-du-gaz-europeen-a-la-baisse-apres-les-propos-de-trump-sur-liran-BGJHVLLLUBB65IZLGHUIOC2BOI/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Guerre en Ukraine : le nouvel ultimatum de l’administration Trump qui fait grincer des dents en Europe",
+        "url": "https://www.lalibre.be/international/europe/guerre-ukraine-russie/2026/12/23/guerre-en-ukraine-le-nouvel-ultimatum-de-ladministration-trump-qui-fait-grincer-des-dents-en-europe-65LNFJZJKJB7FDZNZDODOZ4I6U/",
+        "source": "lalibre",
         "name_only": true
       },
       {
@@ -154054,46 +154066,82 @@
         "name_only": true
       },
       {
-        "title": "Guerre au Moyen-Orient: \"Pas de plan immédiat\" sur l'Iran, dit Trump après sa rencontre avec Eisenkot",
-        "url": "https://www.dhnet.be/actu/monde/2026/12/23/guerre-au-moyen-orient-pas-de-plan-immediat-sur-liran-dit-trump-apres-sa-rencontre-avec-eisenkot-IJT4ZDN625AWLCWV7UI37V4KPA/",
+        "title": "Bonne nouvelle pour les consommateurs : le prix du gaz européen à la baisse après les propos de Trump sur l'Iran",
+        "url": "https://www.dhnet.be/conso/prixenergie/2026/12/23/bonne-nouvelle-pour-les-consommateurs-le-prix-du-gaz-europeen-a-la-baisse-apres-les-propos-de-trump-sur-liran-7JJ4KNFI4JAKZDYDFPQGKCYDFQ/",
         "source": "dhnet",
         "name_only": true
       },
       {
-        "title": "Restriction des exportations de puces américaines: Trump ne ferme pas la porte à un veto",
-        "url": "https://www.7sur7.be/monde/restriction-des-exportations-de-puces-americaines-trump-ne-ferme-pas-la-porte-a-un-veto~adaa2211/",
+        "title": "Le prix du gaz européen à la baisse après les propos de Trump sur l'Iran",
+        "url": "https://www.7sur7.be/monde/le-prix-du-gaz-europeen-a-la-baisse-apres-les-propos-de-trump-sur-l-iran~a8fabb59/",
         "source": "septsursept",
         "name_only": true
       },
       {
-        "title": "Ce qu’il faut retenir de la première rencontre entre Trump et Eisenkot",
-        "url": "https://www.7sur7.be/monde/ce-quil-faut-retenir-de-la-premiere-rencontre-entre-trump-et-eisenkot~a8fabb59/",
-        "source": "septsursept",
+        "title": "« Il avait le courage d’afficher ses idées conservatrices » : Donald Trump rend hommage à Clint Eastwood - Sudinfo",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOM1VtWUYwVHFDS3lqYjRkQmNBYmd6WlZ1SzdPX2JwZ3BaVHpZQTZIQ0tiTTZpMjJpaGl4RUpUelUzLWd0R3hIYmllRkJ6eXpsQWM5SWNFeENYcV9hX2RSNjc4OGlVcnJmMFdGQjU2X193LUYtajk2d0RCZE1uYlNzd3dTQmVwV3FRekNhdzBxVGdGb2ZpclhzbDNDZWJHa0RnZUc5YUFjR3MtdnNHMEJBVktjZFlmZGpUS3FjMFo1NkpMZUtaMUtOVjVFNm0?oc=5",
+        "source": "sudinfo_g",
+        "name_only": true
+      },
+      {
+        "title": "Le prix du gaz européen tombe à son plus bas niveau depuis août après une annonce de Donald Trump - Sudinfo",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaUVhOVF1T2tsVmFlREVzSE1JTl9BWmNzTjM1ODVnUFJ5djBIVDZSWjNQT0h4cWNwNXFGdV9BejZHS2MzRjZFbXdYZ1hGaTFNaWhLMWIxeGNnVWZiRFpMQW81WGtUdHFwV0s4LUtqQ2I1WG45ZDlTS2pIbXduZnZsbURrYkUzeFdOSFVvSi1DTmI0N1R5U0ZHLURpMURVYjRZWFdCblh4aUUwMUhFSy1hMHVYRjJjU01BNUY2RVN5UjFLLVhoaVAwZWtoSQ?oc=5",
+        "source": "sudinfo_g",
         "name_only": true
       }
     ],
     "wide_matches": [
       {
-        "title": "Eisenkot vindt het een eer om Trump voor het eerst te ontmoeten: \"Beste vriend van Israël\" - VRT",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16cG9yeUctMzFKYTlmQmFmeGFkMnhkN2ZRbHpmRXpoRkZBTmlTV0Z2S3I0MUNiY3UyS1FFck1rc09FRkZXUncwR3lpQUpLbVRpMWNRcGc0Mko2bks2bEt0WE5nMmtLU1VlaHB3VV9hUUZ4RFh4?oc=5",
+        "title": "Eisenkot toont zich bij eerste trip aan Trump minder extreem dan Netanyahu, maar haalt wel zijn steun binnen voor militaire plannen in Iran en Gaza - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTzdwNW9ZamZmT2JyRFN5bFI0a2prVzVDcmhFZlFscjEyTklUdWdyZUZGSjN4UWR6ZHl1TVRYVktTWURGYnZoTlNSanNCQTN1RlNRWjRHNGZNd0RKRnkteG8tWTlCeHZrQXEzbF82cmhZbzFoTVdUNE1vbGpybUdJaFBSeWV5aG1jcEdQbEFFYmRhMjFMOXZUZlVlUWVXS1AxVGRGQ3JtckxxQUZNWDNJRllXMjdHenM5VDJZcGJBNWFOS1U3QXNlUHBXTUpzVUgyNXNPTjBsRkRGREZyS01MNWJMamVkT1hDdnoxdTFROU9NNUpVRzVDdmtMLU5kcF9BVDJKc014aEE5TVViRnVhOC10U0RLTXBEUmFIb0FHWm1mVkE?oc=5",
         "source": "google_nl",
         "name_only": true
       },
       {
-        "title": "« Nous n’avons pas de plan immédiat » : Trump temporise face à l’Iran après sa rencontre avec Eisenkot - Le Soir",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTWg0UlNsR2VEMGhTRVhGTTVpUGI3U0JRdWF3U0FnWmphZnQzcC1PM1ZmT0dSV05iMkNOMl9kS1YwMS10d2FCMGVYQ1YyZ0ROVzZaWmFjTlJzNVdkRzcxcnZYUGQ4YVRMYkdFWVBUR2dHaFcydnBqdUxlTjVpM1A4ajNYTG91QUViYkt4aXpFVUkzVXBHZS1MczNERG1mT1NnQjVNTEtUbklkNk85X01KTlo3dGNidklJcGVXdm92VktpcjZP?oc=5",
-        "source": "google_fr",
+        "title": "Israëlische premier Eisenkot op bezoek bij Trump, 'de beste vriend van Israël' - NOS",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWk9icmtBZGRwS2hIeUZaX01jeEU4OXVNSC0yMWs0YzFnVmdjZlJwUlZwMDRIejNOUVN6dFNGVVA3bzZRNjFQTmRXSFNSQ0hJb2pPUThEWTR0cUJEV19MN0o3ODZBckU5c1RFVWM3S0ZlU01QNlZGYjVuc0FGRTZBRnNaOEx4SWJwX0ZXeGlqeVo3M2E0TzlCWmZLMkRIUXZ4NXJQckxKZ2c5UQ?oc=5",
+        "source": "google_nl_politics",
         "name_only": true
       },
       {
-        "title": "Restriction des exportations de puces américaines: Trump ne ferme pas la porte à un veto - 7sur7.be",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPazZWbWRpbEdRcV9DM1lGV0pNVVBfSFRhV0lfbmVQMEdneHpuaXRxZkNtdkNKZGpVV0phYjB5eXM3dXduSnJ4dkpqWC1fWGFIX3RsSHdRdXF1bmdJd0RDdVlzR2ZYSXZkeEtWZ3J1NWFLbUQ2MUxhbHV6WUM1YkFybXFTSzNYNzNKQkdOYnFaOTU0RnJOd3l2SVZqd1pSc3dOVC1FLTJjcE5zSHRCOGFObnpEcWpTc0lXWUQyelNsUGVOQQ?oc=5",
-        "source": "google_fr",
+        "title": "Trump twijfelt over ondertekenen 'anti ASML-wet' van Congres VS - Omroep Brabant",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdXRSeEV2eVo4QWpZU3pFQlNyQ0IyWk5GSWRMSTVCQVBOTnVveHNwOFRqVUs3R3FCY0hxMHVsMzhzZmpEcUoweElYVjV4OXk2NFBYaWN2ZW9JS3BPek5aYjBuT25sVEJscnk3QTVyWk54Q1ZyWHo1cG15THdkLVZEQnZJUzBUT2pYamFBdnV2YWYtb0stNkhiSmtzUVlLTlZydzlhQkphSHY?oc=5",
+        "source": "google_nl_politics",
         "name_only": true
       },
       {
-        "title": "Guerre en Ukraine : Zelensky dit avoir discuté avec Trump avant les trêves de fin d’année en Ukraine - RTBF",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVzdReFFVYnoyRjd3RXo0UmhickZMX3U3dWt1a0pGRW44bUVnOGp2TWtmNGE5RVpYcHp4cm9ld1VZQlBrSlJyRnp2UGY2S1YyajZwYzhpRjNQRVlaZ1FZYXllSlJ0WGRlYWw2bFY0Sl93VEgtOExXSTFwM0Q3cUN5TXZUWHB5SWstRzVDWHUzMjZtQWNqRWQwbFQ5aENMZTU2TmpoWGYyRkNnYnI0UGlCWEZHc0htelNKVFdlQjg0Y0M2NTlBMUMyWF8teDZrWGVZa1d6VVBn?oc=5",
+        "title": "Vlak voor nieuwe Democratische onderzoeken trekt investeringsfonds van Emiratisch politiek kopstuk plots handen af van Trumps cryptobedrijf - de Volkskrant",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQV25rbTNic2hOSkdpZzJZdi14NjlYcy1La095UDBjQXJGVUtjM2R0cnpfb1ZBaHQtWVdfRDZrc2kwajI1WUJxa0xpRUJKa3BkTFM0TkVKOXZ0WTBVZFJxdGhmX2EtSGxtX0xtRHdEWHZfWVIwQS1RZzJxZWxrSXphejdZQl9EOGI1RGxjSTAzUEJJREJFTG1wYkV2M2RSdHZZTjVpSUw5X0FacW1KakNaMDRYaE9wVXNQZDU5MEJfWnM2eGVMa0I0Y1RzZUpUSDl6cU53WU9WZ3llYlFjbnFWWV8zYzdxS2ttV0V1TWVCYVdGbWo1X3JLT2NPanROM1BGNjVRVktuaEN6Q3lOck96dnlkSVlMUQ?oc=5",
+        "source": "google_nl_politics",
+        "name_only": true
+      },
+      {
+        "title": "Sjeik uit Emiraten trekt handen af van Trumps cryptobedrijf - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSW05ZFU5Ykx6OGNwb200dk1EWUpvazVRTmlHWmFKbXpqSUIzS2ZkOG4yXzhhYkFYM19qVWlQV2ZSbGQyd292czdlU3hhSkd3WEh6NmFKTkRxOXV1cVhMREJNM2szMzlLeDZOaXRPZWNrR1V5QVowcDZ0clBUcUFIdHFZSXFyanhQb2ZxSFdISTdXLWF6a0Vub2g1VlJ5TjZQZ2lxMkxZT3p0bkR2?oc=5",
+        "source": "google_nl_business",
+        "name_only": true
+      },
+      {
+        "title": "Menaces sur Cuba : Donald Trump prépare-t-il une invasion de l’île ? - RTBF",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMW9rWFlBTGpNODV6el9RY0ZFeDlDc0RqbXc0LTZhMzh4MVRwbjN2blFUblZWcXBUSWdwR2tDLW1tTHEzQkZlZmd2ZmVzOEJzeW5scTVLYnlNZG9YWE15enB3Nzd4TGR3SjA5eU5nUjFLTDAzQUdzTFJrR1N2TE5sWm1wQzNHRHhsVTFmS180QjBzVHN5Y1hIT1d0SEZEdGVoZVFB?oc=5",
+        "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "Relation Etats-Unis / Israël : lors de sa première visite chez Trump, Eisenkot met en garde l’Iran, l’Américain écarte une reprise de la guerre - RTBF",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLWl6NUNMU3NDcTFsLXR2eGoxNDZoNFNCUW9nZ2VSWGtmYTNuRWF5RXlYUWw5bzAxbzdFOUZtdlY1NXlLX2l5VjJENk5YY0k3M1FJMXcyWWRYSzI5SDl2N2o3TGp3MmR6Tk01YkhpclRCanhHNXhHRXhPVktaLXhiYWJjZnZabTFyeG5wT0NQUWZkdTRGdUkxWkphR1F0akRZeWJDUmRoTnhNdWlSUGpVNDhFNUNNN19MWDFmSWI1NHZ5ZFdmTl9oYnVLU0VBa01hYWxWMTJXX25lWWRvaFFr?oc=5",
+        "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "Trump veut intégrer à la Maison- Blanche le bâtiment hébergeant le siège de la Croix-Rouge - 7sur7.be",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRldobHJfNzRUckhPRU4xd185aWdEZXprbXgtZzctV2dzaFgxWXc0d09VbGc0eWVtbUYxSmRJY2J0Z2FIMzlxLW5RR0ZWSXVYUnlZMWJzU2hEZXlyc29acnFnN2U1SDU4TjNoTjdKWG9lMnpyQ0gzNkFVQ095dUxTbGRzd3JfNDlOaUZJOUlUMzhtalRKQi1VWFV1Wl9WZm9BeXZZQ1VNaXdXNjhTb2NpSGRDbHM5cHZWTS1xZzJrQk1TSXRW?oc=5",
+        "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "Guerre en Ukraine : le nouvel ultimatum de l'administration Trump qui fait grincer des dents en Europe - La Libre.be",
+        "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPRmZxSXRLSnJYVzZ3a21DLURyTU9nUVRkNXg0MW9CdDF1Qk9qUU1IUld6Q1NxMUhVWlJnWWtEMnlIUHlMMUw3TEVKZHNqTjNPZ0xDWE1zX1llTld1QVh4eDJ3RmVCOWxYNF9iRE43Tkh6X1VQMGV6ay1pWC01Y25KWmJFd21yRFNnai0wdktHVHVwU25McWloX0ZiLUEtclV2UEVXYmlLV2w2Mnd5VmxuREZHYm9tUlJ5ZllvdjVGZEpUbEo2enozWkc3Z3Bhd0NZQXdLZllpNU1nU01HU1BVb2M3MVV6TTY1TktiYk16MHRYVFNtTm4wS2dmREtzTzlJZlBGMU9yVFhOZEVNMnBLdTFha0YxSWEtN0ItWTc0YzQtVXhiZkxXWi1sTGw?oc=5",
         "source": "google_fr_world",
         "name_only": true
       },
@@ -154104,21 +154152,45 @@
         "name_only": true
       },
       {
-        "title": "Eisenkot vindt het een eer om Trump voor het eerst te ontmoeten: \"Beste vriend van Israël\"",
-        "url": "https://vrtnws.be/p.ew497eZBB",
-        "source": "vrt",
+        "title": "Bonne nouvelle pour les consommateurs : le prix du gaz européen à la baisse après les propos de Trump sur l'Iran - DHnet",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQTEVLcEhTbXpqLU1GMElBVlVrUklaNVhQb1dNRGtkeE9KTXJ4aUdhbDhuVEhHTktRVjFJSzJvZEFXbTJ5MVdNeU5LaTRHTXdDcFdOTkxOcEhSOF9ka3RUUTRIbGN5V1BTaWF0ZExITDVVZWhhWS1xSXJJWmlzM0VaSHl1S1BxdnJxdjVmb0hHTmV2Q3R2b1BDX21wUW8waE5HWERXMlFETEp1VkpsYmM5OFRLVlZzNUg2TU5TNFlNOUdPMEw0RDdPSlVzdEZ4RE9xSUV6dGRtRFBqRV9pRlB2RzQzaWJlb3o4SS16WUJ3MDhMLWlGdVpnOGxHZDU1UkdXallvTUVoMVZpMVc4SDNBVW1Ec1J5UQ?oc=5",
+        "source": "google_fr_business",
         "name_only": true
       },
       {
-        "title": "LIVE MIDDEN-OOSTEN. Trump ontvangt nieuwe Israëlische premier in Mar-a-Lago: “Geen plannen voor nieuwe aanval op Iran”",
-        "url": "https://www.hbvl.be/buitenland/live-midden-oosten.-trump-ontvangt-nieuwe-israelische-premier-in-mar-a-lago-geen-plannen-voor-nieuwe-aanval-op-iran/159603018.html",
-        "source": "hbvl",
+        "title": "« On verra… », « on regarde ça maintenant » : les déclarations mystérieuses de Donald Trump cette nuit - Sudinfo",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWTN5bVA4UVljRDZTYncwWFduTnlyUnZteE0wcmJuVmFmczhmUThUdTd3UkJKc3lRS1paOGItTjBZUEdMTDQtTDdMSTlyUG1GZGlzbGFwb3RkTjJuTm9KcEJIMTBGR1UzcjhLQnpZMVoyVHN1TmoyUVhIX09Fb3Y4QTNsUUl6ZGZGS0lyNWgxMWFqNHBYeE1VN0k2V3piSlNkMEVhMXdSWVVRQTFKYnpsZTE5eWxTZEw3aHNEOEw3enY0Z1JtR1ZKS1Z0SQ?oc=5",
+        "source": "google_fr_business",
         "name_only": true
       },
       {
-        "title": "Relation Etats-Unis / Israël : lors de sa première visite chez Trump, Eisenkot met en garde l’Iran, l’Américain écarte une reprise de la guerre",
-        "url": "https://www.rtbf.be/article/relation-etats-unis-israel-lors-de-sa-premiere-visite-chez-trump-eisenkot-met-en-garde-l-iran-l-americain-ecarte-une-reprise-de-la-guerre-11834065",
+        "title": "Europese gasprijs daalt na Trumps uitspraken over Iran - Benzine donderdag iets duurder",
+        "url": "https://www.hln.be/economie/europese-gasprijs-daalt-na-trumps-uitspraken-over-iran-benzine-donderdag-iets-duurder~a634e96a/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "Trump en Eisenkot vinden elkaar in eerste ontmoeting: voorlopig geen nieuwe aanvallen op Iran",
+        "url": "https://www.demorgen.be/nieuws/trump-en-eisenkot-vinden-elkaar-in-eerste-ontmoeting-voorlopig-geen-nieuwe-aanvallen-op-iran~be6c0460/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Menaces sur Cuba : Donald Trump prépare-t-il une invasion de l’île ?",
+        "url": "https://www.rtbf.be/article/menaces-sur-cuba-donald-trump-prepare-t-il-une-invasion-de-l-ile-11834296",
         "source": "rtbf",
+        "name_only": true
+      },
+      {
+        "title": "Le prix du gaz européen à la baisse après les propos de Trump sur l'Iran",
+        "url": "https://www.lalibre.be/economie/conjoncture/2026/12/23/le-prix-du-gaz-europeen-a-la-baisse-apres-les-propos-de-trump-sur-liran-BGJHVLLLUBB65IZLGHUIOC2BOI/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Guerre en Ukraine : le nouvel ultimatum de l’administration Trump qui fait grincer des dents en Europe",
+        "url": "https://www.lalibre.be/international/europe/guerre-ukraine-russie/2026/12/23/guerre-en-ukraine-le-nouvel-ultimatum-de-ladministration-trump-qui-fait-grincer-des-dents-en-europe-65LNFJZJKJB7FDZNZDODOZ4I6U/",
+        "source": "lalibre",
         "name_only": true
       },
       {
@@ -154128,93 +154200,99 @@
         "name_only": true
       },
       {
-        "title": "Guerre au Moyen-Orient: \"Pas de plan immédiat\" sur l'Iran, dit Trump après sa rencontre avec Eisenkot",
-        "url": "https://www.dhnet.be/actu/monde/2026/12/23/guerre-au-moyen-orient-pas-de-plan-immediat-sur-liran-dit-trump-apres-sa-rencontre-avec-eisenkot-IJT4ZDN625AWLCWV7UI37V4KPA/",
+        "title": "Bonne nouvelle pour les consommateurs : le prix du gaz européen à la baisse après les propos de Trump sur l'Iran",
+        "url": "https://www.dhnet.be/conso/prixenergie/2026/12/23/bonne-nouvelle-pour-les-consommateurs-le-prix-du-gaz-europeen-a-la-baisse-apres-les-propos-de-trump-sur-liran-7JJ4KNFI4JAKZDYDFPQGKCYDFQ/",
         "source": "dhnet",
         "name_only": true
       },
       {
-        "title": "Restriction des exportations de puces américaines: Trump ne ferme pas la porte à un veto",
-        "url": "https://www.7sur7.be/monde/restriction-des-exportations-de-puces-americaines-trump-ne-ferme-pas-la-porte-a-un-veto~adaa2211/",
+        "title": "Le prix du gaz européen à la baisse après les propos de Trump sur l'Iran",
+        "url": "https://www.7sur7.be/monde/le-prix-du-gaz-europeen-a-la-baisse-apres-les-propos-de-trump-sur-l-iran~a8fabb59/",
         "source": "septsursept",
         "name_only": true
       },
       {
-        "title": "Ce qu’il faut retenir de la première rencontre entre Trump et Eisenkot",
-        "url": "https://www.7sur7.be/monde/ce-quil-faut-retenir-de-la-premiere-rencontre-entre-trump-et-eisenkot~a8fabb59/",
-        "source": "septsursept",
+        "title": "« Il avait le courage d’afficher ses idées conservatrices » : Donald Trump rend hommage à Clint Eastwood - Sudinfo",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOM1VtWUYwVHFDS3lqYjRkQmNBYmd6WlZ1SzdPX2JwZ3BaVHpZQTZIQ0tiTTZpMjJpaGl4RUpUelUzLWd0R3hIYmllRkJ6eXpsQWM5SWNFeENYcV9hX2RSNjc4OGlVcnJmMFdGQjU2X193LUYtajk2d0RCZE1uYlNzd3dTQmVwV3FRekNhdzBxVGdGb2ZpclhzbDNDZWJHa0RnZUc5YUFjR3MtdnNHMEJBVktjZFlmZGpUS3FjMFo1NkpMZUtaMUtOVjVFNm0?oc=5",
+        "source": "sudinfo_g",
+        "name_only": true
+      },
+      {
+        "title": "Le prix du gaz européen tombe à son plus bas niveau depuis août après une annonce de Donald Trump - Sudinfo",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaUVhOVF1T2tsVmFlREVzSE1JTl9BWmNzTjM1ODVnUFJ5djBIVDZSWjNQT0h4cWNwNXFGdV9BejZHS2MzRjZFbXdYZ1hGaTFNaWhLMWIxeGNnVWZiRFpMQW81WGtUdHFwV0s4LUtqQ2I1WG45ZDlTS2pIbXduZnZsbURrYkUzeFdOSFVvSi1DTmI0N1R5U0ZHLURpMURVYjRZWFdCblh4aUUwMUhFSy1hMHVYRjJjU01BNUY2RVN5UjFLLVhoaVAwZWtoSQ?oc=5",
+        "source": "sudinfo_g",
         "name_only": true
       }
     ],
     "comparisons": {
-      "trump": 7,
-      "putin": 0,
-      "macron": 0,
-      "netanyahu": 0,
-      "zelensky": 3,
-      "rutte": 0,
-      "von_der_leyen": 0,
-      "de_wever": 0,
-      "bouchez": 2,
-      "magnette": 0,
-      "prevot": 0,
-      "rousseau": 0,
-      "francken": 1,
-      "crevits": 0,
-      "jambon": 1,
-      "van_peteghem": 0,
-      "verlinden": 0
-    },
-    "wide_comparisons": {
-      "trump": 12,
-      "putin": 0,
-      "macron": 0,
+      "trump": 10,
+      "putin": 5,
+      "macron": 1,
       "netanyahu": 0,
       "zelensky": 4,
       "rutte": 0,
       "von_der_leyen": 0,
-      "de_wever": 0,
-      "bouchez": 2,
+      "de_wever": 2,
+      "bouchez": 4,
       "magnette": 1,
-      "prevot": 0,
+      "prevot": 1,
       "rousseau": 0,
+      "francken": 1,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 2
+    },
+    "wide_comparisons": {
+      "trump": 22,
+      "putin": 8,
+      "macron": 1,
+      "netanyahu": 1,
+      "zelensky": 4,
+      "rutte": 1,
+      "von_der_leyen": 0,
+      "de_wever": 4,
+      "bouchez": 4,
+      "magnette": 1,
+      "prevot": 1,
+      "rousseau": 1,
       "francken": 1,
       "crevits": 0,
       "jambon": 1,
       "van_peteghem": 0,
-      "verlinden": 0
+      "verlinden": 3
     },
     "themes": {
-      "war": 29,
-      "crime": 9,
-      "eu": 20,
-      "politics": 13,
-      "be_gov": 13,
-      "culture": 19,
-      "tech": 6,
-      "economy": 17,
-      "sports": 25,
-      "health": 3,
-      "climate": 5,
-      "migration": 2,
-      "education": 8,
+      "war": 45,
+      "crime": 36,
+      "eu": 41,
+      "politics": 31,
+      "be_gov": 20,
+      "culture": 13,
+      "tech": 9,
+      "economy": 29,
+      "sports": 46,
+      "health": 11,
+      "climate": 6,
+      "migration": 1,
+      "education": 5,
       "weather": 7
     },
     "wide_themes": {
-      "war": 39,
-      "crime": 10,
-      "eu": 28,
-      "politics": 18,
-      "be_gov": 18,
-      "culture": 23,
-      "tech": 13,
-      "economy": 22,
-      "sports": 37,
-      "health": 3,
-      "climate": 6,
-      "migration": 2,
-      "education": 9,
-      "weather": 9
+      "war": 71,
+      "crime": 51,
+      "eu": 62,
+      "politics": 50,
+      "be_gov": 30,
+      "culture": 13,
+      "tech": 20,
+      "economy": 42,
+      "sports": 74,
+      "health": 17,
+      "climate": 9,
+      "migration": 1,
+      "education": 6,
+      "weather": 11
     }
   }
 ]
