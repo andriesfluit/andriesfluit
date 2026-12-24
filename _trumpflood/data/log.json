@@ -154294,5 +154294,502 @@
       "education": 6,
       "weather": 11
     }
+  },
+  {
+    "date": "2026-12-24",
+    "generated_at": "2026-12-24T11:53:33+01:00",
+    "last_checked_at": "2026-12-24T11:53:33+01:00",
+    "total_articles": 459,
+    "trump_articles": 7,
+    "percentage": 1.5,
+    "core_percentage": 1.5,
+    "core_percentage_name": 1.5,
+    "trump_articles_expanded": 7,
+    "core_percentage_expanded": 1.5,
+    "indirect_references": 0,
+    "wide_total_articles": 628,
+    "wide_trump_articles": 9,
+    "wide_percentage": 1.4,
+    "wide_trump_articles_expanded": 9,
+    "wide_percentage_expanded": 1.4,
+    "macro_percentage": 1.6,
+    "qualifying_outlets": 21,
+    "core_outlets_total": 19,
+    "core_outlets_active": 18,
+    "active_core_fraction": 0.947,
+    "cross_outlet_dup_headlines": 46,
+    "cross_outlet_dup_groups": 23,
+    "cross_outlet_dup_rate": 10.0,
+    "zone": "soaked",
+    "label": "The zone is soaked",
+    "narrative": "Alone out-mentions the sixteen other figures combined.",
+    "rank": 1,
+    "n_people": 17,
+    "dominance": 1.17,
+    "breadth": 0.33,
+    "deviation": 1.07,
+    "smoothed_pct": 1.66,
+    "assessment_method": "composite",
+    "thresholds_version": "natural-breakpoints-2026-07-11",
+    "pattern_version": "s-genitive-2026-07-11",
+    "theme_rank": 8,
+    "n_themes": 15,
+    "sources": {
+      "google_nl": {
+        "fetched": 34,
+        "today": 22,
+        "kept": 22,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr": {
+        "fetched": 34,
+        "today": 15,
+        "kept": 15,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_politics": {
+        "fetched": 49,
+        "today": 5,
+        "kept": 4,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_world": {
+        "fetched": 70,
+        "today": 11,
+        "kept": 6,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 16.67
+      },
+      "google_nl_business": {
+        "fetched": 70,
+        "today": 29,
+        "kept": 25,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_tech": {
+        "fetched": 52,
+        "today": 7,
+        "kept": 4,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_sport": {
+        "fetched": 70,
+        "today": 23,
+        "kept": 19,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_politics": {
+        "fetched": 22,
+        "today": 3,
+        "kept": 3,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_world": {
+        "fetched": 61,
+        "today": 4,
+        "kept": 4,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_business": {
+        "fetched": 70,
+        "today": 8,
+        "kept": 7,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "vrt": {
+        "fetched": 50,
+        "today": 35,
+        "kept": 35,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "standaard": {
+        "fetched": 100,
+        "today": 55,
+        "kept": 25,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 4.0
+      },
+      "hln": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 30,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "demorgen": {
+        "fetched": 28,
+        "today": 20,
+        "kept": 20,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 5.0
+      },
+      "nieuwsblad": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.0
+      },
+      "gva": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.0
+      },
+      "hbvl": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.0
+      },
+      "knack": {
+        "fetched": 100,
+        "today": 31,
+        "kept": 31,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sporza": {
+        "fetched": 20,
+        "today": 4,
+        "kept": 4,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bruzz": {
+        "fetched": 100,
+        "today": 6,
+        "kept": 6,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtbf": {
+        "fetched": 20,
+        "today": 16,
+        "kept": 16,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lalibre": {
+        "fetched": 100,
+        "today": 13,
+        "kept": 13,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 15.38
+      },
+      "lecho": {
+        "fetched": 100,
+        "today": 25,
+        "kept": 24,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "dhnet": {
+        "fetched": 100,
+        "today": 42,
+        "kept": 42,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "septsursept": {
+        "fetched": 30,
+        "today": 29,
+        "kept": 29,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bx1": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "detijd_g": {
+        "fetched": 100,
+        "today": 19,
+        "kept": 16,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lesoir_g": {
+        "fetched": 100,
+        "today": 32,
+        "kept": 31,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 3.23
+      },
+      "sudinfo_g": {
+        "fetched": 100,
+        "today": 9,
+        "kept": 8,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lavenir_g": {
+        "fetched": 100,
+        "today": 13,
+        "kept": 13,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtl_g": {
+        "fetched": 100,
+        "today": 15,
+        "kept": 14,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "trends_g": {
+        "fetched": 58,
+        "today": 17,
+        "kept": 4,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "tendances_g": {
+        "fetched": 98,
+        "today": 15,
+        "kept": 8,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      }
+    },
+    "core_sources": [
+      "demorgen",
+      "detijd_g",
+      "dhnet",
+      "hbvl",
+      "hln",
+      "knack",
+      "lalibre",
+      "lavenir_g",
+      "lecho",
+      "lesoir_g",
+      "nieuwsblad",
+      "rtbf",
+      "rtl_g",
+      "septsursept",
+      "standaard",
+      "sudinfo_g",
+      "tendances_g",
+      "trends_g",
+      "vrt"
+    ],
+    "matches": [
+      {
+        "title": "Trump wil zichzelf historisch vastgoed cadeau doen en krabbelt dan terug - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSXUtMFZuR2RsQnM3M2stbTl1cjR0VS10a2VzM2xnZUF3TXBxOEE4ZVdTSEFKOWRSYzB5VEhEejlpTVR2dFZBUzdQUzRXc3o4Z24yLTc2Rko0TG1fMGczV0RlNlBSZUF6c285c3RoMUVMRXN6RXFrQjZIUjQwa1dfUDJmZ3RKSzVfa1piZTlIS3M0aE9mZFRhSGNUUi0wVFhvX3Y4SDlHYkZSb09lZ0xfdzNEaEQ4Vnd3X3V1VmlISTA?oc=5",
+        "source": "standaard",
+        "name_only": true
+      },
+      {
+        "title": "‘Waarschijnlijk haat 60 procent van Washington ons ronduit’: achter de gesloten poorten komt de Trump-elite samen voor feestjes bij Stephen en Katie Miller",
+        "url": "https://www.demorgen.be/nieuws/waarschijnlijk-haat-60-procent-van-washington-ons-ronduit-achter-de-gesloten-poorten-komt-de-trump-elite-samen-voor-feestjes-bij-stephen-en-katie-miller~bbe6784f/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Rel tussen Bill White en Vlaams Belang gaat wereld rond: “Weer een die zich bij de clownparade van Trumps ambassadeurs voegt”",
+        "url": "https://www.nieuwsblad.be/buitenland/rel-tussen-bill-white-en-vlaams-belang-gaat-wereld-rond-weer-een-die-zich-bij-de-clownparade-van-trumps-ambassadeurs-voegt/166715264.html",
+        "source": "nieuwsblad",
+        "name_only": true
+      },
+      {
+        "title": "Rel tussen Bill White en Vlaams Belang gaat wereld rond: “Weer een die zich bij de clownparade van Trumps ambassadeurs voegt”",
+        "url": "https://www.hbvl.be/buitenland/rel-tussen-bill-white-en-vlaams-belang-gaat-wereld-rond-weer-een-die-zich-bij-de-clownparade-van-trumps-ambassadeurs-voegt/166720647.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "Le “cheikh espion” des Émirats arabes unis lâche Trump et son entreprise de cryptomonnaie",
+        "url": "https://www.lalibre.be/economie/entreprises-startup/2026/12/24/le-cheikh-espion-des-emirats-arabes-unis-lache-trump-et-son-entreprise-de-cryptomonnaie-VLM4LKXPVRBOZGS3I5PET52UTI/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Les marchés espèrent un veto de Donald Trump concernant les puces :  \"Cela pourrait atténuer les inquiétudes\"",
+        "url": "https://www.lalibre.be/economie/placements/2026/12/24/les-marches-esperent-un-veto-de-donald-trump-concernant-les-puces-cela-pourrait-attenuer-les-inquietudes-BVHHY5IO4BFUFBUZVQTJMSU5MQ/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump s’attend à ce que l’Ukraine et la Russie « respectent pleinement » la trêve - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX0x0c0pZRXA2ZmltUGdOOTRHd3ZVN1JOMk52WGltSTVPcnl6YlVHRzVKN01uZ1JPTTduUWxraUN5b2pTU1Rzb09ibDFoMHNTWS05QW1kU21wU0FJSmdtdUl4VTZPVnJMSkIzRzFtVmVreVpMNVE1ZjkwTmY1RVhtMkJFcHF5YmUyd3JCQWI1Z0lXSnNnc2hPM05KcmF0WnM1VTlKNERTOE9MSjBjQ2tFSnIwQ0NkaG5aUnpkZWFNM1BFYXEzVGdR?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      }
+    ],
+    "wide_matches": [
+      {
+        "title": "‘Waarschijnlijk haat 60 procent van Washington ons ronduit’: achter de gesloten poorten komt de Trump-elite samen voor feestjes bij Stephen en Katie Miller - De Morgen",
+        "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQeXJrdnBoWUxldjJSZndDSmVtdEtYVEZERnFRb2Z0TE5BN1RWX2hrMVpnbGw4akJ0Qy1aaDZEekNieTc5bngzMWVHcTNLblRhMnF1czU3Y2pMVkxDWnNFQ2tiM1RwdzY3OE01eTBLdVVyZURfbktaUU91aWtlTWNNelVhRU1Ea2kwVUswUDVXUXp1ZXpScEJWTFlsZk1uczJDcnlnVFJpQmJWaTZHTFcxSnNaZHFDOTE2a0pIamRpUHh0UWlwZjkwVGJXU2ZEbGpHWUI5eUdnb3Y1eE8wd0JHVXl6SzM1Q1N5RVgyU3Y2d05qMldxMVFCOEQ5VFZ3aTY4QjFFb1V4eGRGTmpKbzRVeEozMWVTM3E2aWtfSi1n?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "Trump wil zichzelf historisch vastgoed cadeau doen en krabbelt dan terug - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSXUtMFZuR2RsQnM3M2stbTl1cjR0VS10a2VzM2xnZUF3TXBxOEE4ZVdTSEFKOWRSYzB5VEhEejlpTVR2dFZBUzdQUzRXc3o4Z24yLTc2Rko0TG1fMGczV0RlNlBSZUF6c285c3RoMUVMRXN6RXFrQjZIUjQwa1dfUDJmZ3RKSzVfa1piZTlIS3M0aE9mZFRhSGNUUi0wVFhvX3Y4SDlHYkZSb09lZ0xfdzNEaEQ4Vnd3X3V1VmlISTA?oc=5",
+        "source": "standaard",
+        "name_only": true
+      },
+      {
+        "title": "‘Waarschijnlijk haat 60 procent van Washington ons ronduit’: achter de gesloten poorten komt de Trump-elite samen voor feestjes bij Stephen en Katie Miller",
+        "url": "https://www.demorgen.be/nieuws/waarschijnlijk-haat-60-procent-van-washington-ons-ronduit-achter-de-gesloten-poorten-komt-de-trump-elite-samen-voor-feestjes-bij-stephen-en-katie-miller~bbe6784f/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Rel tussen Bill White en Vlaams Belang gaat wereld rond: “Weer een die zich bij de clownparade van Trumps ambassadeurs voegt”",
+        "url": "https://www.nieuwsblad.be/buitenland/rel-tussen-bill-white-en-vlaams-belang-gaat-wereld-rond-weer-een-die-zich-bij-de-clownparade-van-trumps-ambassadeurs-voegt/166715264.html",
+        "source": "nieuwsblad",
+        "name_only": true
+      },
+      {
+        "title": "Rel tussen Bill White en Vlaams Belang gaat wereld rond: “Weer een die zich bij de clownparade van Trumps ambassadeurs voegt”",
+        "url": "https://www.gva.be/buitenland/rel-tussen-bill-white-en-vlaams-belang-gaat-wereld-rond-weer-een-die-zich-bij-de-clownparade-van-trumps-ambassadeurs-voegt/166719151.html",
+        "source": "gva",
+        "name_only": true
+      },
+      {
+        "title": "Rel tussen Bill White en Vlaams Belang gaat wereld rond: “Weer een die zich bij de clownparade van Trumps ambassadeurs voegt”",
+        "url": "https://www.hbvl.be/buitenland/rel-tussen-bill-white-en-vlaams-belang-gaat-wereld-rond-weer-een-die-zich-bij-de-clownparade-van-trumps-ambassadeurs-voegt/166720647.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "Le “cheikh espion” des Émirats arabes unis lâche Trump et son entreprise de cryptomonnaie",
+        "url": "https://www.lalibre.be/economie/entreprises-startup/2026/12/24/le-cheikh-espion-des-emirats-arabes-unis-lache-trump-et-son-entreprise-de-cryptomonnaie-VLM4LKXPVRBOZGS3I5PET52UTI/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Les marchés espèrent un veto de Donald Trump concernant les puces :  \"Cela pourrait atténuer les inquiétudes\"",
+        "url": "https://www.lalibre.be/economie/placements/2026/12/24/les-marches-esperent-un-veto-de-donald-trump-concernant-les-puces-cela-pourrait-attenuer-les-inquietudes-BVHHY5IO4BFUFBUZVQTJMSU5MQ/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump s’attend à ce que l’Ukraine et la Russie « respectent pleinement » la trêve - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX0x0c0pZRXA2ZmltUGdOOTRHd3ZVN1JOMk52WGltSTVPcnl6YlVHRzVKN01uZ1JPTTduUWxraUN5b2pTU1Rzb09ibDFoMHNTWS05QW1kU21wU0FJSmdtdUl4VTZPVnJMSkIzRzFtVmVreVpMNVE1ZjkwTmY1RVhtMkJFcHF5YmUyd3JCQWI1Z0lXSnNnc2hPM05KcmF0WnM1VTlKNERTOE9MSjBjQ2tFSnIwQ0NkaG5aUnpkZWFNM1BFYXEzVGdR?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      }
+    ],
+    "comparisons": {
+      "trump": 7,
+      "putin": 0,
+      "macron": 0,
+      "netanyahu": 0,
+      "zelensky": 4,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 2,
+      "bouchez": 0,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 0,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "wide_comparisons": {
+      "trump": 9,
+      "putin": 0,
+      "macron": 0,
+      "netanyahu": 0,
+      "zelensky": 5,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 2,
+      "bouchez": 0,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 0,
+      "francken": 1,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "themes": {
+      "war": 22,
+      "crime": 17,
+      "eu": 20,
+      "politics": 7,
+      "be_gov": 12,
+      "culture": 5,
+      "tech": 11,
+      "economy": 6,
+      "sports": 17,
+      "health": 2,
+      "climate": 3,
+      "migration": 5,
+      "education": 3,
+      "weather": 12
+    },
+    "wide_themes": {
+      "war": 25,
+      "crime": 22,
+      "eu": 27,
+      "politics": 10,
+      "be_gov": 19,
+      "culture": 5,
+      "tech": 18,
+      "economy": 9,
+      "sports": 28,
+      "health": 4,
+      "climate": 4,
+      "migration": 6,
+      "education": 3,
+      "weather": 16
+    }
   }
 ]
