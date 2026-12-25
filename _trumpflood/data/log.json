@@ -155019,5 +155019,700 @@
       "education": 3,
       "weather": 26
     }
+  },
+  {
+    "date": "2026-12-25",
+    "generated_at": "2026-12-25T12:02:03+01:00",
+    "last_checked_at": "2026-12-25T12:02:03+01:00",
+    "total_articles": 307,
+    "trump_articles": 20,
+    "percentage": 6.5,
+    "core_percentage": 6.5,
+    "core_percentage_name": 6.5,
+    "trump_articles_expanded": 20,
+    "core_percentage_expanded": 6.5,
+    "indirect_references": 0,
+    "wide_total_articles": 432,
+    "wide_trump_articles": 29,
+    "wide_percentage": 6.7,
+    "wide_trump_articles_expanded": 29,
+    "wide_percentage_expanded": 6.7,
+    "macro_percentage": 8.1,
+    "qualifying_outlets": 15,
+    "core_outlets_total": 19,
+    "core_outlets_active": 14,
+    "active_core_fraction": 0.737,
+    "cross_outlet_dup_headlines": 60,
+    "cross_outlet_dup_groups": 30,
+    "cross_outlet_dup_rate": 19.5,
+    "zone": "flooding",
+    "label": "Trump is flooding the zone",
+    "narrative": "Double the mentions of the sixteen other figures combined, across most outlets.",
+    "rank": 1,
+    "n_people": 17,
+    "dominance": 10.0,
+    "breadth": 0.71,
+    "deviation": 4.33,
+    "smoothed_pct": 2.56,
+    "assessment_method": "composite",
+    "thresholds_version": "natural-breakpoints-2026-07-11",
+    "pattern_version": "s-genitive-2026-07-11",
+    "theme_rank": 2,
+    "n_themes": 15,
+    "sources": {
+      "google_nl": {
+        "fetched": 34,
+        "today": 24,
+        "kept": 24,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 4.17
+      },
+      "google_fr": {
+        "fetched": 34,
+        "today": 9,
+        "kept": 9,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 22.22
+      },
+      "google_nl_politics": {
+        "fetched": 35,
+        "today": 4,
+        "kept": 4,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_world": {
+        "fetched": 70,
+        "today": 18,
+        "kept": 15,
+        "trump": 3,
+        "trump_expanded": 3,
+        "share": 20.0
+      },
+      "google_nl_business": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "google_nl_tech": {
+        "fetched": 52,
+        "today": 6,
+        "kept": 4,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_sport": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "google_fr_politics": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "google_fr_world": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "google_fr_business": {
+        "fetched": 70,
+        "today": 8,
+        "kept": 6,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "vrt": {
+        "fetched": 50,
+        "today": 17,
+        "kept": 17,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 11.76
+      },
+      "standaard": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "hln": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 30,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 6.67
+      },
+      "demorgen": {
+        "fetched": 30,
+        "today": 14,
+        "kept": 14,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 14.29
+      },
+      "nieuwsblad": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 3,
+        "trump_expanded": 3,
+        "share": 6.0
+      },
+      "gva": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 3,
+        "trump_expanded": 3,
+        "share": 6.0
+      },
+      "hbvl": {
+        "fetched": 50,
+        "today": 49,
+        "kept": 49,
+        "trump": 3,
+        "trump_expanded": 3,
+        "share": 6.12
+      },
+      "knack": {
+        "fetched": 100,
+        "today": 21,
+        "kept": 21,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 9.52
+      },
+      "sporza": {
+        "fetched": 20,
+        "today": 7,
+        "kept": 7,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bruzz": {
+        "fetched": 100,
+        "today": 6,
+        "kept": 6,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtbf": {
+        "fetched": 20,
+        "today": 11,
+        "kept": 11,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 18.18
+      },
+      "lalibre": {
+        "fetched": 100,
+        "today": 17,
+        "kept": 17,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 5.88
+      },
+      "lecho": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "dhnet": {
+        "fetched": 100,
+        "today": 31,
+        "kept": 31,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 6.45
+      },
+      "septsursept": {
+        "fetched": 30,
+        "today": 15,
+        "kept": 15,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 6.67
+      },
+      "bx1": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "detijd_g": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "lesoir_g": {
+        "fetched": 100,
+        "today": 20,
+        "kept": 18,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sudinfo_g": {
+        "fetched": 100,
+        "today": 15,
+        "kept": 15,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lavenir_g": {
+        "fetched": 100,
+        "today": 8,
+        "kept": 8,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtl_g": {
+        "fetched": 100,
+        "today": 10,
+        "kept": 9,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "trends_g": {
+        "fetched": 50,
+        "today": 7,
+        "kept": 2,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "tendances_g": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      }
+    },
+    "core_sources": [
+      "demorgen",
+      "detijd_g",
+      "dhnet",
+      "hbvl",
+      "hln",
+      "knack",
+      "lalibre",
+      "lavenir_g",
+      "lecho",
+      "lesoir_g",
+      "nieuwsblad",
+      "rtbf",
+      "rtl_g",
+      "septsursept",
+      "standaard",
+      "sudinfo_g",
+      "tendances_g",
+      "trends_g",
+      "vrt"
+    ],
+    "matches": [
+      {
+        "title": "China neemt bondgenoot Cuba in bescherming tegen dreigementen Trump",
+        "url": "https://vrtnws.be/p.43pGm6dWD",
+        "source": "vrt",
+        "name_only": true
+      },
+      {
+        "title": "Al bijna 70 jaar probeert VS regime in Cuba op de knieën te krijgen: doet Trump wat zijn voorgangers niet lukte?",
+        "url": "https://vrtnws.be/p.nwvLV5vPp",
+        "source": "vrt",
+        "name_only": true
+      },
+      {
+        "title": "KIJK. “Oh nee, dat is verschrikkelijk!”: president Trump verbaasd wanneer kind (8) Melania niet kent",
+        "url": "https://www.hln.be/buitenland/kijk-oh-nee-dat-is-verschrikkelijk-president-trump-verbaasd-wanneer-kind-8-melania-niet-kent~va819e8b6/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "China wil dat Trump stopt met dreigementen tegen Cuba: “We blijven eiland krachtig steunen”",
+        "url": "https://www.hln.be/buitenland/china-wil-dat-trump-stopt-met-dreigementen-tegen-cuba-we-blijven-eiland-krachtig-steunen~a48eb46d/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "Live - China wil dat Trump stopt met dreigementen tegen Cuba: ‘We blijven eiland krachtig steunen’",
+        "url": "https://www.demorgen.be/snelnieuws/live-trump-beslist-komende-weken-over-eventuele-militaire-interventie-in-cuba~b13cc951/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Trump zegt ‘komende weken’ besluit te nemen over militaire interventie op Cuba",
+        "url": "https://www.demorgen.be/snelnieuws/trump-zegt-komende-weken-besluit-te-nemen-over-militaire-interventie-op-cuba~ba7bd5d5/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Trump trekt in twijfel dat Rusland verantwoordelijk is voor ontploffing munitiefabriek in Servië: “Niemand weet het”",
+        "url": "https://www.nieuwsblad.be/buitenland/trump-trekt-in-twijfel-dat-rusland-verantwoordelijk-is-voor-ontploffing-munitiefabriek-in-servie-niemand-weet-het/166738207.html",
+        "source": "nieuwsblad",
+        "name_only": true
+      },
+      {
+        "title": "LIVE VS. Trump zegt in kersttelefoontje tegen kinderen dat “niemand met Amerika solt”",
+        "url": "https://www.nieuwsblad.be/buitenland/live-vs.-trump-zegt-in-kersttelefoontje-tegen-kinderen-dat-niemand-met-amerika-solt/27528053.html",
+        "source": "nieuwsblad",
+        "name_only": true
+      },
+      {
+        "title": "Japan betaalt recordbedrag voor Amerikaanse troepen maar niet zoveel als Trump had gewild",
+        "url": "https://www.nieuwsblad.be/buitenland/japan-betaalt-recordbedrag-voor-amerikaanse-troepen-maar-niet-zoveel-als-trump-had-gewild/166737022.html",
+        "source": "nieuwsblad",
+        "name_only": true
+      },
+      {
+        "title": "Trump trekt in twijfel dat Rusland verantwoordelijk is voor ontploffing munitiefabriek in Servië: “Niemand weet het”",
+        "url": "https://www.hbvl.be/buitenland/trump-trekt-in-twijfel-dat-rusland-verantwoordelijk-is-voor-ontploffing-munitiefabriek-in-servie-niemand-weet-het/166739189.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "LIVE VS. Trump zegt in kersttelefoontje tegen kinderen dat “niemand met Amerika solt”",
+        "url": "https://www.hbvl.be/buitenland/live-vs.-trump-zegt-in-kersttelefoontje-tegen-kinderen-dat-niemand-met-amerika-solt/151623011.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "Japan betaalt recordbedrag voor Amerikaanse troepen maar niet zoveel als Trump had gewild",
+        "url": "https://www.hbvl.be/buitenland/japan-betaalt-recordbedrag-voor-amerikaanse-troepen-maar-niet-zoveel-als-trump-had-gewild/166737284.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "Filmregisseur Danny Boyle: ‘Trump is een direct gevolg van het succes van The Sun’ - Knack",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcDBkdmxOakh1QkUxU2pKelhsRzgtUUtFckdqOVdhSkdTUVpUZGg5NnpXUUVwanJGbWN0VXJwRjh5YkZyVEdhYmstUVNJLW9fRDJEb1ZWOE1ReGtXeDh6a2JmajdjYmxhaDhQcnVpemhQd1lOU29aYWJLMy1PNzNUaEZDUjN2T1JOSHYyNHFfWndRcUNlaUpldHhEa29xVWtReFhnVlJQeFhQRmlLaFJlb21NSE9XQnc?oc=5",
+        "source": "knack",
+        "name_only": true
+      },
+      {
+        "title": "De bondgenoten van de VS zetten zich schrap voor de laatste twee jaar van Donald Trump - Trends.be",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNX3lQVWFSTGQ2WklMcEJtTFh4dWRpWTNMY0R1bGRiNEN4N3dVak81TVpuQzhSUXFSc3hFNkcxRnQ3cllNVmNKbEhLcTJZQ1RYQUo1dG9NVm5OM0JmMWJVeGJkenFJVkFiMml5S01SVVd0Zk1Oa0ZsNXZaclVaYV85eGdkTjBDQmJWTm9ObWsweU52blBlTUVUcEsxbmUzOC1LRTVRRzhycC1iY3BydHJ5QlVzM0hvTXF4cXlZdk4wcnlXbGhyUU1DUXN2WndLR0NtbGg3c3N6MA?oc=5",
+        "source": "knack",
+        "name_only": true
+      },
+      {
+        "title": "Trump décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba, la Chine appelle à \"cesser les menaces\"",
+        "url": "https://www.rtbf.be/article/trump-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba-la-chine-appelle-a-cesser-les-menaces-11834676",
+        "source": "rtbf",
+        "name_only": true
+      },
+      {
+        "title": "Trump n'opposera pas son veto à la loi restreignant les exportations de puces",
+        "url": "https://www.rtbf.be/article/trump-n-opposera-pas-son-veto-a-la-loi-restreignant-les-exportations-de-puces-11834686",
+        "source": "rtbf",
+        "name_only": true
+      },
+      {
+        "title": "\"C’est terrible de dire ça à Noël\": le réveillon insolite de Donald Trump",
+        "url": "https://www.lalibre.be/international/amerique/2026/12/25/cest-terrible-de-dire-ca-a-noel-le-reveillon-insolite-de-donald-trump-A5UWZXVBOFBNBGYWFEQPZXFRUA/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Entre tournée du Père Noël et mise en garde à l'Iran, le Noël chargé de Donald Trump : \"S’ils ne se tiennent pas à carreau...\"",
+        "url": "https://www.dhnet.be/actu/monde/2026/12/25/entre-tournee-du-pere-noel-et-mise-en-garde-a-liran-le-noel-charge-de-donald-trump-sils-ne-se-tiennent-pas-a-carreau-NQ2ZGUQA7RBUFCRBCKWZ4Z2XDU/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "Vers une intervention militaire américaine à Cuba ? Donald Trump décidera dans les \"prochaines semaines\"",
+        "url": "https://www.dhnet.be/actu/monde/2026/12/25/vers-une-intervention-militaire-americaine-a-cuba-donald-trump-decidera-dans-les-prochaines-semaines-5HR4FQQJDVB5PKMKHSQV5Q67AE/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "L’Iran, ses montres et “Maman, j’ai encore raté l’avion!”: les confidences de Trump lors du réveillon",
+        "url": "https://www.7sur7.be/monde/liran-ses-montres-et-maman-jai-encore-rate-lavion-les-confidences-de-trump-lors-du-reveillon~ad8e374e/",
+        "source": "septsursept",
+        "name_only": true
+      }
+    ],
+    "wide_matches": [
+      {
+        "title": "KIJK. “Oh nee, dat is verschrikkelijk!”: president Trump verbaasd wanneer kind (8) Melania niet kent - HLN",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObDdiMEU4VmlLTzU1Z09ROFo4a0U2NjV5S1p0RE5PRmIzTGF4NDBxTHR5UUM3aGpwWmNMWU1RVFFoQTNrQW53N2dWNHZkVzBWdkRTNUxLSENqZC11RVhSZzV5c25Idmk1M3J1NExRaWltdXZDM2hZbk1Ddlg1d1Q2Ym5sbXhnVF9SY2hhcERyNnFNb2Q0aFNlY0o0b0xseWNKY1EyaFNGcjUwNHRsODNUVW0yTjBlQmJXT1lfdnhtcVZTbTdPcVVlX3E1Rjc?oc=5",
+        "source": "google_nl",
+        "name_only": true
+      },
+      {
+        "title": "Trump décidera dans les 'prochaines semaines' d'une éventuelle intervention militaire contre Cuba, la Chine appelle à 'cesser les menaces' - RTBF",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXJpMzVMTmktdmFGTjhrYkxRVE9rOE9pNE1OZjAyYUdPQ2QwVFhGSlFoTWpteUxQYkNUTUlhWENzYTIyaVFyY3pZTkRRMi1oa0F2eVRwMnk0NTJyRVBhTHYxVU1tNUxOZjJVa3kxemdhSkpzMEwtQWlYWVRiV3lhblJZalN4VE1vQThfbGFBR1pXMXhON3RaVmd0Q3h1MkpqVXJKOHAtdUNQNi1lN3ZUaVEwaEpUb01ROWZ5ZHo1QWhuSV9ybVZYazlJdWJZemVfWXZ6T3RRZVZQQQ?oc=5",
+        "source": "google_fr",
+        "name_only": true
+      },
+      {
+        "title": "\"C'est terrible de dire ça à Noël\": le réveillon insolite de Donald Trump - La Libre.be",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSWV6dFVXSnJSRm53bGJaNi12Qm1QUEtvcEZITmJWZGtXWjdfNWJiQUxaclJOSDFIQ3hBXzNJT0VKbmV1M2FYVTVwSlVCYXVENEFoODBjVW5zdlhtSTNqdHFOSnpZT3B4MHB3SFQ2STk4QkhqLV9fWXNodXZKdVRVR001c3h6Mk1KOXVyTDJNeU9jNkt5Vk9ydVdwMGdpT0swbE5JYkhxa012Uk5tQ1ZGZ3dYN211TjZqTDNnMWNHWlRZUlp4ODBzNzU0MV9NOHRTdDhVTGlzRFpLa0Nzb0JaLU5iUXZEay0yc3c?oc=5",
+        "source": "google_fr",
+        "name_only": true
+      },
+      {
+        "title": "China neemt bondgenoot Cuba in bescherming tegen dreigementen Trump - VRT",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yYUt4aXE3TGlqVG1xTDk1ejJkYUNRZEgzR2RHUWhmWXluUGNtS21ZVnE1d3N3aFg5RmNXX3VJZHRJeXp4N1pmVXZFblVBY2p5aE9teXNsMnRuY01yZU5nNUppaDhvT0wzM1JSYQ?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "Trump trekt in twijfel dat Rusland verantwoordelijk is voor ontploffing munitiefabriek in Servië: “Niemand weet het” - Nieuwsblad",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNY1o5NHQxc2ZyN2NyTVZ1YThrTXlEb0UxMW5JOVRHblY1elZTN0lKSUpOVXpXZ1dxNENyV3dGMUEyVTVmbXl5RHRfMmNXamJ4STRlOVdROWY2YVRZeWVrbXdzM2Vna3JOVWhUS0dVd0RNSmV1aFI1OHBEWXdaQmRfM1Q5MFZOMnoyenpBNXA4YkVndTBoSlNSeWpaY1JKWWFka2FNd2lJWmJRcW1BOHNHMXRpWXJQVE1hQkp2VFRBU1p0T3Z5S193blp0MUFFdWNLOTZpQl9lTHJ6VENFVzlVN082a0NYeGZrcDRQUlZkdjNWblA3ZHBfZQ?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "Japan betaalt recordbedrag voor Amerikaanse troepen maar niet zoveel als Trump had gewild - Nieuwsblad",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcS03d3BaMGVCRDRHb3ZRRjIzRnY0eG11VmVpRFFBaktWRnhMQzRsZE11Sl91dDNwUGh5UXowNWFWdVNBM25kZjlkemJmT2xvQjZ1cUs0SXMyU1k5aWE0bkFkbnJhdGY5dW85REp1NWJYVk1RS2hJR055T2hsZjl5Z2lOTXhhcnZTT0drMl9hOWY3Y2Vxa1VIdjU0WERYSGFYbW9UT2V2dzBTWTJRaUwxcTdnX253MEQxNzFoWDJwNHNXR0VzRmFrVFJycGhlSnRjSWZ4dkV2a0I?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "China neemt bondgenoot Cuba in bescherming tegen dreigementen Trump",
+        "url": "https://vrtnws.be/p.43pGm6dWD",
+        "source": "vrt",
+        "name_only": true
+      },
+      {
+        "title": "Al bijna 70 jaar probeert VS regime in Cuba op de knieën te krijgen: doet Trump wat zijn voorgangers niet lukte?",
+        "url": "https://vrtnws.be/p.nwvLV5vPp",
+        "source": "vrt",
+        "name_only": true
+      },
+      {
+        "title": "KIJK. “Oh nee, dat is verschrikkelijk!”: president Trump verbaasd wanneer kind (8) Melania niet kent",
+        "url": "https://www.hln.be/buitenland/kijk-oh-nee-dat-is-verschrikkelijk-president-trump-verbaasd-wanneer-kind-8-melania-niet-kent~va819e8b6/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "China wil dat Trump stopt met dreigementen tegen Cuba: “We blijven eiland krachtig steunen”",
+        "url": "https://www.hln.be/buitenland/china-wil-dat-trump-stopt-met-dreigementen-tegen-cuba-we-blijven-eiland-krachtig-steunen~a48eb46d/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "Live - China wil dat Trump stopt met dreigementen tegen Cuba: ‘We blijven eiland krachtig steunen’",
+        "url": "https://www.demorgen.be/snelnieuws/live-trump-beslist-komende-weken-over-eventuele-militaire-interventie-in-cuba~b13cc951/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Trump zegt ‘komende weken’ besluit te nemen over militaire interventie op Cuba",
+        "url": "https://www.demorgen.be/snelnieuws/trump-zegt-komende-weken-besluit-te-nemen-over-militaire-interventie-op-cuba~ba7bd5d5/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Trump trekt in twijfel dat Rusland verantwoordelijk is voor ontploffing munitiefabriek in Servië: “Niemand weet het”",
+        "url": "https://www.nieuwsblad.be/buitenland/trump-trekt-in-twijfel-dat-rusland-verantwoordelijk-is-voor-ontploffing-munitiefabriek-in-servie-niemand-weet-het/166738207.html",
+        "source": "nieuwsblad",
+        "name_only": true
+      },
+      {
+        "title": "LIVE VS. Trump zegt in kersttelefoontje tegen kinderen dat “niemand met Amerika solt”",
+        "url": "https://www.nieuwsblad.be/buitenland/live-vs.-trump-zegt-in-kersttelefoontje-tegen-kinderen-dat-niemand-met-amerika-solt/27528053.html",
+        "source": "nieuwsblad",
+        "name_only": true
+      },
+      {
+        "title": "Japan betaalt recordbedrag voor Amerikaanse troepen maar niet zoveel als Trump had gewild",
+        "url": "https://www.nieuwsblad.be/buitenland/japan-betaalt-recordbedrag-voor-amerikaanse-troepen-maar-niet-zoveel-als-trump-had-gewild/166737022.html",
+        "source": "nieuwsblad",
+        "name_only": true
+      },
+      {
+        "title": "Trump trekt in twijfel dat Rusland verantwoordelijk is voor ontploffing munitiefabriek in Servië: “Niemand weet het”",
+        "url": "https://www.gva.be/buitenland/trump-trekt-in-twijfel-dat-rusland-verantwoordelijk-is-voor-ontploffing-munitiefabriek-in-servie-niemand-weet-het/166739055.html",
+        "source": "gva",
+        "name_only": true
+      },
+      {
+        "title": "LIVE VS. Trump zegt in kersttelefoontje tegen kinderen dat “niemand met Amerika solt”",
+        "url": "https://www.gva.be/buitenland/live-vs.-trump-zegt-in-kersttelefoontje-tegen-kinderen-dat-niemand-met-amerika-solt/76845705.html",
+        "source": "gva",
+        "name_only": true
+      },
+      {
+        "title": "Japan betaalt recordbedrag voor Amerikaanse troepen maar niet zoveel als Trump had gewild",
+        "url": "https://www.gva.be/buitenland/japan-betaalt-recordbedrag-voor-amerikaanse-troepen-maar-niet-zoveel-als-trump-had-gewild/166737045.html",
+        "source": "gva",
+        "name_only": true
+      },
+      {
+        "title": "Trump trekt in twijfel dat Rusland verantwoordelijk is voor ontploffing munitiefabriek in Servië: “Niemand weet het”",
+        "url": "https://www.hbvl.be/buitenland/trump-trekt-in-twijfel-dat-rusland-verantwoordelijk-is-voor-ontploffing-munitiefabriek-in-servie-niemand-weet-het/166739189.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "LIVE VS. Trump zegt in kersttelefoontje tegen kinderen dat “niemand met Amerika solt”",
+        "url": "https://www.hbvl.be/buitenland/live-vs.-trump-zegt-in-kersttelefoontje-tegen-kinderen-dat-niemand-met-amerika-solt/151623011.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "Japan betaalt recordbedrag voor Amerikaanse troepen maar niet zoveel als Trump had gewild",
+        "url": "https://www.hbvl.be/buitenland/japan-betaalt-recordbedrag-voor-amerikaanse-troepen-maar-niet-zoveel-als-trump-had-gewild/166737284.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "Filmregisseur Danny Boyle: ‘Trump is een direct gevolg van het succes van The Sun’ - Knack",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcDBkdmxOakh1QkUxU2pKelhsRzgtUUtFckdqOVdhSkdTUVpUZGg5NnpXUUVwanJGbWN0VXJwRjh5YkZyVEdhYmstUVNJLW9fRDJEb1ZWOE1ReGtXeDh6a2JmajdjYmxhaDhQcnVpemhQd1lOU29aYWJLMy1PNzNUaEZDUjN2T1JOSHYyNHFfWndRcUNlaUpldHhEa29xVWtReFhnVlJQeFhQRmlLaFJlb21NSE9XQnc?oc=5",
+        "source": "knack",
+        "name_only": true
+      },
+      {
+        "title": "De bondgenoten van de VS zetten zich schrap voor de laatste twee jaar van Donald Trump - Trends.be",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNX3lQVWFSTGQ2WklMcEJtTFh4dWRpWTNMY0R1bGRiNEN4N3dVak81TVpuQzhSUXFSc3hFNkcxRnQ3cllNVmNKbEhLcTJZQ1RYQUo1dG9NVm5OM0JmMWJVeGJkenFJVkFiMml5S01SVVd0Zk1Oa0ZsNXZaclVaYV85eGdkTjBDQmJWTm9ObWsweU52blBlTUVUcEsxbmUzOC1LRTVRRzhycC1iY3BydHJ5QlVzM0hvTXF4cXlZdk4wcnlXbGhyUU1DUXN2WndLR0NtbGg3c3N6MA?oc=5",
+        "source": "knack",
+        "name_only": true
+      },
+      {
+        "title": "Trump décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba, la Chine appelle à \"cesser les menaces\"",
+        "url": "https://www.rtbf.be/article/trump-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba-la-chine-appelle-a-cesser-les-menaces-11834676",
+        "source": "rtbf",
+        "name_only": true
+      },
+      {
+        "title": "Trump n'opposera pas son veto à la loi restreignant les exportations de puces",
+        "url": "https://www.rtbf.be/article/trump-n-opposera-pas-son-veto-a-la-loi-restreignant-les-exportations-de-puces-11834686",
+        "source": "rtbf",
+        "name_only": true
+      },
+      {
+        "title": "\"C’est terrible de dire ça à Noël\": le réveillon insolite de Donald Trump",
+        "url": "https://www.lalibre.be/international/amerique/2026/12/25/cest-terrible-de-dire-ca-a-noel-le-reveillon-insolite-de-donald-trump-A5UWZXVBOFBNBGYWFEQPZXFRUA/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Entre tournée du Père Noël et mise en garde à l'Iran, le Noël chargé de Donald Trump : \"S’ils ne se tiennent pas à carreau...\"",
+        "url": "https://www.dhnet.be/actu/monde/2026/12/25/entre-tournee-du-pere-noel-et-mise-en-garde-a-liran-le-noel-charge-de-donald-trump-sils-ne-se-tiennent-pas-a-carreau-NQ2ZGUQA7RBUFCRBCKWZ4Z2XDU/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "Vers une intervention militaire américaine à Cuba ? Donald Trump décidera dans les \"prochaines semaines\"",
+        "url": "https://www.dhnet.be/actu/monde/2026/12/25/vers-une-intervention-militaire-americaine-a-cuba-donald-trump-decidera-dans-les-prochaines-semaines-5HR4FQQJDVB5PKMKHSQV5Q67AE/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "L’Iran, ses montres et “Maman, j’ai encore raté l’avion!”: les confidences de Trump lors du réveillon",
+        "url": "https://www.7sur7.be/monde/liran-ses-montres-et-maman-jai-encore-rate-lavion-les-confidences-de-trump-lors-du-reveillon~ad8e374e/",
+        "source": "septsursept",
+        "name_only": true
+      }
+    ],
+    "comparisons": {
+      "trump": 20,
+      "putin": 0,
+      "macron": 0,
+      "netanyahu": 0,
+      "zelensky": 1,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 1,
+      "bouchez": 0,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 0,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "wide_comparisons": {
+      "trump": 29,
+      "putin": 0,
+      "macron": 0,
+      "netanyahu": 0,
+      "zelensky": 1,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 2,
+      "bouchez": 0,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 0,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "themes": {
+      "war": 21,
+      "crime": 12,
+      "eu": 8,
+      "politics": 6,
+      "be_gov": 1,
+      "culture": 12,
+      "tech": 2,
+      "economy": 3,
+      "sports": 15,
+      "health": 1,
+      "climate": 0,
+      "migration": 0,
+      "education": 1,
+      "weather": 11
+    },
+    "wide_themes": {
+      "war": 30,
+      "crime": 20,
+      "eu": 13,
+      "politics": 11,
+      "be_gov": 2,
+      "culture": 13,
+      "tech": 5,
+      "economy": 5,
+      "sports": 19,
+      "health": 2,
+      "climate": 1,
+      "migration": 0,
+      "education": 1,
+      "weather": 13
+    }
   }
 ]
