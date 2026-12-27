@@ -156184,38 +156184,38 @@
   },
   {
     "date": "2026-12-27",
-    "generated_at": "2026-12-27T11:41:25+01:00",
-    "last_checked_at": "2026-12-27T11:41:25+01:00",
-    "total_articles": 296,
-    "trump_articles": 2,
-    "percentage": 0.7,
-    "core_percentage": 0.7,
-    "core_percentage_name": 0.7,
-    "trump_articles_expanded": 2,
-    "core_percentage_expanded": 0.7,
+    "generated_at": "2026-12-27T21:58:29+01:00",
+    "last_checked_at": "2026-12-27T21:58:29+01:00",
+    "total_articles": 736,
+    "trump_articles": 6,
+    "percentage": 0.8,
+    "core_percentage": 0.8,
+    "core_percentage_name": 0.8,
+    "trump_articles_expanded": 6,
+    "core_percentage_expanded": 0.8,
     "indirect_references": 0,
-    "wide_total_articles": 416,
-    "wide_trump_articles": 6,
-    "wide_percentage": 1.4,
-    "wide_trump_articles_expanded": 6,
-    "wide_percentage_expanded": 1.4,
-    "macro_percentage": 1.6,
-    "qualifying_outlets": 14,
+    "wide_total_articles": 1023,
+    "wide_trump_articles": 9,
+    "wide_percentage": 0.9,
+    "wide_trump_articles_expanded": 9,
+    "wide_percentage_expanded": 0.9,
+    "macro_percentage": 1.1,
+    "qualifying_outlets": 26,
     "core_outlets_total": 19,
-    "core_outlets_active": 15,
-    "active_core_fraction": 0.789,
-    "cross_outlet_dup_headlines": 66,
-    "cross_outlet_dup_groups": 33,
-    "cross_outlet_dup_rate": 22.3,
+    "core_outlets_active": 18,
+    "active_core_fraction": 0.947,
+    "cross_outlet_dup_headlines": 97,
+    "cross_outlet_dup_groups": 48,
+    "cross_outlet_dup_rate": 13.2,
     "zone": "dry",
     "label": "The zone is dry",
     "narrative": "Below a normal president's ordinary day.",
     "rank": 1,
     "n_people": 17,
-    "dominance": 1.0,
-    "breadth": 0.13,
-    "deviation": 0.47,
-    "smoothed_pct": 2.47,
+    "dominance": 0.5,
+    "breadth": 0.22,
+    "deviation": 0.53,
+    "smoothed_pct": 2.49,
     "assessment_method": "composite",
     "thresholds_version": "natural-breakpoints-2026-07-11",
     "pattern_version": "s-genitive-2026-07-11",
@@ -156224,96 +156224,96 @@
     "sources": {
       "google_nl": {
         "fetched": 34,
-        "today": 18,
-        "kept": 17,
+        "today": 32,
+        "kept": 32,
         "trump": 1,
         "trump_expanded": 1,
-        "share": 5.88
+        "share": 3.12
       },
       "google_fr": {
         "fetched": 34,
-        "today": 21,
-        "kept": 21,
-        "trump": 1,
-        "trump_expanded": 1,
-        "share": 4.76
-      },
-      "google_nl_politics": {
-        "fetched": 0,
-        "today": 0,
-        "kept": 0,
+        "today": 32,
+        "kept": 32,
         "trump": 0,
         "trump_expanded": 0,
-        "share": 0
+        "share": 0.0
+      },
+      "google_nl_politics": {
+        "fetched": 28,
+        "today": 8,
+        "kept": 8,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
       },
       "google_nl_world": {
         "fetched": 70,
-        "today": 8,
-        "kept": 6,
+        "today": 23,
+        "kept": 15,
         "trump": 1,
         "trump_expanded": 1,
-        "share": 16.67
+        "share": 6.67
       },
       "google_nl_business": {
         "fetched": 70,
-        "today": 12,
-        "kept": 9,
+        "today": 33,
+        "kept": 29,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "google_nl_tech": {
-        "fetched": 46,
-        "today": 3,
-        "kept": 1,
+        "fetched": 45,
+        "today": 9,
+        "kept": 7,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "google_nl_sport": {
-        "fetched": 0,
-        "today": 0,
-        "kept": 0,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0
-      },
-      "google_fr_politics": {
-        "fetched": 0,
-        "today": 0,
-        "kept": 0,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0
-      },
-      "google_fr_world": {
-        "fetched": 46,
-        "today": 6,
-        "kept": 3,
+        "fetched": 70,
+        "today": 46,
+        "kept": 40,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
-      "google_fr_business": {
-        "fetched": 0,
-        "today": 0,
-        "kept": 0,
+      "google_fr_politics": {
+        "fetched": 22,
+        "today": 6,
+        "kept": 6,
         "trump": 0,
         "trump_expanded": 0,
-        "share": 0
+        "share": 0.0
+      },
+      "google_fr_world": {
+        "fetched": 47,
+        "today": 22,
+        "kept": 16,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 6.25
+      },
+      "google_fr_business": {
+        "fetched": 70,
+        "today": 29,
+        "kept": 26,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
       },
       "vrt": {
         "fetched": 50,
-        "today": 9,
-        "kept": 9,
+        "today": 37,
+        "kept": 37,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "standaard": {
-        "fetched": 66,
-        "today": 42,
-        "kept": 7,
+        "fetched": 76,
+        "today": 58,
+        "kept": 21,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
@@ -156327,9 +156327,9 @@
         "share": 0.0
       },
       "demorgen": {
-        "fetched": 27,
-        "today": 6,
-        "kept": 6,
+        "fetched": 26,
+        "today": 16,
+        "kept": 16,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
@@ -156346,78 +156346,78 @@
         "fetched": 50,
         "today": 50,
         "kept": 50,
-        "trump": 1,
-        "trump_expanded": 1,
-        "share": 2.0
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
       },
       "hbvl": {
         "fetched": 50,
-        "today": 42,
-        "kept": 42,
+        "today": 49,
+        "kept": 49,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "knack": {
         "fetched": 100,
-        "today": 21,
-        "kept": 21,
+        "today": 50,
+        "kept": 48,
         "trump": 1,
         "trump_expanded": 1,
-        "share": 4.76
+        "share": 2.08
       },
       "sporza": {
         "fetched": 20,
-        "today": 12,
-        "kept": 12,
+        "today": 20,
+        "kept": 20,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "bruzz": {
         "fetched": 100,
-        "today": 1,
-        "kept": 1,
+        "today": 6,
+        "kept": 6,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "rtbf": {
         "fetched": 20,
-        "today": 10,
-        "kept": 10,
+        "today": 20,
+        "kept": 20,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "lalibre": {
         "fetched": 100,
-        "today": 19,
-        "kept": 19,
+        "today": 52,
+        "kept": 52,
         "trump": 1,
         "trump_expanded": 1,
-        "share": 5.26
+        "share": 1.92
       },
       "lecho": {
-        "fetched": 0,
-        "today": 0,
-        "kept": 0,
+        "fetched": 95,
+        "today": 43,
+        "kept": 40,
         "trump": 0,
         "trump_expanded": 0,
-        "share": 0
+        "share": 0.0
       },
       "dhnet": {
         "fetched": 100,
-        "today": 32,
-        "kept": 32,
+        "today": 96,
+        "kept": 96,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "septsursept": {
         "fetched": 30,
-        "today": 15,
-        "kept": 15,
+        "today": 30,
+        "kept": 30,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
@@ -156431,57 +156431,57 @@
         "share": 0
       },
       "detijd_g": {
-        "fetched": 0,
-        "today": 0,
-        "kept": 0,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0
+        "fetched": 100,
+        "today": 50,
+        "kept": 48,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 4.17
       },
       "lesoir_g": {
         "fetched": 100,
-        "today": 24,
-        "kept": 20,
+        "today": 74,
+        "kept": 70,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "sudinfo_g": {
         "fetched": 100,
-        "today": 10,
-        "kept": 9,
+        "today": 34,
+        "kept": 30,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "lavenir_g": {
         "fetched": 100,
-        "today": 14,
-        "kept": 13,
+        "today": 53,
+        "kept": 52,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "rtl_g": {
         "fetched": 100,
-        "today": 10,
-        "kept": 9,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "today": 43,
+        "kept": 38,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 5.26
       },
       "trends_g": {
-        "fetched": 33,
-        "today": 8,
+        "fetched": 31,
+        "today": 14,
         "kept": 1,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "tendances_g": {
-        "fetched": 71,
-        "today": 3,
-        "kept": 3,
+        "fetched": 65,
+        "today": 11,
+        "kept": 8,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
@@ -156520,19 +156520,37 @@
         "url": "https://www.lalibre.be/international/amerique/2026/12/27/sous-la-menace-dune-intervention-militaire-americaine-cuba-defie-donald-trump-il-ny-aura-ni-reddition-ni-surprise-5MBUTT4YARETHKZA3GSSF6THWE/",
         "source": "lalibre",
         "name_only": true
+      },
+      {
+        "title": "Trumps Donroe-doctrine, een koloniaal schaamlapje - De Tijd",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ05ZdlBUbEwyM25lcDVRczY5QXB5YmRqYW1tTmlIRTlmNHpFYnczcnd4M1Y4NG9RcGxZVXJ2S1JlLV90eVJPQk0xbExvdExoWkJVeFNQZTA5RF8xb01sQkhLZ21aaUZXNWxQbkItd1MyMTBxd09RU3FJd1EzUzBKeHZSeHo3cE9FNEpmTHoteWVha3RvbzZta0pFM0ViTVltMFE?oc=5",
+        "source": "detijd_g",
+        "name_only": true
+      },
+      {
+        "title": "Cuba weigert te buigen voor Trump, ook Republikeinen waarschuwen voor oorlog - De Tijd",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRHQ4djhoZ3VqaWtiVVJMem1xOEtzbHdXWEwtT3AtTnFoUUNWUTJFdjZTTV9ybWlTQTFDN3RNN1JiRlBUcWRGTkdlLWJPTmxfWWhuYmo2QlJUMDBRY0c0Vko5SlN3UERMWDBua2RiS1ZPRGR6Y2lwTWgtSTl4WkxQVGl1OTlNNGJDeFVORmFhN2N6dWxkUTg2WUc5WUg4QjZJLUF1V2ZmdGNHTzVmY1RIUWt3Zk9MRzVMc3ZfTUgwZUNHWEgySFVvblBzcjNWcmJ4SWlfRGNqem5qN3hrYW54anVDdkRoOTVtVThZN1JFOA?oc=5",
+        "source": "detijd_g",
+        "name_only": true
+      },
+      {
+        "title": "Cuba : que cherche vraiment Trump en brandissant la menace militaire ? - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY1dkbHNXd0lXcTF5ekJqRzVyMVBZLVhxZFVlTWVBY2Jzdzl6RGN2ME53LVp2cVREVllQLXZ1TXZVUjBibUJJYUl4cFNoVXJha2l3c3FRYnNXYUhNakZkcjZOaWt6YjVQUjFCbU5QbE5WSVZ0R3dlM014UVFESWZhMlZROXBRSk1HNDE1QU5jTTVONzE5bTFxd2EyR1N1NXNvdWZLYVNxRGxjTElCSGxmcUpmQU1vV1BfMUJZU2RB?oc=5",
+        "source": "rtl_g",
+        "name_only": true
+      },
+      {
+        "title": "Pourquoi Donald Trump menace-t-il Cuba ? « Il a deux objectifs », selon cette chercheuse - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTHBkOC1oU29RdkVGRllDVFd4S3pIV2pxTDZrNndkQkZpUzVlTmFFcms5aERCS3dhclNrQmRYTlNITHhPYnVudXdLWG15c0tXX19oOWlqQ0x6ajdkcUdINGt0TVNaMFpWbTJIcFR3eEZUZTFXcjEzdWExRGxmbTdsU09ENV81VGk3WGJQeURhM1RmSHUxNHg4LTN3bWRLbjNTQVE2Sllhc2p1dUhLYVpaM3ZFaGFLUGpVYlRTQ2NMRTZFV1ptRXcyY3FwTS02alFZNjlfUmFFU0VVWHhKQTNYQnQ2VQ?oc=5",
+        "source": "rtl_g",
+        "name_only": true
       }
     ],
     "wide_matches": [
       {
-        "title": "Cuba weigert te buigen voor Trump, ook Republikeinen waarschuwen voor oorlog - De Tijd",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRHQ4djhoZ3VqaWtiVVJMem1xOEtzbHdXWEwtT3AtTnFoUUNWUTJFdjZTTV9ybWlTQTFDN3RNN1JiRlBUcWRGTkdlLWJPTmxfWWhuYmo2QlJUMDBRY0c0Vko5SlN3UERMWDBua2RiS1ZPRGR6Y2lwTWgtSTl4WkxQVGl1OTlNNGJDeFVORmFhN2N6dWxkUTg2WUc5WUg4QjZJLUF1V2ZmdGNHTzVmY1RIUWt3Zk9MRzVMc3ZfTUgwZUNHWEgySFVvblBzcjNWcmJ4SWlfRGNqem5qN3hrYW54anVDdkRoOTVtVThZN1JFOA?oc=5",
+        "title": "Amerikaanse troepen richting Cuba: waarom Trump een invasie overweegt en wat Havana daartegen kan doen - De Morgen",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNEcyWk1sa1M4Rk1uTGhrQjBxZjVUekNOUkxZSkp5WUVlcnpuNWhyZ3c5M25WdjZtQU0zcVdBaDU3ZWQ1SUlfaGFjM0hJRVdmUUk2dEZjQkNtVEZaZWFZZDNETzN2LXhoMXF5ODAxYUUzMFdlWnk2V01PSDlWODZuVHNTdVl0NWxzTmVVSzBja3U1WG5rZ1hzTVpwYlV5V3cweE1lemZaY0ZEZnl4d0M1QlRmd1JuQUtuMW4ycmdJdENKY3E0M09hSVhHcUhiSXhNZXNCd1lVX1hxS29rRDdqbFhrWGw?oc=5",
         "source": "google_nl",
-        "name_only": true
-      },
-      {
-        "title": "Sous la menace d'une intervention militaire américaine, Cuba défie Donald Trump : \"Il n'y aura ni reddition, ni surprise\" - La Libre.be",
-        "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPbVdNZHdITk1NNzRaV01VaXpqTTVuQTBnMkgtdUNaWHB0VGh1dlJJekVlUWN6Mk1TSUVmYzVDbTVEdzhmR1JkMUxBWm1YOGVpanVGNW82ODN4X3ZKNjFSOE16MkV6VTF0RU5EWXN5bDdpMEtDVnVwbGlGSWVFZG90MEYtUnlFUmJSWGw5b25zWDM0Z0MtZ0g0SE9FWkdFTTUyTHRtb0tGb1lVdl9Nam04N19ycG9kLTdlQ1RFaVJLa1pGZ29rNGZjQ1RtcGdhemUyaTBGR1ExSG9rbTM2eXdoYVhtR2U3TEVrZTZVcFRmWkktT1NUVnQza2xkMjJOVHAxWWF0MUwwQzktZGtjcmhUTW5wQ3Z4RkpZa3JYMzloYUwySUVC?oc=5",
-        "source": "google_fr",
         "name_only": true
       },
       {
@@ -156542,9 +156560,9 @@
         "name_only": true
       },
       {
-        "title": "Oorlogsschip voor de kust en tankvliegtuigen in Florida, Cuba houdt de adem in voor beslissing van Trump",
-        "url": "https://www.gva.be/buitenland/oorlogsschip-voor-de-kust-en-tankvliegtuigen-in-florida-cuba-houdt-de-adem-in-voor-beslissing-van-trump/166763917.html",
-        "source": "gva",
+        "title": "Sous la menace d'une intervention militaire américaine, Cuba défie Donald Trump : \"Il n'y aura ni reddition, ni surprise\" - La Libre.be",
+        "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPbVdNZHdITk1NNzRaV01VaXpqTTVuQTBnMkgtdUNaWHB0VGh1dlJJekVlUWN6Mk1TSUVmYzVDbTVEdzhmR1JkMUxBWm1YOGVpanVGNW82ODN4X3ZKNjFSOE16MkV6VTF0RU5EWXN5bDdpMEtDVnVwbGlGSWVFZG90MEYtUnlFUmJSWGw5b25zWDM0Z0MtZ0g0SE9FWkdFTTUyTHRtb0tGb1lVdl9Nam04N19ycG9kLTdlQ1RFaVJLa1pGZ29rNGZjQ1RtcGdhemUyaTBGR1ExSG9rbTM2eXdoYVhtR2U3TEVrZTZVcFRmWkktT1NUVnQza2xkMjJOVHAxWWF0MUwwQzktZGtjcmhUTW5wQ3Z4RkpZa3JYMzloYUwySUVC?oc=5",
+        "source": "google_fr_world",
         "name_only": true
       },
       {
@@ -156558,77 +156576,101 @@
         "url": "https://www.lalibre.be/international/amerique/2026/12/27/sous-la-menace-dune-intervention-militaire-americaine-cuba-defie-donald-trump-il-ny-aura-ni-reddition-ni-surprise-5MBUTT4YARETHKZA3GSSF6THWE/",
         "source": "lalibre",
         "name_only": true
+      },
+      {
+        "title": "Trumps Donroe-doctrine, een koloniaal schaamlapje - De Tijd",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ05ZdlBUbEwyM25lcDVRczY5QXB5YmRqYW1tTmlIRTlmNHpFYnczcnd4M1Y4NG9RcGxZVXJ2S1JlLV90eVJPQk0xbExvdExoWkJVeFNQZTA5RF8xb01sQkhLZ21aaUZXNWxQbkItd1MyMTBxd09RU3FJd1EzUzBKeHZSeHo3cE9FNEpmTHoteWVha3RvbzZta0pFM0ViTVltMFE?oc=5",
+        "source": "detijd_g",
+        "name_only": true
+      },
+      {
+        "title": "Cuba weigert te buigen voor Trump, ook Republikeinen waarschuwen voor oorlog - De Tijd",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRHQ4djhoZ3VqaWtiVVJMem1xOEtzbHdXWEwtT3AtTnFoUUNWUTJFdjZTTV9ybWlTQTFDN3RNN1JiRlBUcWRGTkdlLWJPTmxfWWhuYmo2QlJUMDBRY0c0Vko5SlN3UERMWDBua2RiS1ZPRGR6Y2lwTWgtSTl4WkxQVGl1OTlNNGJDeFVORmFhN2N6dWxkUTg2WUc5WUg4QjZJLUF1V2ZmdGNHTzVmY1RIUWt3Zk9MRzVMc3ZfTUgwZUNHWEgySFVvblBzcjNWcmJ4SWlfRGNqem5qN3hrYW54anVDdkRoOTVtVThZN1JFOA?oc=5",
+        "source": "detijd_g",
+        "name_only": true
+      },
+      {
+        "title": "Cuba : que cherche vraiment Trump en brandissant la menace militaire ? - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY1dkbHNXd0lXcTF5ekJqRzVyMVBZLVhxZFVlTWVBY2Jzdzl6RGN2ME53LVp2cVREVllQLXZ1TXZVUjBibUJJYUl4cFNoVXJha2l3c3FRYnNXYUhNakZkcjZOaWt6YjVQUjFCbU5QbE5WSVZ0R3dlM014UVFESWZhMlZROXBRSk1HNDE1QU5jTTVONzE5bTFxd2EyR1N1NXNvdWZLYVNxRGxjTElCSGxmcUpmQU1vV1BfMUJZU2RB?oc=5",
+        "source": "rtl_g",
+        "name_only": true
+      },
+      {
+        "title": "Pourquoi Donald Trump menace-t-il Cuba ? « Il a deux objectifs », selon cette chercheuse - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTHBkOC1oU29RdkVGRllDVFd4S3pIV2pxTDZrNndkQkZpUzVlTmFFcms5aERCS3dhclNrQmRYTlNITHhPYnVudXdLWG15c0tXX19oOWlqQ0x6ajdkcUdINGt0TVNaMFpWbTJIcFR3eEZUZTFXcjEzdWExRGxmbTdsU09ENV81VGk3WGJQeURhM1RmSHUxNHg4LTN3bWRLbjNTQVE2Sllhc2p1dUhLYVpaM3ZFaGFLUGpVYlRTQ2NMRTZFV1ptRXcyY3FwTS02alFZNjlfUmFFU0VVWHhKQTNYQnQ2VQ?oc=5",
+        "source": "rtl_g",
+        "name_only": true
       }
     ],
     "comparisons": {
-      "trump": 2,
-      "putin": 0,
-      "macron": 0,
-      "netanyahu": 2,
-      "zelensky": 0,
+      "trump": 6,
+      "putin": 1,
+      "macron": 1,
+      "netanyahu": 1,
+      "zelensky": 2,
       "rutte": 0,
-      "von_der_leyen": 0,
+      "von_der_leyen": 1,
       "de_wever": 0,
       "bouchez": 0,
       "magnette": 0,
       "prevot": 0,
       "rousseau": 0,
-      "francken": 0,
+      "francken": 6,
       "crevits": 0,
       "jambon": 0,
       "van_peteghem": 0,
       "verlinden": 0
     },
     "wide_comparisons": {
-      "trump": 6,
-      "putin": 0,
-      "macron": 0,
-      "netanyahu": 2,
-      "zelensky": 0,
+      "trump": 9,
+      "putin": 2,
+      "macron": 2,
+      "netanyahu": 1,
+      "zelensky": 3,
       "rutte": 0,
-      "von_der_leyen": 0,
-      "de_wever": 0,
+      "von_der_leyen": 1,
+      "de_wever": 1,
       "bouchez": 0,
       "magnette": 0,
       "prevot": 0,
       "rousseau": 0,
-      "francken": 0,
+      "francken": 7,
       "crevits": 0,
       "jambon": 0,
       "van_peteghem": 0,
       "verlinden": 0
     },
     "themes": {
-      "war": 18,
-      "crime": 4,
-      "eu": 6,
-      "politics": 11,
-      "be_gov": 6,
-      "culture": 17,
-      "tech": 2,
-      "economy": 6,
-      "sports": 35,
-      "health": 2,
+      "war": 54,
+      "crime": 13,
+      "eu": 27,
+      "politics": 14,
+      "be_gov": 23,
+      "culture": 29,
+      "tech": 6,
+      "economy": 13,
+      "sports": 77,
+      "health": 5,
       "climate": 2,
-      "migration": 0,
-      "education": 3,
-      "weather": 11
+      "migration": 1,
+      "education": 11,
+      "weather": 10
     },
     "wide_themes": {
-      "war": 25,
-      "crime": 8,
-      "eu": 9,
-      "politics": 14,
-      "be_gov": 9,
-      "culture": 23,
-      "tech": 5,
-      "economy": 8,
-      "sports": 53,
-      "health": 6,
-      "climate": 2,
-      "migration": 0,
-      "education": 4,
-      "weather": 15
+      "war": 69,
+      "crime": 24,
+      "eu": 34,
+      "politics": 22,
+      "be_gov": 29,
+      "culture": 36,
+      "tech": 8,
+      "economy": 17,
+      "sports": 125,
+      "health": 9,
+      "climate": 5,
+      "migration": 1,
+      "education": 13,
+      "weather": 19
     }
   }
 ]
