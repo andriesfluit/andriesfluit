@@ -157547,5 +157547,442 @@
       "education": 1,
       "weather": 27
     }
+  },
+  {
+    "date": "2026-12-29",
+    "generated_at": "2026-12-29T01:47:12+01:00",
+    "last_checked_at": "2026-12-29T01:47:12+01:00",
+    "total_articles": 36,
+    "trump_articles": 3,
+    "percentage": 8.3,
+    "core_percentage": 8.3,
+    "core_percentage_name": 8.3,
+    "trump_articles_expanded": 3,
+    "core_percentage_expanded": 8.3,
+    "indirect_references": 0,
+    "wide_total_articles": 48,
+    "wide_trump_articles": 3,
+    "wide_percentage": 6.2,
+    "wide_trump_articles_expanded": 3,
+    "wide_percentage_expanded": 6.2,
+    "macro_percentage": 8.3,
+    "qualifying_outlets": 1,
+    "core_outlets_total": 19,
+    "core_outlets_active": 1,
+    "active_core_fraction": 0.053,
+    "cross_outlet_dup_headlines": 0,
+    "cross_outlet_dup_groups": 0,
+    "cross_outlet_dup_rate": 0.0,
+    "zone": "flooding",
+    "label": "Trump is flooding the zone",
+    "narrative": "Double the mentions of the sixteen other figures combined, across most outlets.",
+    "rank": 1,
+    "n_people": 17,
+    "dominance": 3.0,
+    "breadth": 1.0,
+    "deviation": 5.53,
+    "smoothed_pct": 3.63,
+    "assessment_method": "composite",
+    "thresholds_version": "natural-breakpoints-2026-07-11",
+    "pattern_version": "s-genitive-2026-07-11",
+    "theme_rank": 1,
+    "n_themes": 15,
+    "sources": {
+      "google_nl": {
+        "fetched": 34,
+        "today": 3,
+        "kept": 3,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr": {
+        "fetched": 34,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "google_nl_politics": {
+        "fetched": 32,
+        "today": 3,
+        "kept": 3,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_world": {
+        "fetched": 70,
+        "today": 1,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "google_nl_business": {
+        "fetched": 70,
+        "today": 2,
+        "kept": 2,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_tech": {
+        "fetched": 57,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "google_nl_sport": {
+        "fetched": 70,
+        "today": 1,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "google_fr_politics": {
+        "fetched": 22,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "google_fr_world": {
+        "fetched": 54,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "google_fr_business": {
+        "fetched": 70,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "vrt": {
+        "fetched": 50,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "standaard": {
+        "fetched": 100,
+        "today": 33,
+        "kept": 24,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 8.33
+      },
+      "hln": {
+        "fetched": 30,
+        "today": 1,
+        "kept": 1,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "demorgen": {
+        "fetched": 26,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "nieuwsblad": {
+        "fetched": 50,
+        "today": 4,
+        "kept": 4,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "gva": {
+        "fetched": 50,
+        "today": 4,
+        "kept": 4,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "hbvl": {
+        "fetched": 50,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "knack": {
+        "fetched": 100,
+        "today": 1,
+        "kept": 1,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sporza": {
+        "fetched": 20,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "bruzz": {
+        "fetched": 100,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "rtbf": {
+        "fetched": 20,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "lalibre": {
+        "fetched": 100,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "lecho": {
+        "fetched": 100,
+        "today": 3,
+        "kept": 3,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "dhnet": {
+        "fetched": 100,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "septsursept": {
+        "fetched": 30,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "bx1": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "detijd_g": {
+        "fetched": 100,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "lesoir_g": {
+        "fetched": 100,
+        "today": 2,
+        "kept": 2,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 50.0
+      },
+      "sudinfo_g": {
+        "fetched": 100,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "lavenir_g": {
+        "fetched": 100,
+        "today": 1,
+        "kept": 1,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtl_g": {
+        "fetched": 100,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "trends_g": {
+        "fetched": 44,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "tendances_g": {
+        "fetched": 54,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      }
+    },
+    "core_sources": [
+      "demorgen",
+      "detijd_g",
+      "dhnet",
+      "hbvl",
+      "hln",
+      "knack",
+      "lalibre",
+      "lavenir_g",
+      "lecho",
+      "lesoir_g",
+      "nieuwsblad",
+      "rtbf",
+      "rtl_g",
+      "septsursept",
+      "standaard",
+      "sudinfo_g",
+      "tendances_g",
+      "trends_g",
+      "vrt"
+    ],
+    "matches": [
+      {
+        "title": "Trump weigert ‘Match act’ te ondertekenen uit angst voor “Derde Wereldoorlog” - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObFVQeWhCS19yMmw4NHN2UjVYaXhKVlRMd0w1MG84VUd4NmdjOUZ6eFlVTDk4MjhGZjhXbkxmVWg3YlhrcXpEQ0drRTlkS1R3WEVyajBpSk9XcU80c01WYUM2NGs5QkZVYS1oZ1M2ekJ0WXJ2QUNTTGNBekRkVkVqVDI2aHBRbjFKRXJpVWFVbUdrZEk0WWFSd2llbnNFcDg4ZURfclZraDF0WHFva2pLRFNwcUJIVV9NSzBTbk5WLThWQQ?oc=5",
+        "source": "standaard",
+        "name_only": true
+      },
+      {
+        "title": "Heeft Trump deze keer wel een plan? “We zijn nog niet klaar”, klinkt het na bombardement in Havana - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSllRWFFOLTBTc1NLR2VzYUhLWk5jMTlIam9wdi1XYWIyUVE1b0xOWTYybktfaWtMelRHODFLbS11NzlhdjlBS1VRZjJ5Y2tXUjdaUFV2aXBldF9CWW1keUxIeTZ6MV9HWHJmeGJTeldmLWluNGpkRnljQWhqRHdENUVUY2JTNHJHOUQwRDRMRXljX2RvTDZpQnpxQ2tWVkVjXzg1b3lDTEpBcTVZREJzQ3pBZjh1ZkRENE5VQm8waEFCUk54bjNsRXAzaWlFSlItY0NsVlVuQklfbTlvSWc?oc=5",
+        "source": "standaard",
+        "name_only": true
+      },
+      {
+        "title": "Trump affaibli veut le trophée cubain pour effacer ses échecs - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZng4a0tLUWtwMndkOV9QdWlZdjlZaDBGbXdvdlMwRWpOb0d5dUN4ZmZ2el9WOWptQlljWEhYejlseG5OczVfUjdjQ2xvTXAyVW9oRHlfaFVqbzVTV00wOFl5OXBLa3ZKbzRuaDZxV1ZwM2Etc1FGYjB0MHpPbTlVdG5uVlBLSU5oYV9iM29zcFRxaVpoY3R5TnhkZ1VTd01fS3RjUGdobVFXdmRSanc?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      }
+    ],
+    "wide_matches": [
+      {
+        "title": "Trump weigert ‘Match act’ te ondertekenen uit angst voor “Derde Wereldoorlog” - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObFVQeWhCS19yMmw4NHN2UjVYaXhKVlRMd0w1MG84VUd4NmdjOUZ6eFlVTDk4MjhGZjhXbkxmVWg3YlhrcXpEQ0drRTlkS1R3WEVyajBpSk9XcU80c01WYUM2NGs5QkZVYS1oZ1M2ekJ0WXJ2QUNTTGNBekRkVkVqVDI2aHBRbjFKRXJpVWFVbUdrZEk0WWFSd2llbnNFcDg4ZURfclZraDF0WHFva2pLRFNwcUJIVV9NSzBTbk5WLThWQQ?oc=5",
+        "source": "standaard",
+        "name_only": true
+      },
+      {
+        "title": "Heeft Trump deze keer wel een plan? “We zijn nog niet klaar”, klinkt het na bombardement in Havana - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSllRWFFOLTBTc1NLR2VzYUhLWk5jMTlIam9wdi1XYWIyUVE1b0xOWTYybktfaWtMelRHODFLbS11NzlhdjlBS1VRZjJ5Y2tXUjdaUFV2aXBldF9CWW1keUxIeTZ6MV9HWHJmeGJTeldmLWluNGpkRnljQWhqRHdENUVUY2JTNHJHOUQwRDRMRXljX2RvTDZpQnpxQ2tWVkVjXzg1b3lDTEpBcTVZREJzQ3pBZjh1ZkRENE5VQm8waEFCUk54bjNsRXAzaWlFSlItY0NsVlVuQklfbTlvSWc?oc=5",
+        "source": "standaard",
+        "name_only": true
+      },
+      {
+        "title": "Trump affaibli veut le trophée cubain pour effacer ses échecs - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZng4a0tLUWtwMndkOV9QdWlZdjlZaDBGbXdvdlMwRWpOb0d5dUN4ZmZ2el9WOWptQlljWEhYejlseG5OczVfUjdjQ2xvTXAyVW9oRHlfaFVqbzVTV00wOFl5OXBLa3ZKbzRuaDZxV1ZwM2Etc1FGYjB0MHpPbTlVdG5uVlBLSU5oYV9iM29zcFRxaVpoY3R5TnhkZ1VTd01fS3RjUGdobVFXdmRSanc?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      }
+    ],
+    "comparisons": {
+      "trump": 3,
+      "putin": 0,
+      "macron": 0,
+      "netanyahu": 0,
+      "zelensky": 0,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 0,
+      "bouchez": 1,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 0,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "wide_comparisons": {
+      "trump": 3,
+      "putin": 1,
+      "macron": 0,
+      "netanyahu": 0,
+      "zelensky": 0,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 1,
+      "bouchez": 1,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 0,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 1
+    },
+    "themes": {
+      "war": 2,
+      "crime": 1,
+      "eu": 1,
+      "politics": 1,
+      "be_gov": 1,
+      "culture": 3,
+      "tech": 0,
+      "economy": 2,
+      "sports": 2,
+      "health": 0,
+      "climate": 1,
+      "migration": 0,
+      "education": 0,
+      "weather": 1
+    },
+    "wide_themes": {
+      "war": 2,
+      "crime": 2,
+      "eu": 1,
+      "politics": 3,
+      "be_gov": 2,
+      "culture": 3,
+      "tech": 0,
+      "economy": 3,
+      "sports": 2,
+      "health": 0,
+      "climate": 1,
+      "migration": 0,
+      "education": 0,
+      "weather": 1
+    }
   }
 ]
