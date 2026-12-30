@@ -157987,38 +157987,38 @@
   },
   {
     "date": "2026-12-30",
-    "generated_at": "2026-12-30T12:13:18+01:00",
-    "last_checked_at": "2026-12-30T12:13:18+01:00",
-    "total_articles": 487,
-    "trump_articles": 11,
-    "percentage": 2.3,
-    "core_percentage": 2.3,
-    "core_percentage_name": 2.3,
-    "trump_articles_expanded": 11,
-    "core_percentage_expanded": 2.3,
+    "generated_at": "2026-12-30T23:26:38+01:00",
+    "last_checked_at": "2026-12-30T23:26:38+01:00",
+    "total_articles": 889,
+    "trump_articles": 22,
+    "percentage": 2.5,
+    "core_percentage": 2.5,
+    "core_percentage_name": 2.5,
+    "trump_articles_expanded": 22,
+    "core_percentage_expanded": 2.5,
     "indirect_references": 0,
-    "wide_total_articles": 675,
-    "wide_trump_articles": 16,
-    "wide_percentage": 2.4,
-    "wide_trump_articles_expanded": 16,
-    "wide_percentage_expanded": 2.4,
-    "macro_percentage": 3.0,
-    "qualifying_outlets": 24,
+    "wide_total_articles": 1260,
+    "wide_trump_articles": 32,
+    "wide_percentage": 2.5,
+    "wide_trump_articles_expanded": 32,
+    "wide_percentage_expanded": 2.5,
+    "macro_percentage": 2.7,
+    "qualifying_outlets": 31,
     "core_outlets_total": 19,
-    "core_outlets_active": 18,
-    "active_core_fraction": 0.947,
-    "cross_outlet_dup_headlines": 24,
-    "cross_outlet_dup_groups": 12,
-    "cross_outlet_dup_rate": 4.9,
-    "zone": "wet",
-    "label": "The zone is getting wet",
-    "narrative": "One of the day's top two figures.",
+    "core_outlets_active": 19,
+    "active_core_fraction": 1.0,
+    "cross_outlet_dup_headlines": 68,
+    "cross_outlet_dup_groups": 34,
+    "cross_outlet_dup_rate": 7.6,
+    "zone": "soaked",
+    "label": "The zone is soaked",
+    "narrative": "Alone out-mentions the sixteen other figures combined.",
     "rank": 1,
     "n_people": 17,
-    "dominance": 0.69,
-    "breadth": 0.44,
-    "deviation": 1.07,
-    "smoothed_pct": 3.74,
+    "dominance": 1.1,
+    "breadth": 0.68,
+    "deviation": 1.16,
+    "smoothed_pct": 3.77,
     "assessment_method": "composite",
     "thresholds_version": "natural-breakpoints-2026-07-11",
     "pattern_version": "s-genitive-2026-07-11",
@@ -158027,123 +158027,123 @@
     "sources": {
       "google_nl": {
         "fetched": 34,
-        "today": 28,
-        "kept": 28,
+        "today": 31,
+        "kept": 31,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 3.23
+      },
+      "google_fr": {
+        "fetched": 34,
+        "today": 26,
+        "kept": 26,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
-      "google_fr": {
-        "fetched": 0,
-        "today": 0,
-        "kept": 0,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0
-      },
       "google_nl_politics": {
-        "fetched": 39,
-        "today": 8,
-        "kept": 8,
+        "fetched": 38,
+        "today": 16,
+        "kept": 16,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "google_nl_world": {
         "fetched": 70,
-        "today": 21,
-        "kept": 16,
-        "trump": 2,
-        "trump_expanded": 2,
-        "share": 12.5
+        "today": 38,
+        "kept": 31,
+        "trump": 4,
+        "trump_expanded": 4,
+        "share": 12.9
       },
       "google_nl_business": {
         "fetched": 70,
-        "today": 24,
-        "kept": 19,
+        "today": 47,
+        "kept": 41,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "google_nl_tech": {
-        "fetched": 55,
-        "today": 9,
-        "kept": 7,
+        "fetched": 45,
+        "today": 27,
+        "kept": 20,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "google_nl_sport": {
         "fetched": 70,
-        "today": 20,
-        "kept": 16,
+        "today": 50,
+        "kept": 46,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "google_fr_politics": {
-        "fetched": 27,
-        "today": 5,
-        "kept": 5,
+        "fetched": 26,
+        "today": 11,
+        "kept": 11,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "google_fr_world": {
-        "fetched": 64,
-        "today": 10,
-        "kept": 10,
-        "trump": 1,
-        "trump_expanded": 1,
-        "share": 10.0
+        "fetched": 68,
+        "today": 34,
+        "kept": 29,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 6.9
       },
       "google_fr_business": {
         "fetched": 70,
-        "today": 14,
-        "kept": 14,
-        "trump": 1,
-        "trump_expanded": 1,
-        "share": 7.14
+        "today": 38,
+        "kept": 34,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 5.88
       },
       "vrt": {
         "fetched": 50,
-        "today": 28,
-        "kept": 28,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "today": 43,
+        "kept": 43,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.33
       },
       "standaard": {
         "fetched": 100,
-        "today": 38,
-        "kept": 35,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "today": 99,
+        "kept": 83,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 1.2
       },
       "hln": {
         "fetched": 30,
         "today": 30,
         "kept": 30,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 6.67
       },
       "demorgen": {
-        "fetched": 29,
-        "today": 20,
-        "kept": 20,
-        "trump": 1,
-        "trump_expanded": 1,
-        "share": 5.0
+        "fetched": 28,
+        "today": 25,
+        "kept": 25,
+        "trump": 3,
+        "trump_expanded": 3,
+        "share": 12.0
       },
       "nieuwsblad": {
         "fetched": 50,
         "today": 50,
         "kept": 50,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.0
       },
       "gva": {
         "fetched": 50,
@@ -158155,75 +158155,75 @@
       },
       "hbvl": {
         "fetched": 50,
-        "today": 31,
-        "kept": 31,
+        "today": 50,
+        "kept": 50,
         "trump": 1,
         "trump_expanded": 1,
-        "share": 3.23
+        "share": 2.0
       },
       "knack": {
         "fetched": 100,
-        "today": 32,
-        "kept": 31,
+        "today": 67,
+        "kept": 64,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "sporza": {
         "fetched": 20,
-        "today": 10,
-        "kept": 10,
+        "today": 20,
+        "kept": 20,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "bruzz": {
         "fetched": 100,
-        "today": 5,
-        "kept": 5,
+        "today": 16,
+        "kept": 16,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "rtbf": {
         "fetched": 20,
-        "today": 13,
-        "kept": 13,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "today": 18,
+        "kept": 18,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 5.56
       },
       "lalibre": {
         "fetched": 100,
-        "today": 35,
-        "kept": 35,
-        "trump": 3,
-        "trump_expanded": 3,
-        "share": 8.57
+        "today": 71,
+        "kept": 71,
+        "trump": 5,
+        "trump_expanded": 5,
+        "share": 7.04
       },
       "lecho": {
         "fetched": 100,
-        "today": 38,
-        "kept": 37,
+        "today": 87,
+        "kept": 83,
         "trump": 1,
         "trump_expanded": 1,
-        "share": 2.7
+        "share": 1.2
       },
       "dhnet": {
         "fetched": 100,
-        "today": 57,
-        "kept": 57,
+        "today": 99,
+        "kept": 99,
         "trump": 2,
         "trump_expanded": 2,
-        "share": 3.51
+        "share": 2.02
       },
       "septsursept": {
         "fetched": 30,
-        "today": 26,
-        "kept": 26,
-        "trump": 0,
-        "trump_expanded": 0,
-        "share": 0.0
+        "today": 30,
+        "kept": 30,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 6.67
       },
       "bx1": {
         "fetched": 0,
@@ -158235,56 +158235,56 @@
       },
       "detijd_g": {
         "fetched": 100,
-        "today": 16,
-        "kept": 11,
+        "today": 56,
+        "kept": 45,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "lesoir_g": {
         "fetched": 100,
-        "today": 38,
-        "kept": 36,
-        "trump": 1,
-        "trump_expanded": 1,
-        "share": 2.78
+        "today": 67,
+        "kept": 61,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
       },
       "sudinfo_g": {
         "fetched": 100,
-        "today": 6,
-        "kept": 6,
+        "today": 19,
+        "kept": 19,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "lavenir_g": {
         "fetched": 100,
-        "today": 19,
-        "kept": 19,
+        "today": 50,
+        "kept": 49,
         "trump": 1,
         "trump_expanded": 1,
-        "share": 5.26
+        "share": 2.04
       },
       "rtl_g": {
         "fetched": 100,
-        "today": 14,
-        "kept": 12,
+        "today": 46,
+        "kept": 42,
         "trump": 1,
         "trump_expanded": 1,
-        "share": 8.33
+        "share": 2.38
       },
       "trends_g": {
-        "fetched": 72,
-        "today": 16,
-        "kept": 1,
+        "fetched": 65,
+        "today": 34,
+        "kept": 6,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
       },
       "tendances_g": {
         "fetched": 100,
-        "today": 16,
-        "kept": 9,
+        "today": 46,
+        "kept": 21,
         "trump": 0,
         "trump_expanded": 0,
         "share": 0.0
@@ -158313,20 +158313,74 @@
     ],
     "matches": [
       {
-        "title": "Trump valt Cuba aan, Rubio ruikt zijn hoofdprijs: hoe twee mannen aan hun politieke erfenis werken",
-        "url": "https://www.demorgen.be/nieuws/trump-valt-cuba-aan-rubio-ruikt-zijn-hoofdprijs-hoe-twee-mannen-aan-hun-politieke-erfenis-werken~b8a9f7dd/",
+        "title": "Trump wil het regime in Cuba ten val brengen, maar hoeveel macht hebben de Castro's nog?",
+        "url": "https://vrtnws.be/p.8ep9EDE8M",
+        "source": "vrt",
+        "name_only": true
+      },
+      {
+        "title": "Amerikaanse president Trump heeft vier vage argumenten voor zijn aanval op Cuba - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaEs1SHgxWEh3OTdBZDRJbWFUcjh1NF94Qkc3R2lpTlFodjUzOWtkbmdBb0lQQWNmVnNwUVRpbEI1dnk2OV9HUUR0ekUzLXZLaHBNUXBVWjA3UEloS2lEbVhybWNfRnVhR1ZfZjdJRlBmNWZfSHZFYktsSVRFSllENElWZUN5X1pBa00zeDNkZ2hjZWlYbGM2ZHZkNmpSa054WFMwaTFXeWxvZm9PaGN5TjQwYnRjamxJX0YzSS1hdmxIeU00VmMta0RB?oc=5",
+        "source": "standaard",
+        "name_only": true
+      },
+      {
+        "title": "“Trump bespreekt vanavond mogelijke nieuwe aanvallen op Iran”",
+        "url": "https://www.hln.be/buitenland/trump-bespreekt-vanavond-mogelijke-nieuwe-aanvallen-op-iran~a99e0324/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "“Inlichtingendiensten VS denken dat Cubaans regime druk van Trump kan weerstaan”",
+        "url": "https://www.hln.be/buitenland/inlichtingendiensten-vs-denken-dat-cubaans-regime-druk-van-trump-kan-weerstaan~a79c6d94/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "JD Vance blijft stil na aanval op Cuba: speculatie over verdeeldheid in Trumps entourage groeit",
+        "url": "https://www.demorgen.be/nieuws/jd-vance-blijft-stil-na-aanval-op-cuba-speculatie-over-verdeeldheid-in-trumps-entourage-groeit~bb5d93b2/",
         "source": "demorgen",
         "name_only": true
       },
       {
-        "title": "LIVE CUBA. Donald Trump: “We voeren dagelijkse gesprekken met Cuba”",
-        "url": "https://www.hbvl.be/buitenland/live-cuba.-donald-trump-we-voeren-dagelijkse-gesprekken-met-cuba/166788038.html",
+        "title": "Zes leiders aan Trumps diner, acht stoelen bleven leeg: nieuwe scheidslijn in Latijns-Amerika na Trumps aanval op Cuba",
+        "url": "https://www.demorgen.be/nieuws/zes-leiders-aan-trumps-diner-acht-stoelen-bleven-leeg-nieuwe-scheidslijn-in-latijns-amerika-na-trumps-aanval-op-cuba~bd6c769c/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "‘Een hele beschaving zal vanavond sterven’: het kanteljaar van president Trump in zijn eigen woorden",
+        "url": "https://www.demorgen.be/nieuws/een-hele-beschaving-zal-vanavond-sterven-het-kanteljaar-van-president-trump-in-zijn-eigen-woorden~baa9782b/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "LIVE OORLOG IN OEKRAÏNE. Staakt-het-vuren tussen Rusland en Oekraïne gaat in na zware aanvallen - Zelensky haalt uit naar Poetin én Trump",
+        "url": "https://www.nieuwsblad.be/buitenland/live-oorlog-in-oekraine.-staakt-het-vuren-tussen-rusland-en-oekrane-gaat-in-na-zware-aanvallen-zelensky-haalt-uit-naar-poetin-en-trump/27532830.html",
+        "source": "nieuwsblad",
+        "name_only": true
+      },
+      {
+        "title": "LIVE OORLOG IN OEKRAÏNE. Staakt-het-vuren tussen Rusland en Oekraïne gaat in na zware aanvallen - Zelensky haalt uit naar Poetin én Trump",
+        "url": "https://www.hbvl.be/buitenland/live-oorlog-in-oekraine.-staakt-het-vuren-tussen-rusland-en-oekrane-gaat-in-na-zware-aanvallen-zelensky-haalt-uit-naar-poetin-en-trump/44960637.html",
         "source": "hbvl",
         "name_only": true
       },
       {
-        "title": "L'Arménie choisit un groupe français pour la conception de la \"Trump Route for International Peace and Prosperity\"",
-        "url": "https://www.lalibre.be/economie/entreprises-startup/2026/12/30/larmenie-choisit-un-groupe-francais-pour-la-conception-de-la-trump-route-for-international-peace-and-prosperity-3VTTEHCMKNAFVHEF3IHJ45SFB4/",
+        "title": "Donald Trump affirme que les États-Unis mènent des pourparlers avec Cuba après les frappes",
+        "url": "https://www.rtbf.be/article/donald-trump-affirme-que-les-etats-unis-menent-des-pourparlers-avec-cuba-apres-les-frappes-11835921",
+        "source": "rtbf",
+        "name_only": true
+      },
+      {
+        "title": "La conclusion de Donald Trump après son appel avec Vladimir Poutine: \"C'est une puissante combinaison!\"",
+        "url": "https://www.lalibre.be/international/europe/guerre-ukraine-russie/2026/12/30/la-conclusion-de-donald-trump-apres-son-appel-avec-vladimir-poutine-cest-une-puissante-combinaison-HDUGEKAUTBEQPDB4IJLCBRBZME/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "EN DIRECT - Cuba répond aux menaces de Donald Trump: \"Nous ne sommes pas disposés à être traités de lâches\"",
+        "url": "https://www.lalibre.be/international/amerique/2026/12/30/en-direct-attaque-contre-cuba-trump-porte-de-nouvelles-accusations-et-incrimine-liran-MX7OYGHSFZCJ7FLE5JW2VQJ3ZE/",
         "source": "lalibre",
         "name_only": true
       },
@@ -158337,8 +158391,14 @@
         "name_only": true
       },
       {
-        "title": "EN DIRECT - Attaque contre Cuba: Trump se sentait-il menacé? De nouvelles révélations faites",
-        "url": "https://www.lalibre.be/international/amerique/2026/12/30/en-direct-attaque-contre-cuba-trump-porte-de-nouvelles-accusations-et-incrimine-liran-MX7OYGHSFZCJ7FLE5JW2VQJ3ZE/",
+        "title": "En frappant Cuba, “le message envoyé par Trump à la Russie et la Chine est clair\"",
+        "url": "https://www.lalibre.be/international/amerique/2026/12/30/en-frappant-cuba-le-message-envoye-par-trump-a-la-russie-et-la-chine-est-clair-R5KA2FEPAZGR7IUY6QTGIVT4DE/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "L'Arménie choisit un groupe français pour la conception de la \"Trump Route for International Peace and Prosperity\"",
+        "url": "https://www.lalibre.be/economie/entreprises-startup/2026/12/30/larmenie-choisit-un-groupe-francais-pour-la-conception-de-la-trump-route-for-international-peace-and-prosperity-3VTTEHCMKNAFVHEF3IHJ45SFB4/",
         "source": "lalibre",
         "name_only": true
       },
@@ -158361,9 +158421,15 @@
         "name_only": true
       },
       {
-        "title": "Trump qualifie d’« extrêmement bonnes » les discussions avec Cuba : le point sur la situation - Le Soir",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOGJ5bUlnNDVjNjlkZDVhYWgxTllmYWJHSlpFZm5RcXg1M3RBdzZ6YkNYdlZsSzJNTmEwVFB4Q0JsX1BPNXlwZC1OVEtsUmRYOTBWaW9MbUpiNDJPXzhNNEFIY0VnZk9wenQ2eTBDYk0tSzUydmw2YzgxNF9NbVhySWFHYXRvQnA3YmhHU2NtSTdqVC1ZOGxVay1OMjFvMzRzWkhLc08weTA3Q2NsMkRZc0o0OElXQVk5OS16Vi1JSDFDelE?oc=5",
-        "source": "lesoir_g",
+        "title": "Trump aurait enfreint la Constitution en faisant payer l’accès à ses messages sur Truth Social",
+        "url": "https://www.7sur7.be/monde/trump-aurait-enfreint-la-constitution-en-faisant-payer-lacces-a-ses-messages-sur-truth-social~ab88c4e7/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "Le régime cubain estime pouvoir résister aux pressions de Trump, constate les services de renseignement américains",
+        "url": "https://www.7sur7.be/monde/le-regime-cubain-estime-pouvoir-resister-aux-pressions-de-trump-constate-les-services-de-renseignement-americains~a2b40783/",
+        "source": "septsursept",
         "name_only": true
       },
       {
@@ -158381,8 +158447,20 @@
     ],
     "wide_matches": [
       {
-        "title": "JD Vance blijft stil na aanval op Cuba: speculatie over verdeeldheid in Trumps entourage groeit - De Morgen",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeEExVEo3Mm1na296WU1HakEtZUdWN05meXRVMkdrT2FzbEVNUFd6SGF5cmlNV2JIdzVZNXJFLTlCZGZCWEVIYnpaOF9lcUZ0ODVWVC1pZGVHMmlidFdYSV9VcE1IVTdGZlNUOG5PbHRaUGdrMlJVNHUwY3hSM3lsY3otZXdIYkdxakxELWx3R1p0NXNBWTFka1VwdGFtc0J3M21TdkVIeUFaeC1LVHNOaEFTaDNYY2g5V29VeVVZbzhkbzAxclA0M3Flc3dBTHBx?oc=5",
+        "title": "Trump heeft vier vage argumenten voor zijn aanval op Cuba - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX0pQUDVFQ1pkS2syV2JZVWV5alg2aU95d25tT1Z4bmxrd1M5VG1tR3phNXJpSTE4WGFsMHI4TGhLSldia3JkV1VDZzRMTmVyXzNNOHY3ZGpzUE1YUk5IWkVfbDB1MVA5N3lxSDNrM2x5SDh3Mkx0ZlNscC0zUjRDZGdwb25WblVCLVJ2MGdTT2JNSDZCTWd2dGZuek1PeFlJY05rTlhpOE0wVTNC?oc=5",
+        "source": "google_nl",
+        "name_only": true
+      },
+      {
+        "title": "Trump wil machtswissel in Cuba, maar president Díaz-Canel is niet de machtigste man van het eiland - De Morgen",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX0NUWmpmT21qYXFrTWpFQ2VUY0RXMlluTGtSVEZEQTFwcE5DUkJ4M192dEtCc2RQMEFJVzZZbHNVT3lOMGNqajBMbUxsNWpyR0JHN0dmU1NSeVBubEdWR1NPUnN2VWd2TDhCRXZ2Um9zWDdRVFB0dWcyM0ExRTZvODNRN0tmZG5nakFSMXdlM181eUxGV0VGNTFQMHhOY185Rkh6U3hmWDBnUjhmNDFwUVRkanQ0SzVzeFl3djNLblhySDBpSmJFdTF2S3NONEFHZklqQQ?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "‘Een hele beschaving zal vanavond sterven’: het kanteljaar van president Trump in zijn eigen woorden - De Morgen",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPalpBZDlQZVAwY2NhRkItQkNYaVFSWi1TaWdfMy1yQ1lZNmNTMUFsemFhZnRCbEMzV3AzRFJYM1BBc3VfVDA2djdzN240YXhaTFItVXRzM2hzWVVaYjJYUVFxRHBfUkdPR2ZfX210UUJjM25DNGttQjA2YUlYZnYxMXgzajk2bnQtT2tkVHE5eG1pdkNKSFZ5MWdDdjVlNUpueV95NFdyb203NGF4MldpXzNoVFNxbGN5UUtlLXdZNTJRUnZWNmZqeS1JZzRnUnpmN2tkRA?oc=5",
         "source": "google_nl_world",
         "name_only": true
       },
@@ -158393,9 +158471,27 @@
         "name_only": true
       },
       {
-        "title": "EN DIRECT - Attaque contre Cuba: Trump se sentait-il menacé? De nouvelles révélations faites - La Libre.be",
-        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVVZkRkRjRVFLWldpNmpha2t3ZGpMSFNLaUI4QTVQV1NHNWhpODYyYzh6ejdSb1puMk5BemRSckJNWGdqMjcwcmJuT3A0NmYtdDhTRTlXekRSWW80NWxrNVdWWTQ3M0JlTDA4blRjT0kybmtKU0JJMnRVRm0zTnM3SF80dWNUeFFnTlFIYVVNeV9ZTnNnTVF5bnRNS0VJTE53TkxWbUViVVp2OEhxazhHVktucmNXOGp2MGs4eWVMeERCenlYc24tMlNlanAzaEpzX1dTUkJTQ1BtLS1WdGRoazkzWENlRjFqcWVSUXk4QnUzRmhjTi1ENFRvMVdfbFE?oc=5",
+        "title": "Zes leiders aan Trumps diner, acht stoelen bleven leeg: nieuwe scheidslijn in Latijns-Amerika na Trumps aanval op Cuba - De Morgen",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUVVRUVlXWV9EZW1TQjd1Q0NuVnJVV0k5MUlLamRBdnZidUVtVTkxRVRpVzFPWWVSX1dxemdPMUtDbTNyUGtsbW5Oclk3UVFTajZvSG05V0RWM0FpVVFWS0tIMm9FNlgyZjlWV1VDaDFlamVpRXphRXlnNzl5LVBPNXVieU43Q2hEY24xWEtSXzhQU1RXSmdEYk5hTFB4MzllLVRNMEZ3M3lRMmN6Q0dKZFJZRXNMZ0wzczlHRTg2YTJVNHFreGxlVnJhWUZCeXJfTDM4TkVEZ2NCOFR4MXd4dFI1RFlrQ19yZXZNRFR3?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "La conclusion de Donald Trump après son appel avec Vladimir Poutine: \"C'est une puissante combinaison!\" - La Libre.be",
+        "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOdDdYNXZrRk1xZ1EwVWkyWFM5ZFBWNUdPZ2dNT0hzMTRoeUVZSjFpYi1PSF83QVp3aU1ieWZDX0I4dkN0RGVFdVRhMmJKbGgxcjVENWVwTUNpak02dE5wTE5zRE9BbV9OMGE1NWFpVXFlNU81UnRudFNnLWxWdkplcXMtVmdSZXFTWkRkeTBVckJ6aElaaXZkaWQxQ2tHVzZmMTBOYXp0LTJPaVN1bE91U0dfTXRTel8wMm42dWZiNjN4VEdHZjFxMW1fZDBIdXRGeDRMMno5SDdjQ1VlZDFBNkZENlYyUHY0SWZseVM1eHl0Y3dSZmxGb3dBU2QxQXBFWVNBWkpoU1BBVmhZSmdMWTFzUVBGa0Fidjc4Nnh1VlR6ZFFzWDNNeFV1TQ?oc=5",
         "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "L'Arménie choisit un groupe français pour la conception de la \"Trump Route for International Peace and Prosperity\" - La Libre.be",
+        "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPNWxDRzg2eXdET3Bwd1p0YUZhZW1HaWQ0NkNBVmNfdVBlY01TUzl2OFFka3BuUlZPbGJZb0RfcU1tTzFuaDZCb1lIWUwtaVR2YjVjeWtEdlpVWTQ0MDg5NTZLc3dldXlBaG9nbEJXam53OU9BUmt2SUxhNDhSdWU3UHhNd25BWDkxbnJzTU9ZX2JhVFQzcmlpNDBObkFhaTFpRUVHUDNJNDRkNnY0U2lBMXg3algtUGVISU1WSnlZQTBDdjI0TnZSVlY5dTdzRTZQWjJuZ2VnX0tuWGUwYXdHZ2FBSzZudEtOd1QtRkdNSG1JalEzOG82aWF3RFRNeEtlbWw2ZFQzTTdQZ3h3RENEWU52dXh6dXdmQmFtMHh0OHh4NmlfR2FTQWpn?oc=5",
+        "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "\"Taïwan est Taïwan\" : l'île répond aux déclarations de Trump sur son appartenance à la Chine - Euronews.com",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR1FMWWF5Z0hBQ09IYVVRWFBDc2Y0X0dsMTNmMHdESXNQRFNSajJOaDV6TUR4aFQtR3p4OEtFanhXbEQ3NTlOUEs4WkYyUWVsQ0dpT3R6YkgtSl9IV1JscDMzUUVIMzZXWG50RGpXbzRRSTBBSFVKWl9zeGY3dmd1Mk9hSWJabUV5ZGJaVmo0VGJ1OGR0UzBVUmdsM0psNVZGQTFnS1ptWDBOMGRyXzh5NThTZG5obWc0VkJsUng0ejRQZw?oc=5",
+        "source": "google_fr_business",
         "name_only": true
       },
       {
@@ -158405,26 +158501,80 @@
         "name_only": true
       },
       {
-        "title": "Trump valt Cuba aan, Rubio ruikt zijn hoofdprijs: hoe twee mannen aan hun politieke erfenis werken",
-        "url": "https://www.demorgen.be/nieuws/trump-valt-cuba-aan-rubio-ruikt-zijn-hoofdprijs-hoe-twee-mannen-aan-hun-politieke-erfenis-werken~b8a9f7dd/",
+        "title": "Trump wil het regime in Cuba ten val brengen, maar hoeveel macht hebben de Castro's nog?",
+        "url": "https://vrtnws.be/p.8ep9EDE8M",
+        "source": "vrt",
+        "name_only": true
+      },
+      {
+        "title": "Amerikaanse president Trump heeft vier vage argumenten voor zijn aanval op Cuba - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaEs1SHgxWEh3OTdBZDRJbWFUcjh1NF94Qkc3R2lpTlFodjUzOWtkbmdBb0lQQWNmVnNwUVRpbEI1dnk2OV9HUUR0ekUzLXZLaHBNUXBVWjA3UEloS2lEbVhybWNfRnVhR1ZfZjdJRlBmNWZfSHZFYktsSVRFSllENElWZUN5X1pBa00zeDNkZ2hjZWlYbGM2ZHZkNmpSa054WFMwaTFXeWxvZm9PaGN5TjQwYnRjamxJX0YzSS1hdmxIeU00VmMta0RB?oc=5",
+        "source": "standaard",
+        "name_only": true
+      },
+      {
+        "title": "“Trump bespreekt vanavond mogelijke nieuwe aanvallen op Iran”",
+        "url": "https://www.hln.be/buitenland/trump-bespreekt-vanavond-mogelijke-nieuwe-aanvallen-op-iran~a99e0324/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "“Inlichtingendiensten VS denken dat Cubaans regime druk van Trump kan weerstaan”",
+        "url": "https://www.hln.be/buitenland/inlichtingendiensten-vs-denken-dat-cubaans-regime-druk-van-trump-kan-weerstaan~a79c6d94/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "JD Vance blijft stil na aanval op Cuba: speculatie over verdeeldheid in Trumps entourage groeit",
+        "url": "https://www.demorgen.be/nieuws/jd-vance-blijft-stil-na-aanval-op-cuba-speculatie-over-verdeeldheid-in-trumps-entourage-groeit~bb5d93b2/",
         "source": "demorgen",
         "name_only": true
       },
       {
-        "title": "LIVE CUBA. Donald Trump: “We voeren dagelijkse gesprekken met Cuba”",
-        "url": "https://www.gva.be/buitenland/live-cuba.-donald-trump-we-voeren-dagelijkse-gesprekken-met-cuba/166787636.html",
+        "title": "Zes leiders aan Trumps diner, acht stoelen bleven leeg: nieuwe scheidslijn in Latijns-Amerika na Trumps aanval op Cuba",
+        "url": "https://www.demorgen.be/nieuws/zes-leiders-aan-trumps-diner-acht-stoelen-bleven-leeg-nieuwe-scheidslijn-in-latijns-amerika-na-trumps-aanval-op-cuba~bd6c769c/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "‘Een hele beschaving zal vanavond sterven’: het kanteljaar van president Trump in zijn eigen woorden",
+        "url": "https://www.demorgen.be/nieuws/een-hele-beschaving-zal-vanavond-sterven-het-kanteljaar-van-president-trump-in-zijn-eigen-woorden~baa9782b/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "LIVE OORLOG IN OEKRAÏNE. Staakt-het-vuren tussen Rusland en Oekraïne gaat in na zware aanvallen - Zelensky haalt uit naar Poetin én Trump",
+        "url": "https://www.nieuwsblad.be/buitenland/live-oorlog-in-oekraine.-staakt-het-vuren-tussen-rusland-en-oekrane-gaat-in-na-zware-aanvallen-zelensky-haalt-uit-naar-poetin-en-trump/27532830.html",
+        "source": "nieuwsblad",
+        "name_only": true
+      },
+      {
+        "title": "LIVE OORLOG IN OEKRAÏNE. Staakt-het-vuren tussen Rusland en Oekraïne gaat in na zware aanvallen - Zelensky haalt uit naar Poetin én Trump",
+        "url": "https://www.gva.be/buitenland/live-oorlog-in-oekraine.-staakt-het-vuren-tussen-rusland-en-oekrane-gaat-in-na-zware-aanvallen-zelensky-haalt-uit-naar-poetin-en-trump/76695337.html",
         "source": "gva",
         "name_only": true
       },
       {
-        "title": "LIVE CUBA. Donald Trump: “We voeren dagelijkse gesprekken met Cuba”",
-        "url": "https://www.hbvl.be/buitenland/live-cuba.-donald-trump-we-voeren-dagelijkse-gesprekken-met-cuba/166788038.html",
+        "title": "LIVE OORLOG IN OEKRAÏNE. Staakt-het-vuren tussen Rusland en Oekraïne gaat in na zware aanvallen - Zelensky haalt uit naar Poetin én Trump",
+        "url": "https://www.hbvl.be/buitenland/live-oorlog-in-oekraine.-staakt-het-vuren-tussen-rusland-en-oekrane-gaat-in-na-zware-aanvallen-zelensky-haalt-uit-naar-poetin-en-trump/44960637.html",
         "source": "hbvl",
         "name_only": true
       },
       {
-        "title": "L'Arménie choisit un groupe français pour la conception de la \"Trump Route for International Peace and Prosperity\"",
-        "url": "https://www.lalibre.be/economie/entreprises-startup/2026/12/30/larmenie-choisit-un-groupe-francais-pour-la-conception-de-la-trump-route-for-international-peace-and-prosperity-3VTTEHCMKNAFVHEF3IHJ45SFB4/",
+        "title": "Donald Trump affirme que les États-Unis mènent des pourparlers avec Cuba après les frappes",
+        "url": "https://www.rtbf.be/article/donald-trump-affirme-que-les-etats-unis-menent-des-pourparlers-avec-cuba-apres-les-frappes-11835921",
+        "source": "rtbf",
+        "name_only": true
+      },
+      {
+        "title": "La conclusion de Donald Trump après son appel avec Vladimir Poutine: \"C'est une puissante combinaison!\"",
+        "url": "https://www.lalibre.be/international/europe/guerre-ukraine-russie/2026/12/30/la-conclusion-de-donald-trump-apres-son-appel-avec-vladimir-poutine-cest-une-puissante-combinaison-HDUGEKAUTBEQPDB4IJLCBRBZME/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "EN DIRECT - Cuba répond aux menaces de Donald Trump: \"Nous ne sommes pas disposés à être traités de lâches\"",
+        "url": "https://www.lalibre.be/international/amerique/2026/12/30/en-direct-attaque-contre-cuba-trump-porte-de-nouvelles-accusations-et-incrimine-liran-MX7OYGHSFZCJ7FLE5JW2VQJ3ZE/",
         "source": "lalibre",
         "name_only": true
       },
@@ -158435,8 +158585,14 @@
         "name_only": true
       },
       {
-        "title": "EN DIRECT - Attaque contre Cuba: Trump se sentait-il menacé? De nouvelles révélations faites",
-        "url": "https://www.lalibre.be/international/amerique/2026/12/30/en-direct-attaque-contre-cuba-trump-porte-de-nouvelles-accusations-et-incrimine-liran-MX7OYGHSFZCJ7FLE5JW2VQJ3ZE/",
+        "title": "En frappant Cuba, “le message envoyé par Trump à la Russie et la Chine est clair\"",
+        "url": "https://www.lalibre.be/international/amerique/2026/12/30/en-frappant-cuba-le-message-envoye-par-trump-a-la-russie-et-la-chine-est-clair-R5KA2FEPAZGR7IUY6QTGIVT4DE/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "L'Arménie choisit un groupe français pour la conception de la \"Trump Route for International Peace and Prosperity\"",
+        "url": "https://www.lalibre.be/economie/entreprises-startup/2026/12/30/larmenie-choisit-un-groupe-francais-pour-la-conception-de-la-trump-route-for-international-peace-and-prosperity-3VTTEHCMKNAFVHEF3IHJ45SFB4/",
         "source": "lalibre",
         "name_only": true
       },
@@ -158459,9 +158615,15 @@
         "name_only": true
       },
       {
-        "title": "Trump qualifie d’« extrêmement bonnes » les discussions avec Cuba : le point sur la situation - Le Soir",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOGJ5bUlnNDVjNjlkZDVhYWgxTllmYWJHSlpFZm5RcXg1M3RBdzZ6YkNYdlZsSzJNTmEwVFB4Q0JsX1BPNXlwZC1OVEtsUmRYOTBWaW9MbUpiNDJPXzhNNEFIY0VnZk9wenQ2eTBDYk0tSzUydmw2YzgxNF9NbVhySWFHYXRvQnA3YmhHU2NtSTdqVC1ZOGxVay1OMjFvMzRzWkhLc08weTA3Q2NsMkRZc0o0OElXQVk5OS16Vi1JSDFDelE?oc=5",
-        "source": "lesoir_g",
+        "title": "Trump aurait enfreint la Constitution en faisant payer l’accès à ses messages sur Truth Social",
+        "url": "https://www.7sur7.be/monde/trump-aurait-enfreint-la-constitution-en-faisant-payer-lacces-a-ses-messages-sur-truth-social~ab88c4e7/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "Le régime cubain estime pouvoir résister aux pressions de Trump, constate les services de renseignement américains",
+        "url": "https://www.7sur7.be/monde/le-regime-cubain-estime-pouvoir-resister-aux-pressions-de-trump-constate-les-services-de-renseignement-americains~a2b40783/",
+        "source": "septsursept",
         "name_only": true
       },
       {
@@ -158478,29 +158640,10 @@
       }
     ],
     "comparisons": {
-      "trump": 11,
-      "putin": 3,
-      "macron": 0,
-      "netanyahu": 1,
-      "zelensky": 3,
-      "rutte": 0,
-      "von_der_leyen": 0,
-      "de_wever": 2,
-      "bouchez": 0,
-      "magnette": 0,
-      "prevot": 0,
-      "rousseau": 2,
-      "francken": 5,
-      "crevits": 0,
-      "jambon": 0,
-      "van_peteghem": 0,
-      "verlinden": 0
-    },
-    "wide_comparisons": {
-      "trump": 16,
-      "putin": 4,
-      "macron": 0,
-      "netanyahu": 4,
+      "trump": 22,
+      "putin": 7,
+      "macron": 1,
+      "netanyahu": 0,
       "zelensky": 4,
       "rutte": 0,
       "von_der_leyen": 0,
@@ -158508,44 +158651,63 @@
       "bouchez": 0,
       "magnette": 0,
       "prevot": 0,
-      "rousseau": 3,
-      "francken": 6,
+      "rousseau": 2,
+      "francken": 2,
       "crevits": 0,
       "jambon": 0,
       "van_peteghem": 0,
-      "verlinden": 0
+      "verlinden": 1
+    },
+    "wide_comparisons": {
+      "trump": 32,
+      "putin": 9,
+      "macron": 1,
+      "netanyahu": 3,
+      "zelensky": 5,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 6,
+      "bouchez": 0,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 3,
+      "francken": 5,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 1
     },
     "themes": {
-      "war": 20,
-      "crime": 21,
-      "eu": 20,
-      "politics": 13,
-      "be_gov": 17,
-      "culture": 8,
-      "tech": 10,
-      "economy": 16,
-      "sports": 22,
-      "health": 3,
-      "climate": 4,
-      "migration": 1,
+      "war": 40,
+      "crime": 52,
+      "eu": 37,
+      "politics": 30,
+      "be_gov": 12,
+      "culture": 22,
+      "tech": 25,
+      "economy": 28,
+      "sports": 45,
+      "health": 11,
+      "climate": 6,
+      "migration": 0,
       "education": 1,
-      "weather": 11
+      "weather": 18
     },
     "wide_themes": {
-      "war": 30,
-      "crime": 24,
-      "eu": 25,
-      "politics": 25,
-      "be_gov": 22,
-      "culture": 11,
-      "tech": 19,
-      "economy": 23,
-      "sports": 36,
-      "health": 4,
+      "war": 58,
+      "crime": 62,
+      "eu": 53,
+      "politics": 49,
+      "be_gov": 20,
+      "culture": 28,
+      "tech": 43,
+      "economy": 42,
+      "sports": 84,
+      "health": 12,
       "climate": 6,
-      "migration": 2,
-      "education": 1,
-      "weather": 15
+      "migration": 0,
+      "education": 3,
+      "weather": 26
     }
   }
 ]
