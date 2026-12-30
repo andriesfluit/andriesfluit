@@ -157984,5 +157984,568 @@
       "education": 0,
       "weather": 1
     }
+  },
+  {
+    "date": "2026-12-30",
+    "generated_at": "2026-12-30T12:13:18+01:00",
+    "last_checked_at": "2026-12-30T12:13:18+01:00",
+    "total_articles": 487,
+    "trump_articles": 11,
+    "percentage": 2.3,
+    "core_percentage": 2.3,
+    "core_percentage_name": 2.3,
+    "trump_articles_expanded": 11,
+    "core_percentage_expanded": 2.3,
+    "indirect_references": 0,
+    "wide_total_articles": 675,
+    "wide_trump_articles": 16,
+    "wide_percentage": 2.4,
+    "wide_trump_articles_expanded": 16,
+    "wide_percentage_expanded": 2.4,
+    "macro_percentage": 3.0,
+    "qualifying_outlets": 24,
+    "core_outlets_total": 19,
+    "core_outlets_active": 18,
+    "active_core_fraction": 0.947,
+    "cross_outlet_dup_headlines": 24,
+    "cross_outlet_dup_groups": 12,
+    "cross_outlet_dup_rate": 4.9,
+    "zone": "wet",
+    "label": "The zone is getting wet",
+    "narrative": "One of the day's top two figures.",
+    "rank": 1,
+    "n_people": 17,
+    "dominance": 0.69,
+    "breadth": 0.44,
+    "deviation": 1.07,
+    "smoothed_pct": 3.74,
+    "assessment_method": "composite",
+    "thresholds_version": "natural-breakpoints-2026-07-11",
+    "pattern_version": "s-genitive-2026-07-11",
+    "theme_rank": 8,
+    "n_themes": 15,
+    "sources": {
+      "google_nl": {
+        "fetched": 34,
+        "today": 28,
+        "kept": 28,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "google_nl_politics": {
+        "fetched": 39,
+        "today": 8,
+        "kept": 8,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_world": {
+        "fetched": 70,
+        "today": 21,
+        "kept": 16,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 12.5
+      },
+      "google_nl_business": {
+        "fetched": 70,
+        "today": 24,
+        "kept": 19,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_tech": {
+        "fetched": 55,
+        "today": 9,
+        "kept": 7,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_sport": {
+        "fetched": 70,
+        "today": 20,
+        "kept": 16,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_politics": {
+        "fetched": 27,
+        "today": 5,
+        "kept": 5,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_world": {
+        "fetched": 64,
+        "today": 10,
+        "kept": 10,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 10.0
+      },
+      "google_fr_business": {
+        "fetched": 70,
+        "today": 14,
+        "kept": 14,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 7.14
+      },
+      "vrt": {
+        "fetched": 50,
+        "today": 28,
+        "kept": 28,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "standaard": {
+        "fetched": 100,
+        "today": 38,
+        "kept": 35,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "hln": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 30,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "demorgen": {
+        "fetched": 29,
+        "today": 20,
+        "kept": 20,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 5.0
+      },
+      "nieuwsblad": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "gva": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.0
+      },
+      "hbvl": {
+        "fetched": 50,
+        "today": 31,
+        "kept": 31,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 3.23
+      },
+      "knack": {
+        "fetched": 100,
+        "today": 32,
+        "kept": 31,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sporza": {
+        "fetched": 20,
+        "today": 10,
+        "kept": 10,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bruzz": {
+        "fetched": 100,
+        "today": 5,
+        "kept": 5,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtbf": {
+        "fetched": 20,
+        "today": 13,
+        "kept": 13,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lalibre": {
+        "fetched": 100,
+        "today": 35,
+        "kept": 35,
+        "trump": 3,
+        "trump_expanded": 3,
+        "share": 8.57
+      },
+      "lecho": {
+        "fetched": 100,
+        "today": 38,
+        "kept": 37,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.7
+      },
+      "dhnet": {
+        "fetched": 100,
+        "today": 57,
+        "kept": 57,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 3.51
+      },
+      "septsursept": {
+        "fetched": 30,
+        "today": 26,
+        "kept": 26,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bx1": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "detijd_g": {
+        "fetched": 100,
+        "today": 16,
+        "kept": 11,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lesoir_g": {
+        "fetched": 100,
+        "today": 38,
+        "kept": 36,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.78
+      },
+      "sudinfo_g": {
+        "fetched": 100,
+        "today": 6,
+        "kept": 6,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lavenir_g": {
+        "fetched": 100,
+        "today": 19,
+        "kept": 19,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 5.26
+      },
+      "rtl_g": {
+        "fetched": 100,
+        "today": 14,
+        "kept": 12,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 8.33
+      },
+      "trends_g": {
+        "fetched": 72,
+        "today": 16,
+        "kept": 1,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "tendances_g": {
+        "fetched": 100,
+        "today": 16,
+        "kept": 9,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      }
+    },
+    "core_sources": [
+      "demorgen",
+      "detijd_g",
+      "dhnet",
+      "hbvl",
+      "hln",
+      "knack",
+      "lalibre",
+      "lavenir_g",
+      "lecho",
+      "lesoir_g",
+      "nieuwsblad",
+      "rtbf",
+      "rtl_g",
+      "septsursept",
+      "standaard",
+      "sudinfo_g",
+      "tendances_g",
+      "trends_g",
+      "vrt"
+    ],
+    "matches": [
+      {
+        "title": "Trump valt Cuba aan, Rubio ruikt zijn hoofdprijs: hoe twee mannen aan hun politieke erfenis werken",
+        "url": "https://www.demorgen.be/nieuws/trump-valt-cuba-aan-rubio-ruikt-zijn-hoofdprijs-hoe-twee-mannen-aan-hun-politieke-erfenis-werken~b8a9f7dd/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "LIVE CUBA. Donald Trump: “We voeren dagelijkse gesprekken met Cuba”",
+        "url": "https://www.hbvl.be/buitenland/live-cuba.-donald-trump-we-voeren-dagelijkse-gesprekken-met-cuba/166788038.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "L'Arménie choisit un groupe français pour la conception de la \"Trump Route for International Peace and Prosperity\"",
+        "url": "https://www.lalibre.be/economie/entreprises-startup/2026/12/30/larmenie-choisit-un-groupe-francais-pour-la-conception-de-la-trump-route-for-international-peace-and-prosperity-3VTTEHCMKNAFVHEF3IHJ45SFB4/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Trump accusé d'enfreindre la Constitution avec un nouveau business: \"Une tentative de transformer la présidence en sa tirelire personnelle\"",
+        "url": "https://www.lalibre.be/economie/conjoncture/2026/12/30/trump-accuse-denfreindre-la-constitution-avec-un-nouveau-business-une-tentative-de-transformer-la-presidence-en-sa-tirelire-personnelle-E7FJP4L74FFANAPTTV4F77OKMU/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "EN DIRECT - Attaque contre Cuba: Trump se sentait-il menacé? De nouvelles révélations faites",
+        "url": "https://www.lalibre.be/international/amerique/2026/12/30/en-direct-attaque-contre-cuba-trump-porte-de-nouvelles-accusations-et-incrimine-liran-MX7OYGHSFZCJ7FLE5JW2VQJ3ZE/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Revue de presse | Cuba ou l’obsession de Trump de paraître fort - L'Echo",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNzRxS3pEcC1OT19JTk5EeHdCbXNDLXNuM0x1RGE0a0RzeEQtSzFBdnRVNHRaTTdNV0FTTFlqRHJINTJEQl85aTBnejQ1QTZDVGlDSjRDLVBUeGoyd082Q1BmVlRkNG1BUGNOOTItYVRONl9NelRGNmpkZGZheW1GQUZYemw5anlHTktBdmtXeHhaZ0E4dlBqQ0pwcG1NQUtkZEhvNzllVGFYdWxrUW5Ob05qaUo3LXZ5?oc=5",
+        "source": "lecho",
+        "name_only": true
+      },
+      {
+        "title": "DIRECT – Attaque contre Cuba : Trump serait-il passé à l’offensive pour défendre une de ses résidences en Floride ? De nouvelles révélations faites",
+        "url": "https://www.dhnet.be/actu/monde/2026/12/30/direct-attaque-contre-cuba-trump-rejette-sur-liran-la-responsabilite-de-son-offensive-NIZUZG3BDFEUJINTXAT5KPH7HM/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump enfreint-il la Constitution avec son nouveau business ? “Transformer la présidence en sa tirelire personnelle”",
+        "url": "https://www.dhnet.be/actu/monde/2026/12/30/donald-trump-enfreint-il-la-constitution-avec-son-nouveau-business-transformer-la-presidence-en-sa-tirelire-personnelle-RNCIQUQZYVHDHOG6KYF5TFPRBI/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "Trump qualifie d’« extrêmement bonnes » les discussions avec Cuba : le point sur la situation - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOGJ5bUlnNDVjNjlkZDVhYWgxTllmYWJHSlpFZm5RcXg1M3RBdzZ6YkNYdlZsSzJNTmEwVFB4Q0JsX1BPNXlwZC1OVEtsUmRYOTBWaW9MbUpiNDJPXzhNNEFIY0VnZk9wenQ2eTBDYk0tSzUydmw2YzgxNF9NbVhySWFHYXRvQnA3YmhHU2NtSTdqVC1ZOGxVay1OMjFvMzRzWkhLc08weTA3Q2NsMkRZc0o0OElXQVk5OS16Vi1JSDFDelE?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      },
+      {
+        "title": "Les États-Unis en pourparlers avec Cuba après les frappes, affirme Trump - L'Avenir",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRFVrY2tadVhsV3hDdVA1RFdNT0E4S2liWFRXVHQ1YTlVQVJvclg2NzhLTEtQX2xSVUFvVThxTVNSTUl2cVZBLTFpU1FFdWEzSTJGdzhka3VRRGtuUjZ6YlpBV3hwU2dSblA1UnI3M2tIUFlldVBNalUyWWtBYkNyekItZzNQYUs4dDFIMExfUndBUTVrR2lUMGstQUhQT2R5WUxTSHlnWU5VLUVMLVNOa1lJRVA0QmZfRUFYMEt6RQ?oc=5",
+        "source": "lavenir_g",
+        "name_only": true
+      },
+      {
+        "title": "« Des discussions extrêmement bonnes » : Trump évoque les échanges de Rubio avec Cuba - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTFRUUzZlRHNsN3d1eFlFVXZkUkhoMXlodGFYZ3JlMlFGTENMbmZxcmo2UWNJN09tN3RKT0xwdWRqUzB1NG5kVzl0cmhoc2xXOFYtaHJibnRYRXpCeXoyYUtvRzRycUNhdWl0dmNwYnBia3FtV2kwZ05KM1d4cF9aSlA5aTNuZEFhd2NMVEc3NFdpR3RRb2Nlbm1FT2ZUalBWRUJ2Rm53VS1BbnE0LWM0dG16aTZkV19qOWJ3LWxvaVA0YWZxaXU2TUVLSWdrTl9YZGo1YmxqdzJjVWZTM1BfNkFibw?oc=5",
+        "source": "rtl_g",
+        "name_only": true
+      }
+    ],
+    "wide_matches": [
+      {
+        "title": "JD Vance blijft stil na aanval op Cuba: speculatie over verdeeldheid in Trumps entourage groeit - De Morgen",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeEExVEo3Mm1na296WU1HakEtZUdWN05meXRVMkdrT2FzbEVNUFd6SGF5cmlNV2JIdzVZNXJFLTlCZGZCWEVIYnpaOF9lcUZ0ODVWVC1pZGVHMmlidFdYSV9VcE1IVTdGZlNUOG5PbHRaUGdrMlJVNHUwY3hSM3lsY3otZXdIYkdxakxELWx3R1p0NXNBWTFka1VwdGFtc0J3M21TdkVIeUFaeC1LVHNOaEFTaDNYY2g5V29VeVVZbzhkbzAxclA0M3Flc3dBTHBx?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "“Israëlische inlichtingendiensten waarschuwden Trump voor mogelijke aanval met Iraanse drones vanuit Cuba op Mar-a-lago” - HLN",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRE1OY0Q2VFdJdFpja1BHRXNLQlFKNTktVGlTR1dxMDA2UEd0MUxrVE1MUVdUeHJaSlpKN3VBdWhMQ1JyOFZabnNremZURXdqczVWRFBIMkl3bDdpVloyb1g4RWZ4cVBCMHhoaENwWXN6ck4yWjV1Rlg4MG9jUXFwd2p3UmtQU1djQ1IyQVh0MHV0b0dMQm03SEp2UHVpRDh6RGRZLVJFODlfMHpTYk1UcXBrMnZNbW01UFpwU0pBOVh3Wlg4U29MbzJXY0haZlRycE1aQS1NYnFjTDFYNTIwTzl3VWFwLTR4Vmc?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "EN DIRECT - Attaque contre Cuba: Trump se sentait-il menacé? De nouvelles révélations faites - La Libre.be",
+        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVVZkRkRjRVFLWldpNmpha2t3ZGpMSFNLaUI4QTVQV1NHNWhpODYyYzh6ejdSb1puMk5BemRSckJNWGdqMjcwcmJuT3A0NmYtdDhTRTlXekRSWW80NWxrNVdWWTQ3M0JlTDA4blRjT0kybmtKU0JJMnRVRm0zTnM3SF80dWNUeFFnTlFIYVVNeV9ZTnNnTVF5bnRNS0VJTE53TkxWbUViVVp2OEhxazhHVktucmNXOGp2MGs4eWVMeERCenlYc24tMlNlanAzaEpzX1dTUkJTQ1BtLS1WdGRoazkzWENlRjFqcWVSUXk4QnUzRmhjTi1ENFRvMVdfbFE?oc=5",
+        "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "Trump accusé d'enfreindre la Constitution avec un nouveau business: \"Une tentative de transformer la présidence en sa tirelire personnelle\" - La Libre.be",
+        "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNakgyX0oyQnZsODlGVmVHNDUtMXNOUnY3SFJ5dVA4WnMxVHcwYmFjSVdJb0FnZkV6UGd0djJMeDN4YU9wVy1pLUVxdkxpeFBRSmtoaHBDWUZsa3FFbTByTjVnQ3h5bTFaeFB4OU96WFNkWF9vVVd1NGNDaFdiTTNHckhyXzdFZ2hXWFhIVXBTRzJhVlJkVmlNQThxNVJrM0hpY1QzQ3V4WVRwWlF1ZmhhZWJPYmZGa2tKR0Zrd3dQOW5BX1hrampSck95cTdTa1JWbW1GY2tvdDZaSzJOSjVDS1I1UU8xZld6UWtCM01YckxxbU1FeGF5Tm1qZnNCT1VmZ3dyN3BsWVk1U1ItREk2MThEZ3EyVXN4VUxMRllFdjVaLUdWU3NfdWVISVpHNHpLRzJzaENRdUV2T3hJdXhn?oc=5",
+        "source": "google_fr_business",
+        "name_only": true
+      },
+      {
+        "title": "Trump valt Cuba aan, Rubio ruikt zijn hoofdprijs: hoe twee mannen aan hun politieke erfenis werken",
+        "url": "https://www.demorgen.be/nieuws/trump-valt-cuba-aan-rubio-ruikt-zijn-hoofdprijs-hoe-twee-mannen-aan-hun-politieke-erfenis-werken~b8a9f7dd/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "LIVE CUBA. Donald Trump: “We voeren dagelijkse gesprekken met Cuba”",
+        "url": "https://www.gva.be/buitenland/live-cuba.-donald-trump-we-voeren-dagelijkse-gesprekken-met-cuba/166787636.html",
+        "source": "gva",
+        "name_only": true
+      },
+      {
+        "title": "LIVE CUBA. Donald Trump: “We voeren dagelijkse gesprekken met Cuba”",
+        "url": "https://www.hbvl.be/buitenland/live-cuba.-donald-trump-we-voeren-dagelijkse-gesprekken-met-cuba/166788038.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "L'Arménie choisit un groupe français pour la conception de la \"Trump Route for International Peace and Prosperity\"",
+        "url": "https://www.lalibre.be/economie/entreprises-startup/2026/12/30/larmenie-choisit-un-groupe-francais-pour-la-conception-de-la-trump-route-for-international-peace-and-prosperity-3VTTEHCMKNAFVHEF3IHJ45SFB4/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Trump accusé d'enfreindre la Constitution avec un nouveau business: \"Une tentative de transformer la présidence en sa tirelire personnelle\"",
+        "url": "https://www.lalibre.be/economie/conjoncture/2026/12/30/trump-accuse-denfreindre-la-constitution-avec-un-nouveau-business-une-tentative-de-transformer-la-presidence-en-sa-tirelire-personnelle-E7FJP4L74FFANAPTTV4F77OKMU/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "EN DIRECT - Attaque contre Cuba: Trump se sentait-il menacé? De nouvelles révélations faites",
+        "url": "https://www.lalibre.be/international/amerique/2026/12/30/en-direct-attaque-contre-cuba-trump-porte-de-nouvelles-accusations-et-incrimine-liran-MX7OYGHSFZCJ7FLE5JW2VQJ3ZE/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Revue de presse | Cuba ou l’obsession de Trump de paraître fort - L'Echo",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNzRxS3pEcC1OT19JTk5EeHdCbXNDLXNuM0x1RGE0a0RzeEQtSzFBdnRVNHRaTTdNV0FTTFlqRHJINTJEQl85aTBnejQ1QTZDVGlDSjRDLVBUeGoyd082Q1BmVlRkNG1BUGNOOTItYVRONl9NelRGNmpkZGZheW1GQUZYemw5anlHTktBdmtXeHhaZ0E4dlBqQ0pwcG1NQUtkZEhvNzllVGFYdWxrUW5Ob05qaUo3LXZ5?oc=5",
+        "source": "lecho",
+        "name_only": true
+      },
+      {
+        "title": "DIRECT – Attaque contre Cuba : Trump serait-il passé à l’offensive pour défendre une de ses résidences en Floride ? De nouvelles révélations faites",
+        "url": "https://www.dhnet.be/actu/monde/2026/12/30/direct-attaque-contre-cuba-trump-rejette-sur-liran-la-responsabilite-de-son-offensive-NIZUZG3BDFEUJINTXAT5KPH7HM/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump enfreint-il la Constitution avec son nouveau business ? “Transformer la présidence en sa tirelire personnelle”",
+        "url": "https://www.dhnet.be/actu/monde/2026/12/30/donald-trump-enfreint-il-la-constitution-avec-son-nouveau-business-transformer-la-presidence-en-sa-tirelire-personnelle-RNCIQUQZYVHDHOG6KYF5TFPRBI/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "Trump qualifie d’« extrêmement bonnes » les discussions avec Cuba : le point sur la situation - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOGJ5bUlnNDVjNjlkZDVhYWgxTllmYWJHSlpFZm5RcXg1M3RBdzZ6YkNYdlZsSzJNTmEwVFB4Q0JsX1BPNXlwZC1OVEtsUmRYOTBWaW9MbUpiNDJPXzhNNEFIY0VnZk9wenQ2eTBDYk0tSzUydmw2YzgxNF9NbVhySWFHYXRvQnA3YmhHU2NtSTdqVC1ZOGxVay1OMjFvMzRzWkhLc08weTA3Q2NsMkRZc0o0OElXQVk5OS16Vi1JSDFDelE?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      },
+      {
+        "title": "Les États-Unis en pourparlers avec Cuba après les frappes, affirme Trump - L'Avenir",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRFVrY2tadVhsV3hDdVA1RFdNT0E4S2liWFRXVHQ1YTlVQVJvclg2NzhLTEtQX2xSVUFvVThxTVNSTUl2cVZBLTFpU1FFdWEzSTJGdzhka3VRRGtuUjZ6YlpBV3hwU2dSblA1UnI3M2tIUFlldVBNalUyWWtBYkNyekItZzNQYUs4dDFIMExfUndBUTVrR2lUMGstQUhQT2R5WUxTSHlnWU5VLUVMLVNOa1lJRVA0QmZfRUFYMEt6RQ?oc=5",
+        "source": "lavenir_g",
+        "name_only": true
+      },
+      {
+        "title": "« Des discussions extrêmement bonnes » : Trump évoque les échanges de Rubio avec Cuba - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTFRUUzZlRHNsN3d1eFlFVXZkUkhoMXlodGFYZ3JlMlFGTENMbmZxcmo2UWNJN09tN3RKT0xwdWRqUzB1NG5kVzl0cmhoc2xXOFYtaHJibnRYRXpCeXoyYUtvRzRycUNhdWl0dmNwYnBia3FtV2kwZ05KM1d4cF9aSlA5aTNuZEFhd2NMVEc3NFdpR3RRb2Nlbm1FT2ZUalBWRUJ2Rm53VS1BbnE0LWM0dG16aTZkV19qOWJ3LWxvaVA0YWZxaXU2TUVLSWdrTl9YZGo1YmxqdzJjVWZTM1BfNkFibw?oc=5",
+        "source": "rtl_g",
+        "name_only": true
+      }
+    ],
+    "comparisons": {
+      "trump": 11,
+      "putin": 3,
+      "macron": 0,
+      "netanyahu": 1,
+      "zelensky": 3,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 2,
+      "bouchez": 0,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 2,
+      "francken": 5,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "wide_comparisons": {
+      "trump": 16,
+      "putin": 4,
+      "macron": 0,
+      "netanyahu": 4,
+      "zelensky": 4,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 3,
+      "bouchez": 0,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 3,
+      "francken": 6,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "themes": {
+      "war": 20,
+      "crime": 21,
+      "eu": 20,
+      "politics": 13,
+      "be_gov": 17,
+      "culture": 8,
+      "tech": 10,
+      "economy": 16,
+      "sports": 22,
+      "health": 3,
+      "climate": 4,
+      "migration": 1,
+      "education": 1,
+      "weather": 11
+    },
+    "wide_themes": {
+      "war": 30,
+      "crime": 24,
+      "eu": 25,
+      "politics": 25,
+      "be_gov": 22,
+      "culture": 11,
+      "tech": 19,
+      "economy": 23,
+      "sports": 36,
+      "health": 4,
+      "climate": 6,
+      "migration": 2,
+      "education": 1,
+      "weather": 15
+    }
   }
 ]
