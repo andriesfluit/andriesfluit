@@ -158709,5 +158709,754 @@
       "education": 3,
       "weather": 26
     }
+  },
+  {
+    "date": "2026-12-31",
+    "generated_at": "2026-12-31T12:31:10+01:00",
+    "last_checked_at": "2026-12-31T12:31:10+01:00",
+    "total_articles": 522,
+    "trump_articles": 24,
+    "percentage": 4.6,
+    "core_percentage": 4.6,
+    "core_percentage_name": 4.6,
+    "trump_articles_expanded": 24,
+    "core_percentage_expanded": 4.6,
+    "indirect_references": 0,
+    "wide_total_articles": 738,
+    "wide_trump_articles": 34,
+    "wide_percentage": 4.6,
+    "wide_trump_articles_expanded": 34,
+    "wide_percentage_expanded": 4.6,
+    "macro_percentage": 4.8,
+    "qualifying_outlets": 25,
+    "core_outlets_total": 19,
+    "core_outlets_active": 18,
+    "active_core_fraction": 0.947,
+    "cross_outlet_dup_headlines": 40,
+    "cross_outlet_dup_groups": 20,
+    "cross_outlet_dup_rate": 7.7,
+    "zone": "soaked",
+    "label": "The zone is soaked",
+    "narrative": "Alone out-mentions the sixteen other figures combined.",
+    "rank": 1,
+    "n_people": 17,
+    "dominance": 1.14,
+    "breadth": 0.83,
+    "deviation": 2.3,
+    "smoothed_pct": 4.03,
+    "assessment_method": "composite",
+    "thresholds_version": "natural-breakpoints-2026-07-11",
+    "pattern_version": "s-genitive-2026-07-11",
+    "theme_rank": 2,
+    "n_themes": 15,
+    "sources": {
+      "google_nl": {
+        "fetched": 34,
+        "today": 30,
+        "kept": 30,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 3.33
+      },
+      "google_fr": {
+        "fetched": 34,
+        "today": 20,
+        "kept": 20,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 5.0
+      },
+      "google_nl_politics": {
+        "fetched": 41,
+        "today": 4,
+        "kept": 4,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 25.0
+      },
+      "google_nl_world": {
+        "fetched": 70,
+        "today": 21,
+        "kept": 17,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 11.76
+      },
+      "google_nl_business": {
+        "fetched": 70,
+        "today": 27,
+        "kept": 23,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_tech": {
+        "fetched": 45,
+        "today": 9,
+        "kept": 6,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_sport": {
+        "fetched": 70,
+        "today": 26,
+        "kept": 22,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_politics": {
+        "fetched": 29,
+        "today": 5,
+        "kept": 5,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 20.0
+      },
+      "google_fr_world": {
+        "fetched": 68,
+        "today": 9,
+        "kept": 6,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_business": {
+        "fetched": 70,
+        "today": 19,
+        "kept": 18,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 11.11
+      },
+      "vrt": {
+        "fetched": 50,
+        "today": 25,
+        "kept": 25,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 4.0
+      },
+      "standaard": {
+        "fetched": 100,
+        "today": 49,
+        "kept": 29,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "hln": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 30,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 3.33
+      },
+      "demorgen": {
+        "fetched": 29,
+        "today": 21,
+        "kept": 21,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 9.52
+      },
+      "nieuwsblad": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.0
+      },
+      "gva": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 4.0
+      },
+      "hbvl": {
+        "fetched": 50,
+        "today": 49,
+        "kept": 49,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 4.08
+      },
+      "knack": {
+        "fetched": 100,
+        "today": 31,
+        "kept": 31,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 3.23
+      },
+      "sporza": {
+        "fetched": 20,
+        "today": 8,
+        "kept": 8,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bruzz": {
+        "fetched": 100,
+        "today": 7,
+        "kept": 7,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtbf": {
+        "fetched": 20,
+        "today": 14,
+        "kept": 14,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lalibre": {
+        "fetched": 100,
+        "today": 30,
+        "kept": 30,
+        "trump": 5,
+        "trump_expanded": 5,
+        "share": 16.67
+      },
+      "lecho": {
+        "fetched": 100,
+        "today": 29,
+        "kept": 27,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 7.41
+      },
+      "dhnet": {
+        "fetched": 100,
+        "today": 53,
+        "kept": 53,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 3.77
+      },
+      "septsursept": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 30,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 6.67
+      },
+      "bx1": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "detijd_g": {
+        "fetched": 100,
+        "today": 29,
+        "kept": 24,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 4.17
+      },
+      "lesoir_g": {
+        "fetched": 100,
+        "today": 48,
+        "kept": 41,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.44
+      },
+      "sudinfo_g": {
+        "fetched": 100,
+        "today": 15,
+        "kept": 12,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lavenir_g": {
+        "fetched": 100,
+        "today": 22,
+        "kept": 22,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 4.55
+      },
+      "rtl_g": {
+        "fetched": 100,
+        "today": 24,
+        "kept": 21,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 4.76
+      },
+      "trends_g": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "tendances_g": {
+        "fetched": 100,
+        "today": 17,
+        "kept": 13,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 7.69
+      }
+    },
+    "core_sources": [
+      "demorgen",
+      "detijd_g",
+      "dhnet",
+      "hbvl",
+      "hln",
+      "knack",
+      "lalibre",
+      "lavenir_g",
+      "lecho",
+      "lesoir_g",
+      "nieuwsblad",
+      "rtbf",
+      "rtl_g",
+      "septsursept",
+      "standaard",
+      "sudinfo_g",
+      "tendances_g",
+      "trends_g",
+      "vrt"
+    ],
+    "matches": [
+      {
+        "title": "Valse WK-babes, een levende Epstein en Trump als Jezus: deze 10 AI-beelden gingen in 2026 viraal",
+        "url": "https://vrtnws.be/p.XEVwopQje",
+        "source": "vrt",
+        "name_only": true
+      },
+      {
+        "title": "Iran waarschuwt na berichten dat Trump opnieuw aanval overweegt: “Meer dan ooit klaar voor oorlog”",
+        "url": "https://www.hln.be/buitenland/iran-waarschuwt-na-berichten-dat-trump-opnieuw-aanval-overweegt-meer-dan-ooit-klaar-voor-oorlog~a99e0324/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "Live - ‘Trump overweegt nieuwe grootschalige aanval op Iran’, Amerikaanse regering verdeeld over nut nieuw militair ingrijpen",
+        "url": "https://www.demorgen.be/snelnieuws/live-axios-vs-hebben-geheime-en-tamelijk-wanhopige-brief-geschreven-aan-iran-met-vraag-om-weer-te-praten~be9c4f82/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Live - CNN: CIA-analyse wapens Cuba weerspreekt rechtvaardiging Trump • Geen formele onderhandelingen met VS bezig, zegt Cuba",
+        "url": "https://www.demorgen.be/nieuws/live-cnn-cia-analyse-wapens-cuba-weerspreekt-rechtvaardiging-trump-geen-formele-onderhandelingen-met-vs-bezig-zegt-cuba~b4378a07/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "LIVE VS. Trump verbiedt Chinese auto’s op Amerikaanse markt tot minstens 2042",
+        "url": "https://www.nieuwsblad.be/buitenland/live-vs.-trump-verbiedt-chinese-autos-op-amerikaanse-markt-tot-minstens-2042/27528053.html",
+        "source": "nieuwsblad",
+        "name_only": true
+      },
+      {
+        "title": "LIVE CUBA. CIA trekt beweringen Trump in twijfel: “Cubaanse drones kunnen VS niet bereiken” - VS adviseert landgenoten om Cuba te verlaten of zich schuil te houden",
+        "url": "https://www.hbvl.be/buitenland/live-cuba.-cia-trekt-beweringen-trump-in-twijfel-cubaanse-drones-kunnen-vs-niet-bereiken-vs-adviseert-landgenoten-om-cuba-te-verlaten-of-zich-schuil-te-houden/166788038.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "LIVE MIDDEN-OOSTEN. “Trump overweegt nieuwe grootschalige aanval op Iran”",
+        "url": "https://www.hbvl.be/buitenland/live-midden-oosten.-trump-overweegt-nieuwe-grootschalige-aanval-op-iran/159603018.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "‘Trump overweegt nieuwe grootschalige aanval op Iran’ - Trends.be",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQmwyRXFIYWZWczJ0VVdvX3ljTTBXQVJtMXFHTExGVHQtQzd2YmdMLVdJbkdmeXptb3Y2WTJkd1V3LWFnaTFPbm9XZzc3aW13elMtTy1jaWpsbFFJUU1Ma1EwOWxHM29PbWk3SWtrcVdleVRaZ0dnR2tOa0VsbUlxUHE4cUhDUTZXU09EVi1hZGxiZFpWZWQ4eVd3VVpmaGRwUHF5QWVEa1lEMFU?oc=5",
+        "source": "knack",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump prend une décision radicale pour protéger l'industrie automobile américaine",
+        "url": "https://www.lalibre.be/economie/entreprises-startup/2026/12/31/donald-trump-prend-une-decision-radicale-pour-proteger-lindustrie-automobile-americaine-NIYEB7WJPVAEJEDZY7MQY56AZ4/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "IA, climat, Macron, Xi Jinping, Trump… Les grands gagnants et perdants de La Libre en 2026",
+        "url": "https://www.lalibre.be/international/2026/12/31/ia-climat-macron-xi-jinping-trump-les-grands-gagnants-et-perdants-de-la-libre-en-2026-ADJX3UUYXRF6JFGHINWRBQZG5Y/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Le pétrole s'envole de plus de 5% alors que Donald Trump envisage de lancer une nouvelle série de frappes contre l'Iran",
+        "url": "https://www.lalibre.be/economie/conjoncture/2026/12/31/le-petrole-senvole-de-plus-de-5-alors-que-donald-trump-envisage-de-lancer-une-nouvelle-serie-de-frappes-contre-liran-2YV5PDXDKNCRRJPUQ2ZCWWKJXQ/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump repasse à l'attaque avec des droits de douane de 15 % : un métal stratégique voit son prix s'envoler",
+        "url": "https://www.lalibre.be/economie/conjoncture/2026/12/31/donald-trump-impose-de-nouveaux-droits-de-douane-a-partir-du-1er-janvier-un-metal-strategique-voit-son-prix-senvoler-DRMMP6MLWJEGJHXBGZMSP3CGZU/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump prêt à frapper à nouveau l'Iran ? Une réunion à Mar-a-Lago relance les inquiétudes",
+        "url": "https://www.lalibre.be/international/moyen-orient/iran/2026/12/31/donald-trump-pret-a-frapper-a-nouveau-liran-une-reunion-a-mar-a-lago-relance-les-inquietudes-QSWJIXKJW5HBDFTLBA2QXXGMJQ/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump proclame des droits de douane de 15% sur le cuivre affiné - L'Echo",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOG53dzg1aFBod1VnTXRGYjFtWms1VHg4eDRVeG9WZEdjQVZTcTB0bjFaYzlIeG1jTm8xMS1McHVpVGtUU1RJcTJlNkFYbU1RQURRSmNqYzZfYjB5WUFlMGREVTV1a0FHVVdrMXFZNVdxdXBHYTVWc2xzaXdoOHNvblY1UjJKaVJyNTVCclU2UThLNVFfY25KaWl1ZFYwbFQtd1JlSVpDR05NWjRsZXZUOWhKSGJuX2tZamZDYWxib0o0UjBSb1daZjNhLXg?oc=5",
+        "source": "lecho",
+        "name_only": true
+      },
+      {
+        "title": "Revue de presse | Cuba ou l’obsession de Trump de paraître fort - L'Echo",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNzRxS3pEcC1OT19JTk5EeHdCbXNDLXNuM0x1RGE0a0RzeEQtSzFBdnRVNHRaTTdNV0FTTFlqRHJINTJEQl85aTBnejQ1QTZDVGlDSjRDLVBUeGoyd082Q1BmVlRkNG1BUGNOOTItYVRONl9NelRGNmpkZGZheW1GQUZYemw5anlHTktBdmtXeHhaZ0E4dlBqQ0pwcG1NQUtkZEhvNzllVGFYdWxrUW5Ob05qaUo3LXZ5?oc=5",
+        "source": "lecho",
+        "name_only": true
+      },
+      {
+        "title": "Trump interdit la vente de voitures chinoises aux États-Unis pour une période de 15 ans: \"On risque une extinction pour notre industrie automobile\"",
+        "url": "https://www.dhnet.be/actu/monde/2026/12/31/trump-interdit-la-vente-de-voitures-chinoises-aux-etats-unis-pour-une-periode-de-15-ans-on-risque-une-extinction-pour-notre-industrie-automobile-MAEOV45TKZE7JKGOZOHLTUITAE/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "Alors que les négociations sont au point mort, Donald Trump envisagerait une nouvelle salve de frappes sur l'Iran",
+        "url": "https://www.dhnet.be/actu/monde/2026/12/31/alors-que-les-negociations-sont-au-point-mort-donald-trump-envisagerait-une-nouvelle-salve-de-frappes-sur-liran-RZWQ6XQZPRHJXEUGCIGORSNW4E/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "L’Iran “prêt” à “faire face” après les nouvelles menaces de Trump",
+        "url": "https://www.7sur7.be/monde/liran-pret-a-faire-face-apres-les-nouvelles-menaces-de-trump~a8fabb59/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "Trump interdit la vente de voitures chinoises aux États-Unis",
+        "url": "https://www.7sur7.be/economie/trump-interdit-la-vente-de-voitures-chinoises-aux-etats-unis~ac1d0965/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "Vooruitblik 2027 | Buitenland | Domineren Trump, Poetin en Xi ook volgend jaar? En hoe zal Europa daarop reageren? - De Tijd",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdlpzbi1UYjN2V2pxZ0lYU21Mb1JtY21xbGVyenZXRzJfaXdlT0dFSzNCSzNjOWlGMk1NSU91TTJqc0hUUTJPcTJoblExVVl0RzBRQ3pGRDdEWDEtakhWc0dEM0MwdnBDOFVwZkhYTjZ6bElZN1IzQ2h4RG5yZG5oeXFvbWwtMVktcmhwY29aRmVXclpwa2pRT2wzVHdJWldpVTg2TktzTzRLQjlJUHBzbWtsd09RWE5naFktLXRjYjlieEZBazg5enhkdjJhSXNESE1aM2tqamJUNk5VdDFoX0FuTE8?oc=5",
+        "source": "detijd_g",
+        "name_only": true
+      },
+      {
+        "title": "Trump envisage de nouvelles frappes sur l’Iran, selon les médias américains - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLWVkMDFZTmd5YXFRRkJJN19OYzA1NVhWZ2RtRkhCOGlLRG1vMWNPYjhHN1l3QUpEMnhCVVpvY1F0RXVJRFVNN2JoZFZiZmJBcFdMV3JMVXJOS2otX05KakR2VnhuQ0MwVlBneXRlMXVKS2dvczVwUUNLTWswM1RvZHZ4QXYtRndIZ0Q5aVJVWFNBNGc3OXZrMFB3cjBZcnRuSkhRUDF3alhPcmx6N2FEQnVsbkhfSTZ2M1dkSFl3?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      },
+      {
+        "title": "Trump signe une loi interdisant la vente de voitures chinoises aux États-Unis pour 15 ans - L'Avenir",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNHVtYjhuVDIxajNXMVVTYXhrVklQNFIySVExYlptVkE2SnptYTE4eGlMN184ZHFBOWxuVnJrVTNkTktsdW1rMFZIaVNtY2hHc0pzUFU3ak9Fbm9mX0FXdUZ4Y3FUZFNleHV2M19zWnZ1ZlhRQUplZEowSnJzb095aHJoRWVMX2JnUUk1OFpWeXBsbWlKeTNEb0tsUUtid1RMc1FnWEUtcE1hNnNVMVZ0dWJadG83Ujh5RnVvblEtLVI2cXFCQWxmYWNPSmpDSk1PT1VXQ201aHlIQTNJQWQwS1pYT1gzai13T1dMQy1naVBxQ0RCMkE?oc=5",
+        "source": "lavenir_g",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump ferme la porte aux voitures chinoises aux États-Unis pour au moins 15 ans - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxON09Ld3BPM0dHOFJMd2JlTU1LZ3JsSFZoTk1HYUN1bU1SbXlSeEhkZlFMVTRtRnBwLW1BcktiaW1fWi1vU28zYldwVGEySnR1T1M0U1BYUVpEZlpJRlQ4X1M2dlBCRHFHb1B1Ulo4cjF5WGFKb05neHd4bjEzdWdtaHFiVXMwNzl4eGlfbWpfcTg5eUN6blJ0UmFGOUV4M1RfbjR5NzFuOUdjZHpvWmNicG1xM0dqS014NE54MllJdVJMM2NXR2xlQndQNFFmdWo3Z2JoM2NYanF1U2hFYlNrcWY5dw?oc=5",
+        "source": "rtl_g",
+        "name_only": true
+      },
+      {
+        "title": "Le prix du cuivre s'envole après l'annonce de nouveaux droits de douane par Trump - Trends-Tendances",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ralJZMFBUUkJxd2drMzhBdVh1V29KRC1IaXNBWTlIVWhST0sxeFFBNHNIX1k2UUw3d0xKZXFPSnpaMnpybmRtN0wxUXRLMDB0UVljVkJPUm9LTmNfRWc5S0x4cHo?oc=5",
+        "source": "tendances_g",
+        "name_only": true
+      }
+    ],
+    "wide_matches": [
+      {
+        "title": "Zelfs CIA trekt beweringen van Trump in twijfel: “Cubaanse drones kunnen VS niet bereiken” - Nieuwsblad",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOVhSSk91aS1jTFBfLXRWdFBvY05YOG1fOHZ1T2dzeWJHUHgyWXdhX3lCRld1WXoxbWMxM2IwYW9MWFFEUlQ3X2FxRmRGLXdCMHplS2YwNWJaOHRVZjlqa1lTdXd4MURZOUJ6Vk16emF5LWRzMndpRVpjUGJTV3VfdnJfRmxvZFV4N1JwaXUwaG9ZY3F6UmFOVTY2dlhKTFZYbG5ka2s4Q3RJVmRfZ09HdkdST21iaEp0YW9FSHJiODZOYmE2a1A5emEzRWtLWjBvM1l0bi1n?oc=5",
+        "source": "google_nl",
+        "name_only": true
+      },
+      {
+        "title": "Alors que les négociations sont au point mort, Donald Trump envisagerait une nouvelle salve de frappes sur l'Iran - DHnet",
+        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQUkdrYXl4YURrVWpHRDFmMUdHNXhYRUY3Q2dMWG9ndDV0MUhJZFhtd1dkQWRYTkNEM2dCN3ZxOFh6R2tkeTlrSGFwX055NjZIeUpyaVlyOEJsYWNSZjNlZFdad1RhT1Y1c1dHY1hLRjFhTVZJa0RfcnI3OFdab1g0dmJJYmMtZDdtamJobHRIYllGczRVVDNlYm1hZXhJc21STndGeEV0bk5pV2R2MXlPeFllSTBOM3JqRlVKeGgwaEoxVUxMUm9fSDROQ3kzYnRpSVVZRkpwdE94VnJDQjJxRWprNlRqdDFXejF2aE1FOC1iMjZxbVpZTk5QV2xCbjlKaUxTMzZJQU9xem1idHhV?oc=5",
+        "source": "google_fr",
+        "name_only": true
+      },
+      {
+        "title": "“Trump overweegt Iran en Cuba opnieuw aan te vallen” - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbXpicURvbXN1bEFCXzdpQjlJSHBXVzJzTmlOSzZOWTczTlYzOV9PbGU2OU9ka1ZnNkpGeVZZME1CanJfUzJ5UHR2UGNkRUR3X0FHRUhLWkdYbmhpNlBRV2k4Y0JGUFZ2MUplb3JYYTQzcEs0VDZIa0phVE5KRFBEaFd4N2U0N09aTFNyck91LWhnSVMtMWJmazBVMk01eXVIR3c?oc=5",
+        "source": "google_nl_politics",
+        "name_only": true
+      },
+      {
+        "title": "Cubaanse drones op Mar-a-Lago? Geheime Israëlische waarschuwing belandde vorig jaar al op tafel bij Trump - Nieuwsblad",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRTRrNEpVQmc2NE5iNW1WcjAyQS1aYlZ6N05NaW9GRjRFcG1fY3FtMW9hUlgzdWRVY2x1V3ZGeUJObFVnRWV4Uk83dDdLNTVla3NhbXBoUzhvOVVTaG8zZS1UNkJKa2RJLU00Qm5aWFRSbkxPLW1VQzdVcExpSnVKX0thWnZtS3otNE9XSS0ybDY3aHZRNnVLdEkwNUpGQWxGdUVRb0J6NFFzbU9qb3dOSFlwQ0xYc1hIa2tEUkF5OTFDOU4xQm9KVy1DYjhSem5kLVhkTUtpYkJFcUdqbWQwcklJOXhobEdUMENyaw?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "Van 'Pink Panther' in Parijs tot 'Trump als Jezus': 2026 in 10 AI-beelden - VRT",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNGI2QjhmSTJRenhUQk4tV24yZnlyN0hoUlppU2hScG9fSm9aQ3RGcHlic2R2djFvVGdVNFdVTFpLMUhGMEp4M0RPMHJJbGxUVkJzaVFRaEwyUVlfZUlvTGJOWlI3eDI1RHplSkpHZnRZUGNqcjFxM2tmNXVocm5YUkpWWjFzOEpEazI4MzVfYld0ZFZFanNMV1Nn?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "Trump oppose son veto à une loi protégeant des sites autochtones - La Presse",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNVE4dzVRd1FIVy1zMEREdnlSeVhyY3QyX1JPMkZxeVdkdndIOGk2dHV3bjlScjdQVzZuV2lCcXJOU2FXZEl4RG9tQXpCR2FWSnFxY1dPWkZZQmt5RnJaYUNhWVViWEpsOE03a1dmWFVFWlA5VXFZWFJma3U5VjJKMHBHYTB5WmZHXzNCYTVMb3hiTDl6NXJfa3VpWkxVYlA0SU1Pdk5wNGtNdlNjVk1naDh2OW1FLTQ1VlhkVm1DcjhLMTU5S1RV?oc=5",
+        "source": "google_fr_politics",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump prend une décision radicale pour protéger l'industrie automobile américaine - La Libre.be",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPczNRQ21la0xVS0hNTzNlV2w5dnFnMEZHd3I3YkotRWlYbjhkTnBMYWptUjYzQWtxUmRMMWRtSzQ3X2pwc0RKcGpXdjV4QklBeVBPeEw5LXNack01R0RQa2xCUFNfSVZRRzNMX0dROGdNcDlNTWtESV9Eck1uU1hWNWtLUWNFNHloNmRpd3JKTlVsd2pYbWZTYmJxMnlLTy0tQm5XNnJvT0hDYmpkR0Y4cXRqUjNuLTVLQzdKQXhTWl8wSEY2YWkzQm5oWkd0UXJtQ0NLUW1yQ2x0MlB0Z1k5Ymo2WVoyOEI0YzJ5ZlJWZUEtMUJuOURsMU5ETWU1eGhid3c?oc=5",
+        "source": "google_fr_business",
+        "name_only": true
+      },
+      {
+        "title": "« Cette décision vise clairement la Chine » : le cuivre bondit après l'annonce surprise de Trump d'une taxation à partir du 1er janvier - Les Echos",
+        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQQjBHTjdzZGtNS3A2bmVGcVJrV2pFSFZZLVdEdVVQMlJlR2hfRDk0LUpWRlJnX0RxRDVzZVVVZGZWOERzVUxFT2ZrdHZSOE8xVWtQdXVXNDd5SXllb3JCOXkwdV95WEg5Q3ZELVM4clNGanZWMXVKRHhpNWZkMnVTQXpLdWVIVWNzSHM0cDVQS1Q0UW5WRUZ3VmdjUXk3SlhPM1lXc192ZFpNYzFkZmc0dk1LeXdHQmd5VWRlWDg1N24tT2hQWm8xbDlhYmd1aDlDSnpNenFmX2piZ3FLZ3pRRXV2cnRUd1NKZ1VacVhoM3EyMkh0YUJxVHJGTzNtNkVFRmEwdV96Wl82RDYtNVpXWVoteWZhN3ZkWXdyX0xDVQ?oc=5",
+        "source": "google_fr_business",
+        "name_only": true
+      },
+      {
+        "title": "Valse WK-babes, een levende Epstein en Trump als Jezus: deze 10 AI-beelden gingen in 2026 viraal",
+        "url": "https://vrtnws.be/p.XEVwopQje",
+        "source": "vrt",
+        "name_only": true
+      },
+      {
+        "title": "Iran waarschuwt na berichten dat Trump opnieuw aanval overweegt: “Meer dan ooit klaar voor oorlog”",
+        "url": "https://www.hln.be/buitenland/iran-waarschuwt-na-berichten-dat-trump-opnieuw-aanval-overweegt-meer-dan-ooit-klaar-voor-oorlog~a99e0324/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "Live - ‘Trump overweegt nieuwe grootschalige aanval op Iran’, Amerikaanse regering verdeeld over nut nieuw militair ingrijpen",
+        "url": "https://www.demorgen.be/snelnieuws/live-axios-vs-hebben-geheime-en-tamelijk-wanhopige-brief-geschreven-aan-iran-met-vraag-om-weer-te-praten~be9c4f82/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Live - CNN: CIA-analyse wapens Cuba weerspreekt rechtvaardiging Trump • Geen formele onderhandelingen met VS bezig, zegt Cuba",
+        "url": "https://www.demorgen.be/nieuws/live-cnn-cia-analyse-wapens-cuba-weerspreekt-rechtvaardiging-trump-geen-formele-onderhandelingen-met-vs-bezig-zegt-cuba~b4378a07/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "LIVE VS. Trump verbiedt Chinese auto’s op Amerikaanse markt tot minstens 2042",
+        "url": "https://www.nieuwsblad.be/buitenland/live-vs.-trump-verbiedt-chinese-autos-op-amerikaanse-markt-tot-minstens-2042/27528053.html",
+        "source": "nieuwsblad",
+        "name_only": true
+      },
+      {
+        "title": "Zelfs CIA trekt beweringen van Trump in twijfel: “Cubaanse drones kunnen VS niet bereiken”",
+        "url": "https://www.gva.be/buitenland/zelfs-cia-trekt-beweringen-van-trump-in-twijfel-cubaanse-drones-kunnen-vs-niet-bereiken/166913362.html",
+        "source": "gva",
+        "name_only": true
+      },
+      {
+        "title": "LIVE CUBA. CIA trekt beweringen Trump in twijfel: “Cubaanse drones kunnen VS niet bereiken” - VS adviseert landgenoten om Cuba te verlaten of zich schuil te houden",
+        "url": "https://www.gva.be/buitenland/live-cuba.-cia-trekt-beweringen-trump-in-twijfel-cubaanse-drones-kunnen-vs-niet-bereiken-vs-adviseert-landgenoten-om-cuba-te-verlaten-of-zich-schuil-te-houden/166787636.html",
+        "source": "gva",
+        "name_only": true
+      },
+      {
+        "title": "LIVE CUBA. CIA trekt beweringen Trump in twijfel: “Cubaanse drones kunnen VS niet bereiken” - VS adviseert landgenoten om Cuba te verlaten of zich schuil te houden",
+        "url": "https://www.hbvl.be/buitenland/live-cuba.-cia-trekt-beweringen-trump-in-twijfel-cubaanse-drones-kunnen-vs-niet-bereiken-vs-adviseert-landgenoten-om-cuba-te-verlaten-of-zich-schuil-te-houden/166788038.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "LIVE MIDDEN-OOSTEN. “Trump overweegt nieuwe grootschalige aanval op Iran”",
+        "url": "https://www.hbvl.be/buitenland/live-midden-oosten.-trump-overweegt-nieuwe-grootschalige-aanval-op-iran/159603018.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "‘Trump overweegt nieuwe grootschalige aanval op Iran’ - Trends.be",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQmwyRXFIYWZWczJ0VVdvX3ljTTBXQVJtMXFHTExGVHQtQzd2YmdMLVdJbkdmeXptb3Y2WTJkd1V3LWFnaTFPbm9XZzc3aW13elMtTy1jaWpsbFFJUU1Ma1EwOWxHM29PbWk3SWtrcVdleVRaZ0dnR2tOa0VsbUlxUHE4cUhDUTZXU09EVi1hZGxiZFpWZWQ4eVd3VVpmaGRwUHF5QWVEa1lEMFU?oc=5",
+        "source": "knack",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump prend une décision radicale pour protéger l'industrie automobile américaine",
+        "url": "https://www.lalibre.be/economie/entreprises-startup/2026/12/31/donald-trump-prend-une-decision-radicale-pour-proteger-lindustrie-automobile-americaine-NIYEB7WJPVAEJEDZY7MQY56AZ4/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "IA, climat, Macron, Xi Jinping, Trump… Les grands gagnants et perdants de La Libre en 2026",
+        "url": "https://www.lalibre.be/international/2026/12/31/ia-climat-macron-xi-jinping-trump-les-grands-gagnants-et-perdants-de-la-libre-en-2026-ADJX3UUYXRF6JFGHINWRBQZG5Y/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Le pétrole s'envole de plus de 5% alors que Donald Trump envisage de lancer une nouvelle série de frappes contre l'Iran",
+        "url": "https://www.lalibre.be/economie/conjoncture/2026/12/31/le-petrole-senvole-de-plus-de-5-alors-que-donald-trump-envisage-de-lancer-une-nouvelle-serie-de-frappes-contre-liran-2YV5PDXDKNCRRJPUQ2ZCWWKJXQ/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump repasse à l'attaque avec des droits de douane de 15 % : un métal stratégique voit son prix s'envoler",
+        "url": "https://www.lalibre.be/economie/conjoncture/2026/12/31/donald-trump-impose-de-nouveaux-droits-de-douane-a-partir-du-1er-janvier-un-metal-strategique-voit-son-prix-senvoler-DRMMP6MLWJEGJHXBGZMSP3CGZU/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump prêt à frapper à nouveau l'Iran ? Une réunion à Mar-a-Lago relance les inquiétudes",
+        "url": "https://www.lalibre.be/international/moyen-orient/iran/2026/12/31/donald-trump-pret-a-frapper-a-nouveau-liran-une-reunion-a-mar-a-lago-relance-les-inquietudes-QSWJIXKJW5HBDFTLBA2QXXGMJQ/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump proclame des droits de douane de 15% sur le cuivre affiné - L'Echo",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOG53dzg1aFBod1VnTXRGYjFtWms1VHg4eDRVeG9WZEdjQVZTcTB0bjFaYzlIeG1jTm8xMS1McHVpVGtUU1RJcTJlNkFYbU1RQURRSmNqYzZfYjB5WUFlMGREVTV1a0FHVVdrMXFZNVdxdXBHYTVWc2xzaXdoOHNvblY1UjJKaVJyNTVCclU2UThLNVFfY25KaWl1ZFYwbFQtd1JlSVpDR05NWjRsZXZUOWhKSGJuX2tZamZDYWxib0o0UjBSb1daZjNhLXg?oc=5",
+        "source": "lecho",
+        "name_only": true
+      },
+      {
+        "title": "Revue de presse | Cuba ou l’obsession de Trump de paraître fort - L'Echo",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNzRxS3pEcC1OT19JTk5EeHdCbXNDLXNuM0x1RGE0a0RzeEQtSzFBdnRVNHRaTTdNV0FTTFlqRHJINTJEQl85aTBnejQ1QTZDVGlDSjRDLVBUeGoyd082Q1BmVlRkNG1BUGNOOTItYVRONl9NelRGNmpkZGZheW1GQUZYemw5anlHTktBdmtXeHhaZ0E4dlBqQ0pwcG1NQUtkZEhvNzllVGFYdWxrUW5Ob05qaUo3LXZ5?oc=5",
+        "source": "lecho",
+        "name_only": true
+      },
+      {
+        "title": "Trump interdit la vente de voitures chinoises aux États-Unis pour une période de 15 ans: \"On risque une extinction pour notre industrie automobile\"",
+        "url": "https://www.dhnet.be/actu/monde/2026/12/31/trump-interdit-la-vente-de-voitures-chinoises-aux-etats-unis-pour-une-periode-de-15-ans-on-risque-une-extinction-pour-notre-industrie-automobile-MAEOV45TKZE7JKGOZOHLTUITAE/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "Alors que les négociations sont au point mort, Donald Trump envisagerait une nouvelle salve de frappes sur l'Iran",
+        "url": "https://www.dhnet.be/actu/monde/2026/12/31/alors-que-les-negociations-sont-au-point-mort-donald-trump-envisagerait-une-nouvelle-salve-de-frappes-sur-liran-RZWQ6XQZPRHJXEUGCIGORSNW4E/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "L’Iran “prêt” à “faire face” après les nouvelles menaces de Trump",
+        "url": "https://www.7sur7.be/monde/liran-pret-a-faire-face-apres-les-nouvelles-menaces-de-trump~a8fabb59/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "Trump interdit la vente de voitures chinoises aux États-Unis",
+        "url": "https://www.7sur7.be/economie/trump-interdit-la-vente-de-voitures-chinoises-aux-etats-unis~ac1d0965/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "Vooruitblik 2027 | Buitenland | Domineren Trump, Poetin en Xi ook volgend jaar? En hoe zal Europa daarop reageren? - De Tijd",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdlpzbi1UYjN2V2pxZ0lYU21Mb1JtY21xbGVyenZXRzJfaXdlT0dFSzNCSzNjOWlGMk1NSU91TTJqc0hUUTJPcTJoblExVVl0RzBRQ3pGRDdEWDEtakhWc0dEM0MwdnBDOFVwZkhYTjZ6bElZN1IzQ2h4RG5yZG5oeXFvbWwtMVktcmhwY29aRmVXclpwa2pRT2wzVHdJWldpVTg2TktzTzRLQjlJUHBzbWtsd09RWE5naFktLXRjYjlieEZBazg5enhkdjJhSXNESE1aM2tqamJUNk5VdDFoX0FuTE8?oc=5",
+        "source": "detijd_g",
+        "name_only": true
+      },
+      {
+        "title": "Trump envisage de nouvelles frappes sur l’Iran, selon les médias américains - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLWVkMDFZTmd5YXFRRkJJN19OYzA1NVhWZ2RtRkhCOGlLRG1vMWNPYjhHN1l3QUpEMnhCVVpvY1F0RXVJRFVNN2JoZFZiZmJBcFdMV3JMVXJOS2otX05KakR2VnhuQ0MwVlBneXRlMXVKS2dvczVwUUNLTWswM1RvZHZ4QXYtRndIZ0Q5aVJVWFNBNGc3OXZrMFB3cjBZcnRuSkhRUDF3alhPcmx6N2FEQnVsbkhfSTZ2M1dkSFl3?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      },
+      {
+        "title": "Trump signe une loi interdisant la vente de voitures chinoises aux États-Unis pour 15 ans - L'Avenir",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNHVtYjhuVDIxajNXMVVTYXhrVklQNFIySVExYlptVkE2SnptYTE4eGlMN184ZHFBOWxuVnJrVTNkTktsdW1rMFZIaVNtY2hHc0pzUFU3ak9Fbm9mX0FXdUZ4Y3FUZFNleHV2M19zWnZ1ZlhRQUplZEowSnJzb095aHJoRWVMX2JnUUk1OFpWeXBsbWlKeTNEb0tsUUtid1RMc1FnWEUtcE1hNnNVMVZ0dWJadG83Ujh5RnVvblEtLVI2cXFCQWxmYWNPSmpDSk1PT1VXQ201aHlIQTNJQWQwS1pYT1gzai13T1dMQy1naVBxQ0RCMkE?oc=5",
+        "source": "lavenir_g",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump ferme la porte aux voitures chinoises aux États-Unis pour au moins 15 ans - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxON09Ld3BPM0dHOFJMd2JlTU1LZ3JsSFZoTk1HYUN1bU1SbXlSeEhkZlFMVTRtRnBwLW1BcktiaW1fWi1vU28zYldwVGEySnR1T1M0U1BYUVpEZlpJRlQ4X1M2dlBCRHFHb1B1Ulo4cjF5WGFKb05neHd4bjEzdWdtaHFiVXMwNzl4eGlfbWpfcTg5eUN6blJ0UmFGOUV4M1RfbjR5NzFuOUdjZHpvWmNicG1xM0dqS014NE54MllJdVJMM2NXR2xlQndQNFFmdWo3Z2JoM2NYanF1U2hFYlNrcWY5dw?oc=5",
+        "source": "rtl_g",
+        "name_only": true
+      },
+      {
+        "title": "Le prix du cuivre s'envole après l'annonce de nouveaux droits de douane par Trump - Trends-Tendances",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ralJZMFBUUkJxd2drMzhBdVh1V29KRC1IaXNBWTlIVWhST0sxeFFBNHNIX1k2UUw3d0xKZXFPSnpaMnpybmRtN0wxUXRLMDB0UVljVkJPUm9LTmNfRWc5S0x4cHo?oc=5",
+        "source": "tendances_g",
+        "name_only": true
+      }
+    ],
+    "comparisons": {
+      "trump": 24,
+      "putin": 2,
+      "macron": 1,
+      "netanyahu": 0,
+      "zelensky": 0,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 0,
+      "bouchez": 0,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 5,
+      "francken": 6,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 7
+    },
+    "wide_comparisons": {
+      "trump": 34,
+      "putin": 3,
+      "macron": 1,
+      "netanyahu": 0,
+      "zelensky": 0,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 1,
+      "bouchez": 0,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 8,
+      "francken": 10,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 10
+    },
+    "themes": {
+      "war": 29,
+      "crime": 21,
+      "eu": 18,
+      "politics": 19,
+      "be_gov": 17,
+      "culture": 13,
+      "tech": 13,
+      "economy": 20,
+      "sports": 18,
+      "health": 4,
+      "climate": 2,
+      "migration": 0,
+      "education": 0,
+      "weather": 15
+    },
+    "wide_themes": {
+      "war": 39,
+      "crime": 32,
+      "eu": 22,
+      "politics": 31,
+      "be_gov": 24,
+      "culture": 14,
+      "tech": 20,
+      "economy": 26,
+      "sports": 35,
+      "health": 6,
+      "climate": 3,
+      "migration": 1,
+      "education": 0,
+      "weather": 23
+    }
   }
 ]
