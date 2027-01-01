@@ -159458,5 +159458,676 @@
       "education": 0,
       "weather": 23
     }
+  },
+  {
+    "date": "2027-01-01",
+    "generated_at": "2027-01-01T12:47:55+01:00",
+    "last_checked_at": "2027-01-01T12:47:55+01:00",
+    "total_articles": 429,
+    "trump_articles": 19,
+    "percentage": 4.4,
+    "core_percentage": 4.4,
+    "core_percentage_name": 4.4,
+    "trump_articles_expanded": 19,
+    "core_percentage_expanded": 4.4,
+    "indirect_references": 0,
+    "wide_total_articles": 604,
+    "wide_trump_articles": 26,
+    "wide_percentage": 4.3,
+    "wide_trump_articles_expanded": 26,
+    "wide_percentage_expanded": 4.3,
+    "macro_percentage": 4.4,
+    "qualifying_outlets": 24,
+    "core_outlets_total": 19,
+    "core_outlets_active": 18,
+    "active_core_fraction": 0.947,
+    "cross_outlet_dup_headlines": 34,
+    "cross_outlet_dup_groups": 17,
+    "cross_outlet_dup_rate": 7.9,
+    "zone": "flooding",
+    "label": "Trump is flooding the zone",
+    "narrative": "Double the mentions of the sixteen other figures combined, across most outlets.",
+    "rank": 1,
+    "n_people": 17,
+    "dominance": 2.38,
+    "breadth": 0.5,
+    "deviation": 2.2,
+    "smoothed_pct": 3.73,
+    "assessment_method": "composite",
+    "thresholds_version": "natural-breakpoints-2026-07-11",
+    "pattern_version": "s-genitive-2026-07-11",
+    "theme_rank": 6,
+    "n_themes": 15,
+    "sources": {
+      "google_nl": {
+        "fetched": 34,
+        "today": 25,
+        "kept": 25,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr": {
+        "fetched": 34,
+        "today": 19,
+        "kept": 19,
+        "trump": 4,
+        "trump_expanded": 4,
+        "share": 21.05
+      },
+      "google_nl_politics": {
+        "fetched": 40,
+        "today": 4,
+        "kept": 3,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_world": {
+        "fetched": 70,
+        "today": 10,
+        "kept": 7,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 14.29
+      },
+      "google_nl_business": {
+        "fetched": 70,
+        "today": 22,
+        "kept": 19,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_tech": {
+        "fetched": 58,
+        "today": 7,
+        "kept": 5,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_sport": {
+        "fetched": 70,
+        "today": 22,
+        "kept": 19,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_politics": {
+        "fetched": 23,
+        "today": 3,
+        "kept": 3,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 33.33
+      },
+      "google_fr_world": {
+        "fetched": 70,
+        "today": 9,
+        "kept": 4,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 25.0
+      },
+      "google_fr_business": {
+        "fetched": 70,
+        "today": 7,
+        "kept": 5,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "vrt": {
+        "fetched": 50,
+        "today": 24,
+        "kept": 24,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "standaard": {
+        "fetched": 100,
+        "today": 34,
+        "kept": 14,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "hln": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 29,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "demorgen": {
+        "fetched": 26,
+        "today": 12,
+        "kept": 11,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 9.09
+      },
+      "nieuwsblad": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "gva": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "hbvl": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.0
+      },
+      "knack": {
+        "fetched": 100,
+        "today": 27,
+        "kept": 27,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sporza": {
+        "fetched": 20,
+        "today": 12,
+        "kept": 12,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bruzz": {
+        "fetched": 100,
+        "today": 4,
+        "kept": 4,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtbf": {
+        "fetched": 20,
+        "today": 16,
+        "kept": 16,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lalibre": {
+        "fetched": 100,
+        "today": 32,
+        "kept": 32,
+        "trump": 8,
+        "trump_expanded": 8,
+        "share": 25.0
+      },
+      "lecho": {
+        "fetched": 100,
+        "today": 25,
+        "kept": 25,
+        "trump": 3,
+        "trump_expanded": 3,
+        "share": 12.0
+      },
+      "dhnet": {
+        "fetched": 100,
+        "today": 40,
+        "kept": 40,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 2.5
+      },
+      "septsursept": {
+        "fetched": 30,
+        "today": 18,
+        "kept": 18,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 11.11
+      },
+      "bx1": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "detijd_g": {
+        "fetched": 100,
+        "today": 15,
+        "kept": 14,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 7.14
+      },
+      "lesoir_g": {
+        "fetched": 100,
+        "today": 21,
+        "kept": 17,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "sudinfo_g": {
+        "fetched": 100,
+        "today": 16,
+        "kept": 16,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lavenir_g": {
+        "fetched": 100,
+        "today": 18,
+        "kept": 18,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 5.56
+      },
+      "rtl_g": {
+        "fetched": 100,
+        "today": 18,
+        "kept": 17,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "trends_g": {
+        "fetched": 63,
+        "today": 17,
+        "kept": 1,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "tendances_g": {
+        "fetched": 100,
+        "today": 21,
+        "kept": 10,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 10.0
+      }
+    },
+    "core_sources": [
+      "demorgen",
+      "detijd_g",
+      "dhnet",
+      "hbvl",
+      "hln",
+      "knack",
+      "lalibre",
+      "lavenir_g",
+      "lecho",
+      "lesoir_g",
+      "nieuwsblad",
+      "rtbf",
+      "rtl_g",
+      "septsursept",
+      "standaard",
+      "sudinfo_g",
+      "tendances_g",
+      "trends_g",
+      "vrt"
+    ],
+    "matches": [
+      {
+        "title": "Live - Hooggerechtshof Californië niet akkoord met omzetten doodstraffen naar levenslang • Trump wil heffing op auto’s uit Canada optrekken tot 35 procent",
+        "url": "https://www.demorgen.be/snelnieuws/live-hooggerechtshof-californie-niet-akkoord-met-omzetten-doodstraffen-naar-levenslang~b13cc951/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "LIVE MIDDEN-OOSTEN. Trump zegt dat er “niets op handen is” wat Iran betreft",
+        "url": "https://www.hbvl.be/buitenland/live-midden-oosten.-trump-zegt-dat-er-niets-op-handen-is-wat-iran-betreft/159603018.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "Trump choisit Lee Zeldin, chef de l'Agence de protection de l'environnement, comme ambassadeur à l'ONU par intérim",
+        "url": "https://www.lalibre.be/international/2027/01/01/trump-choisit-lee-zeldin-chef-de-lagence-de-protection-de-lenvironnement-comme-ambassadeur-a-lonu-par-interim-BJFVB4RD6FBZ5NMMB6KTHNQXM4/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Dans son message de Nouvel An, Zelensky tacle la \"poule russe\" et envoie une pique à l'administration Trump",
+        "url": "https://www.lalibre.be/international/europe/guerre-ukraine-russie/2027/01/01/dans-son-message-de-nouvel-an-zelensky-tacle-la-poule-russe-et-envoie-une-pique-a-ladministration-trump-LW24QL566BHY5B4OYOTSE43XDI/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Quelle est cette loi datant de la Guerre froide que Donald Trump a vite exhumé après sa frappe à Cuba?",
+        "url": "https://www.lalibre.be/international/amerique/2027/01/01/quelle-est-cette-loi-datant-de-la-guerre-froide-que-donald-trump-a-vite-exhume-apres-sa-frappe-a-cuba-4GT6ISREJFDGJIU3C4US75RDGA/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Une commission d'urbanisme approuve le projet de golf haut de gamme de Trump à Washington",
+        "url": "https://www.lalibre.be/economie/conjoncture/2027/01/01/une-commission-durbanisme-approuve-le-projet-de-golf-haut-de-gamme-de-trump-a-washington-ECUGYE4HSZEJBL4MLZQT3MIKKA/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Attaque contre Cuba: Donald Trump dit s'attendre à ce que la famille Castro quitte Cuba",
+        "url": "https://www.lalibre.be/international/amerique/2027/01/01/attaque-contre-cuba-donald-trump-dit-sattendre-a-ce-que-la-famille-castro-quitte-cuba-SCED3EZW75BLVPUO7JUFTXRYZY/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "La Chine répond après l'annonce forte de Trump: \"Nous prendrons des mesures de riposte\"",
+        "url": "https://www.lalibre.be/economie/conjoncture/2027/01/01/la-chine-repond-apres-lannonce-forte-de-trump-nous-prendrons-des-mesures-de-riposte-25R7SATMKNACXGF7ZRIQOX3AKA/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Guerre au Moyen-Orient: Trump affirme qu'il n'y a \"rien d'imminent\" concernant de nouvelles frappes contre l'Iran",
+        "url": "https://www.lalibre.be/international/moyen-orient/2027/01/01/guerre-au-moyen-orient-trump-affirme-quil-ny-a-rien-dimminent-concernant-de-nouvelles-frappes-contre-liran-QPWDN6R3GBF5HEMRYYJGBJSKNU/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Ce que Porto Rico nous apprend sur l’avenir que Donald Trump pourrait réserver à Cuba",
+        "url": "https://www.lalibre.be/debats/opinions/2027/01/01/ce-que-porto-rico-nous-apprend-sur-lavenir-que-donald-trump-pourrait-reserver-a-cuba-XA57UKHSGREAHFBC52PWM4POAA/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump durcit la taxation des voitures produites au Canada - L'Echo",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeWl3OHVBXy1MQVlKVDdnN2ZBampXZFBnUG5TNnBFOWl6c1gzNWpSY1NWbUJWVDVtZ2dxMG9pNExGb3NPRThzNlEweWhrM2ExSDlsMTk5eHRYRVNxbDNKWG1PWDNJTXc5TURyQVpsZ2JUTTlJeVRFOVcxNnFfUFdqUnFlSnBWbjctQmI0My13U3hwNUI0NGlCWjdfRUJXcHB5ZXg2aTNnWkdUTlZHODhwcjZyNEVBWmZOT3J0ZU4tZw?oc=5",
+        "source": "lecho",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump proclame des droits de douane de 15% sur le cuivre affiné - L'Echo",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOG53dzg1aFBod1VnTXRGYjFtWms1VHg4eDRVeG9WZEdjQVZTcTB0bjFaYzlIeG1jTm8xMS1McHVpVGtUU1RJcTJlNkFYbU1RQURRSmNqYzZfYjB5WUFlMGREVTV1a0FHVVdrMXFZNVdxdXBHYTVWc2xzaXdoOHNvblY1UjJKaVJyNTVCclU2UThLNVFfY25KaWl1ZFYwbFQtd1JlSVpDR05NWjRsZXZUOWhKSGJuX2tZamZDYWxib0o0UjBSb1daZjNhLXg?oc=5",
+        "source": "lecho",
+        "name_only": true
+      },
+      {
+        "title": "Le nouveau Congrès américain va entamer son bras de fer avec Donald Trump - L'Echo",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdE5KbURUYVhWcWxJLVhRY3FtZmYxT3U2bGVXbnNGcHJBZkFpUTljQXd4dHA2VUh0QVR0b2k1U3pFMDBCUUd3Y2ZzRDBxd3ZEWUFUX1dlVWdza05DT2pnUk1nX0FQd2ZYcVlUelFmdjBreWUtX0c1UXdfYkFjZUxyaTRUd1htSFB0Ri16TUdPYUNLSTRaekVVNHlxVmwxRXl1ZUFYQjRGeDhvVE1VbW5xZFJuTjV4OHgyQW1PNnVNWEpFNUkwaEwzbElKVXZJSmM5OEU1WXpTWjNIbHZ4UHc?oc=5",
+        "source": "lecho",
+        "name_only": true
+      },
+      {
+        "title": "\"Je pense qu'ils vont partir\" : Donald Trump dit s'attendre à ce que la famille Castro quitte Cuba",
+        "url": "https://www.dhnet.be/actu/monde/2027/01/01/je-pense-quils-vont-partir-donald-trump-dit-sattendre-a-ce-que-la-famille-castro-quitte-cuba-N5OS2VSG2NAZJFW3UDMSKM45WI/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "Trump affirme qu’il n’y a “rien d’imminent” concernant de nouvelles frappes contre l’Iran",
+        "url": "https://www.7sur7.be/monde/trump-affirme-quil-ny-a-rien-dimminent-concernant-de-nouvelles-frappes-contre-liran~a8fabb59/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "“Ils vont partir”: Trump s’attend à ce que la famille Castro quitte Cuba",
+        "url": "https://www.7sur7.be/monde/ils-vont-partir-trump-sattend-a-ce-que-la-famille-castro-quitte-cuba~a2b40783/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "Trump verhoogt importtarieven voor Canadese automobielsector tot 35 procent - De Tijd",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeEJuU05XNVRLZkktWEdtUW9Pc3FzeEtoSWRwd0xWZUJWM3RQQ1hrWXJSTkVvd2gzaWpMODhQV19DOW9SaFJFVXZJbG1Hd2tmOEZLMkxXNk5IQzhRZDRvdDloRWt3aF80UVpuOFN5V1lxdi1YdDg2RU1jRHV6cUx4U21LT2VaLVkzTVlZT0V1TFFGMllQbjNfUUtQVlM3R3EtM0NUbEJXek55MFBGRVJWYl81TW5LdHZmUnBLRlp0eThUUWVsekEyTHNPYmVMbU5BQlJLdC1WWkVJZHd6Q3c?oc=5",
+        "source": "detijd_g",
+        "name_only": true
+      },
+      {
+        "title": "La famille Castro sur le départ après 68 ans à la tête du pays? 3 jours après avoir attaqué Cuba, Donald Trump dit s'y attendre - L'Avenir",
+        "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxORVhjSTBVb3p1SFhWOVZvbkpOYndDb2tKU3p3eTZocHYyYUNiNFRvM2htS0dXUWVmNlByd1FQQ2U4OGF6ZlRFdkMzSW5xb0Q4NnlkZWdMWmNDSnhrQzNsWG5UeXE2Zjlxd0g1SXdCV20tYURodmEzTVF4ZDVKS0gtZ1JLWUtBc3hIby1ZZVFlNk1EcTdubHZuc0ZDUTBTS1Y5VERyQ1ZBYzVoOHY0MUJ4cWhWTkpNSF9sLW9POUVYM3VyZGFsSDVtWTVHTm0xZXlkN0ZIcjlPdGVYQUx4dW8zb04wRHRoTmY4bTBZSVpycExVQ2xrNF9MUlpnMEFoY1BLdXJrdFlMOFpJT0R6U1luZWI2NkxKTlBibEx5aXA4R2E1dTdL?oc=5",
+        "source": "lavenir_g",
+        "name_only": true
+      },
+      {
+        "title": "La Chine prévoit\"des mesures de riposte\" face aux annonces de Trump - Trends-Tendances",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeVpsa0dRVk5xZE9fN3F2b0NnanRkUHNpUlFkY0FDVVdnQVVlelNSNV9oNGhTZGl1VHVHdmw5emZuSGZWR3QxWUtoNldvNUxNbWlYLV9PUWFwNFh2b0pyQ29YdXB0VGpaQTZzNXhUNTJEXzJjczJZMFJENWliMnRNWXRNbmVrOTZrNzdLckIzS0liWmNHOW5GZlJqZU1jbDNaZVpITC1aQjBZQ3B3MkxmZG1Mcw?oc=5",
+        "source": "tendances_g",
+        "name_only": true
+      }
+    ],
+    "wide_matches": [
+      {
+        "title": "Une nouvelle attaque des États-Unis contre l’Iran dans les prochains jours ? Donald Trump en dit plus - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYUNXZVQxRTBvQVNrdGItQnd1UDRwcEFlSnNZQ2liUUpVdExnaDAtU2VBOHlwdlNoSGlhOWFxcDlMay1lVkZDSmJ6Q29odmwycGUteHlhN0QyeDQ0azFwLXRjSzZXb2RSN0Rka3VQLV81MV9fZjU0WU8wNkJVNk1NQ19NQkcwaEJZaFRnOEJDRWpvb2x1ZGk5cklVV2FncjlFZmlnQnpPNmpVSzdLaXRhbERDS0VJZlVjYjdRTTRwTzZ5dWZiRnVxZW9iM19oRXpickNOQ3FhSHMyVTBITllnRHp6SGc?oc=5",
+        "source": "google_fr",
+        "name_only": true
+      },
+      {
+        "title": "Attaque américaine contre Cuba : Donald Trump dit s’attendre à ce que la famille Castro quitte l’île - RTBF",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaXJhR3o2T1BvWmxUNEtPdTliQThJQkUzd2E5bnNldzBhQ3ZZbWcyaVFYVWNOOERIUW1ZTG9KSGpDaWR2T290Vno3ODA1VmRUU1F2NmRjNWZGY2FmVE5Wel9LZ0NqcGpRYy0wRW1fVzNfTzE2RUNEa0Q0dkQxODdYNTFYd1JWNk9Eekk4ZzdiUFhlclVDdVNGYnFTNllRTUhjeC1WTGJTdlAtYkVFTDJqcU5IYm0zUmVBbzRMa3YzM1NSdzVzZ3BFNlhzRGtaS3VZ?oc=5",
+        "source": "google_fr",
+        "name_only": true
+      },
+      {
+        "title": "Dans son message de Nouvel An, Zelensky tacle la \"poule russe\" et envoie une pique à l'administration Trump - La Libre.be",
+        "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOeHhnbV83UDB1T1FhbmtGMDJXdmxSV0k5S2lPek9hMGx4NkVNVjMxNWNDU05kZ1B3MnFsYlBWT2Q1VkluZUZVUXpvWXRYam1GY1V4RUxYWlhUTTVqbGVENERPYWwybFJKT3lfSURGQ0NKVE1wSHVzOTdrUnJGanZtdEsxTzY3Y0lJLWtacGkzZjl1aDRENDI3c2tMVVdXUzJyMEs1NnZDX0RYVkRKclR1QUFWOXRSYV9jb0RMZFFJbUc0YXY2V3dtLW5YQXY1akRWVkNsbmtkQm0yZWRIU0FESXFBMUdoTFdCQVR6cjdCRjNVeC00VWZYUEtaUzR0WjVjUHVYWm1KWElIRXhFUzlsUXZCSkVsMnpQdDRSczF6SDkxSnZGQ0FkZ0ZBSjJRYURHT0E?oc=5",
+        "source": "google_fr",
+        "name_only": true
+      },
+      {
+        "title": "La Chine répond après l'annonce forte de Trump: \"Nous prendrons des mesures de riposte\" - La Libre.be",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbXJvdEZKSzFLOE5SOVotRHgwV056VnVqLUc1c0pKU1FOanZDdzk0NmdzZS1xMVFVVlJYUnBPV2FyYXFvTEdINWdncDR0T1hVSEdxcTk3dHlWVkVud1RsZEVpX2g5c19zSXF2QkZXb0dDLUlmaGdUSlF6UV9Fc1V5U1FaS2VOU2hiWGxCMzNGTFBPajJkY2xqd1pSaHBYa1pOMGFJckFuNGNQdGJZOVdLdlRpR1d0eGFXTktHd0NSM21kamZmNGxLVm1JVDdEdGg0QjVabC1aNS1HRVVrUnU0UF9TS3JmTjNPNkZPOFNJaVNJb0s5Yzk4TVJR?oc=5",
+        "source": "google_fr",
+        "name_only": true
+      },
+      {
+        "title": "President Trump benoemt klimaatontkenner tot nieuwe VN-Ambassadeur - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVEZnLVZwOGxrVml3ZEgtdXg4NVVCUkRTckJuRkdJTXRuYWFfR1VFZWVGdG1hbVRzbmxZNW1XQXZBUlJMdHNXbnRMWjN2UEZ2dXlYN1ZuYjVSS3B0UWFHSUlJbi1RODRGcnVOV2N3akRvVFBrTDRyQjY4dGROQ0tPeXVpb0pZbHFMeEtyZVZUVFlZcXJZSUpac3poTFNxcGhlTDEtVnRUN3l5ZHRQeTBQRHpZMTZyZkk?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "L’administration Trump veut interdire le soutien au régime cubain - La Presse",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTm5zcDN4clZXNGtoRm9yMkxNeEdpbjN1dVdsazhrNnh5bXpkQ0hUOGc0d3RIR25HeDdwcFF6YVUxMmJtd2MxNWh1YnJoeC1jWXpsS1J4X01WNG56eFJDQlg2WmFjbHlsM3hVR1lKVmNVMENYY21IVkl1bzNRMTdQMXdSX2drZmRCelVQVmIzZ09sUzlvYVp1WW9JenVteWowZnMwUEJQeUIwVGZObE9vdk4yX3ZpMEk3d25VaE5lYUdUbEdGUzRaTg?oc=5",
+        "source": "google_fr_politics",
+        "name_only": true
+      },
+      {
+        "title": "Quelle est cette loi datant de la Guerre froide que Donald Trump a vite exhumé après sa frappe à Cuba? - La Libre.be",
+        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNU0N2Qlg2c2tNOEVHYjhPNWJwNXNZMEdvNUtucDFUMVp3Zm1heUh1LUJCdGF3dU9ickE0TWdyU25QTW9oSXBHUDZCS19lNFV4d1Bxd0c0Y1ZJNU81dV9UbV9ZV1BNZ2tNZ09CMUctSklIbU5JQzFKWFphb3RSaUNPRjRVM1lnQXdQVzBKeFpWeTJRNmFUbXdnRE5oMmJkMmdJNmlqTUhKZnE2UElUY2ZTOXlVdGdjLTluenFURWxWN2RfdVlJNVRfVTctbnlTMFlva3RMWDBBaC1yS0lzeFpKb3A3SllCVWFHUmlWaW1IOHNIWFdNUHkzeTlhRmtIb0dneDl2cTJrdGtjZk9fcWszX2xjRUk?oc=5",
+        "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "Live - Hooggerechtshof Californië niet akkoord met omzetten doodstraffen naar levenslang • Trump wil heffing op auto’s uit Canada optrekken tot 35 procent",
+        "url": "https://www.demorgen.be/snelnieuws/live-hooggerechtshof-californie-niet-akkoord-met-omzetten-doodstraffen-naar-levenslang~b13cc951/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "LIVE MIDDEN-OOSTEN. Trump zegt dat er “niets op handen is” wat Iran betreft",
+        "url": "https://www.hbvl.be/buitenland/live-midden-oosten.-trump-zegt-dat-er-niets-op-handen-is-wat-iran-betreft/159603018.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "Trump choisit Lee Zeldin, chef de l'Agence de protection de l'environnement, comme ambassadeur à l'ONU par intérim",
+        "url": "https://www.lalibre.be/international/2027/01/01/trump-choisit-lee-zeldin-chef-de-lagence-de-protection-de-lenvironnement-comme-ambassadeur-a-lonu-par-interim-BJFVB4RD6FBZ5NMMB6KTHNQXM4/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Dans son message de Nouvel An, Zelensky tacle la \"poule russe\" et envoie une pique à l'administration Trump",
+        "url": "https://www.lalibre.be/international/europe/guerre-ukraine-russie/2027/01/01/dans-son-message-de-nouvel-an-zelensky-tacle-la-poule-russe-et-envoie-une-pique-a-ladministration-trump-LW24QL566BHY5B4OYOTSE43XDI/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Quelle est cette loi datant de la Guerre froide que Donald Trump a vite exhumé après sa frappe à Cuba?",
+        "url": "https://www.lalibre.be/international/amerique/2027/01/01/quelle-est-cette-loi-datant-de-la-guerre-froide-que-donald-trump-a-vite-exhume-apres-sa-frappe-a-cuba-4GT6ISREJFDGJIU3C4US75RDGA/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Une commission d'urbanisme approuve le projet de golf haut de gamme de Trump à Washington",
+        "url": "https://www.lalibre.be/economie/conjoncture/2027/01/01/une-commission-durbanisme-approuve-le-projet-de-golf-haut-de-gamme-de-trump-a-washington-ECUGYE4HSZEJBL4MLZQT3MIKKA/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Attaque contre Cuba: Donald Trump dit s'attendre à ce que la famille Castro quitte Cuba",
+        "url": "https://www.lalibre.be/international/amerique/2027/01/01/attaque-contre-cuba-donald-trump-dit-sattendre-a-ce-que-la-famille-castro-quitte-cuba-SCED3EZW75BLVPUO7JUFTXRYZY/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "La Chine répond après l'annonce forte de Trump: \"Nous prendrons des mesures de riposte\"",
+        "url": "https://www.lalibre.be/economie/conjoncture/2027/01/01/la-chine-repond-apres-lannonce-forte-de-trump-nous-prendrons-des-mesures-de-riposte-25R7SATMKNACXGF7ZRIQOX3AKA/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Guerre au Moyen-Orient: Trump affirme qu'il n'y a \"rien d'imminent\" concernant de nouvelles frappes contre l'Iran",
+        "url": "https://www.lalibre.be/international/moyen-orient/2027/01/01/guerre-au-moyen-orient-trump-affirme-quil-ny-a-rien-dimminent-concernant-de-nouvelles-frappes-contre-liran-QPWDN6R3GBF5HEMRYYJGBJSKNU/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Ce que Porto Rico nous apprend sur l’avenir que Donald Trump pourrait réserver à Cuba",
+        "url": "https://www.lalibre.be/debats/opinions/2027/01/01/ce-que-porto-rico-nous-apprend-sur-lavenir-que-donald-trump-pourrait-reserver-a-cuba-XA57UKHSGREAHFBC52PWM4POAA/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump durcit la taxation des voitures produites au Canada - L'Echo",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeWl3OHVBXy1MQVlKVDdnN2ZBampXZFBnUG5TNnBFOWl6c1gzNWpSY1NWbUJWVDVtZ2dxMG9pNExGb3NPRThzNlEweWhrM2ExSDlsMTk5eHRYRVNxbDNKWG1PWDNJTXc5TURyQVpsZ2JUTTlJeVRFOVcxNnFfUFdqUnFlSnBWbjctQmI0My13U3hwNUI0NGlCWjdfRUJXcHB5ZXg2aTNnWkdUTlZHODhwcjZyNEVBWmZOT3J0ZU4tZw?oc=5",
+        "source": "lecho",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump proclame des droits de douane de 15% sur le cuivre affiné - L'Echo",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOG53dzg1aFBod1VnTXRGYjFtWms1VHg4eDRVeG9WZEdjQVZTcTB0bjFaYzlIeG1jTm8xMS1McHVpVGtUU1RJcTJlNkFYbU1RQURRSmNqYzZfYjB5WUFlMGREVTV1a0FHVVdrMXFZNVdxdXBHYTVWc2xzaXdoOHNvblY1UjJKaVJyNTVCclU2UThLNVFfY25KaWl1ZFYwbFQtd1JlSVpDR05NWjRsZXZUOWhKSGJuX2tZamZDYWxib0o0UjBSb1daZjNhLXg?oc=5",
+        "source": "lecho",
+        "name_only": true
+      },
+      {
+        "title": "Le nouveau Congrès américain va entamer son bras de fer avec Donald Trump - L'Echo",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdE5KbURUYVhWcWxJLVhRY3FtZmYxT3U2bGVXbnNGcHJBZkFpUTljQXd4dHA2VUh0QVR0b2k1U3pFMDBCUUd3Y2ZzRDBxd3ZEWUFUX1dlVWdza05DT2pnUk1nX0FQd2ZYcVlUelFmdjBreWUtX0c1UXdfYkFjZUxyaTRUd1htSFB0Ri16TUdPYUNLSTRaekVVNHlxVmwxRXl1ZUFYQjRGeDhvVE1VbW5xZFJuTjV4OHgyQW1PNnVNWEpFNUkwaEwzbElKVXZJSmM5OEU1WXpTWjNIbHZ4UHc?oc=5",
+        "source": "lecho",
+        "name_only": true
+      },
+      {
+        "title": "\"Je pense qu'ils vont partir\" : Donald Trump dit s'attendre à ce que la famille Castro quitte Cuba",
+        "url": "https://www.dhnet.be/actu/monde/2027/01/01/je-pense-quils-vont-partir-donald-trump-dit-sattendre-a-ce-que-la-famille-castro-quitte-cuba-N5OS2VSG2NAZJFW3UDMSKM45WI/",
+        "source": "dhnet",
+        "name_only": true
+      },
+      {
+        "title": "Trump affirme qu’il n’y a “rien d’imminent” concernant de nouvelles frappes contre l’Iran",
+        "url": "https://www.7sur7.be/monde/trump-affirme-quil-ny-a-rien-dimminent-concernant-de-nouvelles-frappes-contre-liran~a8fabb59/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "“Ils vont partir”: Trump s’attend à ce que la famille Castro quitte Cuba",
+        "url": "https://www.7sur7.be/monde/ils-vont-partir-trump-sattend-a-ce-que-la-famille-castro-quitte-cuba~a2b40783/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "Trump verhoogt importtarieven voor Canadese automobielsector tot 35 procent - De Tijd",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeEJuU05XNVRLZkktWEdtUW9Pc3FzeEtoSWRwd0xWZUJWM3RQQ1hrWXJSTkVvd2gzaWpMODhQV19DOW9SaFJFVXZJbG1Hd2tmOEZLMkxXNk5IQzhRZDRvdDloRWt3aF80UVpuOFN5V1lxdi1YdDg2RU1jRHV6cUx4U21LT2VaLVkzTVlZT0V1TFFGMllQbjNfUUtQVlM3R3EtM0NUbEJXek55MFBGRVJWYl81TW5LdHZmUnBLRlp0eThUUWVsekEyTHNPYmVMbU5BQlJLdC1WWkVJZHd6Q3c?oc=5",
+        "source": "detijd_g",
+        "name_only": true
+      },
+      {
+        "title": "La famille Castro sur le départ après 68 ans à la tête du pays? 3 jours après avoir attaqué Cuba, Donald Trump dit s'y attendre - L'Avenir",
+        "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxORVhjSTBVb3p1SFhWOVZvbkpOYndDb2tKU3p3eTZocHYyYUNiNFRvM2htS0dXUWVmNlByd1FQQ2U4OGF6ZlRFdkMzSW5xb0Q4NnlkZWdMWmNDSnhrQzNsWG5UeXE2Zjlxd0g1SXdCV20tYURodmEzTVF4ZDVKS0gtZ1JLWUtBc3hIby1ZZVFlNk1EcTdubHZuc0ZDUTBTS1Y5VERyQ1ZBYzVoOHY0MUJ4cWhWTkpNSF9sLW9POUVYM3VyZGFsSDVtWTVHTm0xZXlkN0ZIcjlPdGVYQUx4dW8zb04wRHRoTmY4bTBZSVpycExVQ2xrNF9MUlpnMEFoY1BLdXJrdFlMOFpJT0R6U1luZWI2NkxKTlBibEx5aXA4R2E1dTdL?oc=5",
+        "source": "lavenir_g",
+        "name_only": true
+      },
+      {
+        "title": "La Chine prévoit\"des mesures de riposte\" face aux annonces de Trump - Trends-Tendances",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeVpsa0dRVk5xZE9fN3F2b0NnanRkUHNpUlFkY0FDVVdnQVVlelNSNV9oNGhTZGl1VHVHdmw5emZuSGZWR3QxWUtoNldvNUxNbWlYLV9PUWFwNFh2b0pyQ29YdXB0VGpaQTZzNXhUNTJEXzJjczJZMFJENWliMnRNWXRNbmVrOTZrNzdLckIzS0liWmNHOW5GZlJqZU1jbDNaZVpITC1aQjBZQ3B3MkxmZG1Mcw?oc=5",
+        "source": "tendances_g",
+        "name_only": true
+      }
+    ],
+    "comparisons": {
+      "trump": 19,
+      "putin": 0,
+      "macron": 4,
+      "netanyahu": 0,
+      "zelensky": 3,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 1,
+      "bouchez": 0,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 0,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "wide_comparisons": {
+      "trump": 26,
+      "putin": 0,
+      "macron": 5,
+      "netanyahu": 0,
+      "zelensky": 4,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 2,
+      "bouchez": 0,
+      "magnette": 0,
+      "prevot": 0,
+      "rousseau": 0,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "themes": {
+      "war": 20,
+      "crime": 23,
+      "eu": 28,
+      "politics": 7,
+      "be_gov": 10,
+      "culture": 3,
+      "tech": 4,
+      "economy": 6,
+      "sports": 22,
+      "health": 3,
+      "climate": 6,
+      "migration": 2,
+      "education": 2,
+      "weather": 21
+    },
+    "wide_themes": {
+      "war": 26,
+      "crime": 28,
+      "eu": 33,
+      "politics": 13,
+      "be_gov": 15,
+      "culture": 3,
+      "tech": 9,
+      "economy": 10,
+      "sports": 42,
+      "health": 6,
+      "climate": 8,
+      "migration": 2,
+      "education": 3,
+      "weather": 24
+    }
   }
 ]
