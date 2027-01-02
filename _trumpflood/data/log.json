@@ -160129,5 +160129,712 @@
       "education": 3,
       "weather": 24
     }
+  },
+  {
+    "date": "2027-01-02",
+    "generated_at": "2027-01-02T11:46:44+01:00",
+    "last_checked_at": "2027-01-02T11:46:44+01:00",
+    "total_articles": 399,
+    "trump_articles": 20,
+    "percentage": 5.0,
+    "core_percentage": 5.0,
+    "core_percentage_name": 5.0,
+    "trump_articles_expanded": 21,
+    "core_percentage_expanded": 5.3,
+    "indirect_references": 1,
+    "wide_total_articles": 561,
+    "wide_trump_articles": 29,
+    "wide_percentage": 5.2,
+    "wide_trump_articles_expanded": 30,
+    "wide_percentage_expanded": 5.3,
+    "macro_percentage": 5.0,
+    "qualifying_outlets": 21,
+    "core_outlets_total": 19,
+    "core_outlets_active": 17,
+    "active_core_fraction": 0.895,
+    "cross_outlet_dup_headlines": 19,
+    "cross_outlet_dup_groups": 9,
+    "cross_outlet_dup_rate": 4.8,
+    "zone": "flooding",
+    "label": "Trump is flooding the zone",
+    "narrative": "Double the mentions of the sixteen other figures combined, across most outlets.",
+    "rank": 1,
+    "n_people": 17,
+    "dominance": 3.33,
+    "breadth": 0.53,
+    "deviation": 1.89,
+    "smoothed_pct": 4.34,
+    "assessment_method": "composite",
+    "thresholds_version": "natural-breakpoints-2026-07-11",
+    "pattern_version": "s-genitive-2026-07-11",
+    "theme_rank": 3,
+    "n_themes": 15,
+    "sources": {
+      "google_nl": {
+        "fetched": 34,
+        "today": 26,
+        "kept": 26,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr": {
+        "fetched": 33,
+        "today": 17,
+        "kept": 17,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 5.88
+      },
+      "google_nl_politics": {
+        "fetched": 27,
+        "today": 2,
+        "kept": 2,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_world": {
+        "fetched": 70,
+        "today": 13,
+        "kept": 9,
+        "trump": 3,
+        "trump_expanded": 3,
+        "share": 33.33
+      },
+      "google_nl_business": {
+        "fetched": 70,
+        "today": 14,
+        "kept": 12,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_tech": {
+        "fetched": 61,
+        "today": 7,
+        "kept": 6,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_nl_sport": {
+        "fetched": 70,
+        "today": 25,
+        "kept": 20,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_politics": {
+        "fetched": 21,
+        "today": 2,
+        "kept": 2,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "google_fr_world": {
+        "fetched": 65,
+        "today": 11,
+        "kept": 7,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 28.57
+      },
+      "google_fr_business": {
+        "fetched": 70,
+        "today": 4,
+        "kept": 2,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "vrt": {
+        "fetched": 50,
+        "today": 12,
+        "kept": 12,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "standaard": {
+        "fetched": 100,
+        "today": 32,
+        "kept": 29,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 3.45
+      },
+      "hln": {
+        "fetched": 30,
+        "today": 30,
+        "kept": 30,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 3.33
+      },
+      "demorgen": {
+        "fetched": 26,
+        "today": 17,
+        "kept": 17,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 11.76
+      },
+      "nieuwsblad": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "gva": {
+        "fetched": 50,
+        "today": 50,
+        "kept": 50,
+        "trump": 3,
+        "trump_expanded": 3,
+        "share": 6.0
+      },
+      "hbvl": {
+        "fetched": 50,
+        "today": 41,
+        "kept": 41,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 4.88
+      },
+      "knack": {
+        "fetched": 100,
+        "today": 19,
+        "kept": 19,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 5.26
+      },
+      "sporza": {
+        "fetched": 20,
+        "today": 6,
+        "kept": 6,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "bruzz": {
+        "fetched": 100,
+        "today": 3,
+        "kept": 3,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtbf": {
+        "fetched": 20,
+        "today": 10,
+        "kept": 10,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "lalibre": {
+        "fetched": 100,
+        "today": 14,
+        "kept": 14,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 14.29
+      },
+      "lecho": {
+        "fetched": 100,
+        "today": 40,
+        "kept": 38,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "dhnet": {
+        "fetched": 100,
+        "today": 42,
+        "kept": 42,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "septsursept": {
+        "fetched": 30,
+        "today": 11,
+        "kept": 11,
+        "trump": 2,
+        "trump_expanded": 2,
+        "share": 18.18
+      },
+      "bx1": {
+        "fetched": 0,
+        "today": 0,
+        "kept": 0,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0
+      },
+      "detijd_g": {
+        "fetched": 100,
+        "today": 16,
+        "kept": 13,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 7.69
+      },
+      "lesoir_g": {
+        "fetched": 100,
+        "today": 33,
+        "kept": 30,
+        "trump": 7,
+        "trump_expanded": 8,
+        "share": 23.33
+      },
+      "sudinfo_g": {
+        "fetched": 100,
+        "today": 3,
+        "kept": 3,
+        "trump": 1,
+        "trump_expanded": 1,
+        "share": 33.33
+      },
+      "lavenir_g": {
+        "fetched": 100,
+        "today": 21,
+        "kept": 21,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "rtl_g": {
+        "fetched": 100,
+        "today": 11,
+        "kept": 11,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "trends_g": {
+        "fetched": 70,
+        "today": 13,
+        "kept": 2,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      },
+      "tendances_g": {
+        "fetched": 100,
+        "today": 16,
+        "kept": 6,
+        "trump": 0,
+        "trump_expanded": 0,
+        "share": 0.0
+      }
+    },
+    "core_sources": [
+      "demorgen",
+      "detijd_g",
+      "dhnet",
+      "hbvl",
+      "hln",
+      "knack",
+      "lalibre",
+      "lavenir_g",
+      "lecho",
+      "lesoir_g",
+      "nieuwsblad",
+      "rtbf",
+      "rtl_g",
+      "septsursept",
+      "standaard",
+      "sudinfo_g",
+      "tendances_g",
+      "trends_g",
+      "vrt"
+    ],
+    "matches": [
+      {
+        "title": "Trump wil “geen deal, maar de overwinning”, met aanvallen op Iran - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWGRoeDBIcUgtSkthMWYtUGRGTUJpOTRRbmh5OGs4NV9mNFZwYnRwQm1Gay1ReE43aGFrV1RNQjRhcnF6RGktQ2kwd3JzYlEzUHhUSTBqeVdpRFE5RkZ1SmNXem5SZVZ2NXFqMXNVbmNfVV9MNjdxVklpS1JsU3hQbW15dGt3Z0UzYzlpNnJRYXV1S2ZsRlRaWFVBRGt4Y1JlU2NJcFgtNG1vOUF2UUN1QnVn?oc=5",
+        "source": "standaard",
+        "name_only": true
+      },
+      {
+        "title": "Trump haalde tijdens zijn nieuwjaarsfeestje nog geïrriteerd uit naar Iran: “Ze hebben mijn woorden gekopieerd”",
+        "url": "https://www.hln.be/buitenland/trump-haalde-tijdens-zijn-nieuwjaarsfeestje-nog-geirriteerd-uit-naar-iran-ze-hebben-mijn-woorden-gekopieerd~abf15d00/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "Nieuwe grootschalige aanvallen op Iran, maar het einddoel van Trump blijft onduidelijk",
+        "url": "https://www.demorgen.be/nieuws/nieuwe-grootschalige-aanvallen-op-iran-maar-het-einddoel-van-trump-blijft-onduidelijk~bed72a9d/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Democraten willen met wet zo snel mogelijk einde maken aan oorlog tegen Iran: ‘Trump is op gevaarlijke wijze ontspoord’",
+        "url": "https://www.demorgen.be/nieuws/democraten-willen-met-wet-zo-snel-mogelijk-einde-maken-aan-oorlog-tegen-iran-trump-is-op-gevaarlijke-wijze-ontspoord~b0b177ad/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Trump wil “geen deal, maar de overwinning”, met aanvallen op Iran",
+        "url": "https://www.hbvl.be/buitenland/trump-wil-geen-deal-maar-de-overwinning-met-aanvallen-op-iran/166968015.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "Amerikaanse Democraten woedend na aanval en roepen om afzetting: “Trump voert een illegale oorlog”",
+        "url": "https://www.hbvl.be/buitenland/amerikaanse-democraten-woedend-na-aanval-en-roepen-om-afzetting-trump-voert-een-illegale-oorlog/166965034.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "Wat we weten over nieuwe aanvallen op Iran: 159 doelwitten, Trump 'wil niet meer onderhandelen', Iran reageert met raketvuur - Knack",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc0FWM3RmM2VGeE9zTk9kN0RZeEhSVHQwYnFjZzFZRDRvRm9Dbl9PVXFHMGdMVjJ6ektBQTBEd3pwcEdqV1pwTHYyejVLSkVOZEFTSkh2QkNvQ0tjcURId1FjS0loT2Y0NlFuZ29reU9KNW8tUy1PRFpoejdFem1KYlZjejAzSW5Hak53bllYOXRJUDJjQmRkaTg3RkNNMkZEdGN4NlBjaGlJenJPczh0NzdpODFmT3JMSi11V283ckUydjk4TnBmbDVnVi1zTkROTzNGT2RnT0FQeWZkMGc?oc=5",
+        "source": "knack",
+        "name_only": true
+      },
+      {
+        "title": "DIRECT - Les États-Unis et Israël frappent l’Iran qui riposte : Trump partage une carte recensant 159 frappes",
+        "url": "https://www.lalibre.be/international/moyen-orient/guerre-israel-iran/2027/01/02/direct-nouvelle-attaque-americaine-et-israelienne-sur-liran-qui-riposte-la-mere-de-toutes-les-bombes-a-ete-utilisee-2EV3YNGMYBELTAUSRXLBWOGEKQ/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Qui est Robert Garcia, le nouveau meilleur ennemi de Donald Trump ?",
+        "url": "https://www.lalibre.be/international/amerique/2027/01/02/qui-est-robert-garcia-le-nouveau-meilleur-ennemi-de-donald-trump-SAGMLK2KABDAFJ4ULEVEDAKXDM/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump partage une carte recensant 159 frappes en Iran",
+        "url": "https://www.7sur7.be/monde/donald-trump-partage-une-carte-recensant-159-frappes-en-iran~a8fabb59/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "“Trump a dangereusement dérapé”: les démocrates veulent mettre fin à la guerre contre l’Iran au plus vite",
+        "url": "https://www.7sur7.be/monde/trump-a-dangereusement-derape-les-democrates-veulent-mettre-fin-a-la-guerre-contre-liran-au-plus-vite~a0b177ad/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "Met nieuwe aanval op Iran neemt Trump nog meer eens de vlucht vooruit - De Tijd",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM2ZERlhNY1otbktEOTNRMUNoRmRCUUliSTFaVDlEMVVQUE04TGRGZGpGLU1FSmJkRFUxb0JLTWlmTm95UkRCZ1ZRbnBCTm1rNS1RTEU4NzM3RnRxVFNDb3pxM1JzWnRFS1BHZVR6dFEzMWhBWk1mc3dNUjVUZ1F5emN1LUh4UVN1WkVCdmM5Z3NDbzB3V3ZsVUZ0UlJISUtWLWdNOE9rQVE1NWNGMFFYbmpOMGlUV1RZTHg2LVhEdkpiM056MG1MMTBrdERvU09D?oc=5",
+        "source": "detijd_g",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump s’explique après de nouvelles frappes en Iran - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ19tRlEtYnFSZzRONDh6WDN1SnVIOU9odnc1MDNTOEJnbVIwdnNDVF9LWERyZUlCZzRCemIzZWlPVklmdFFQWnFhT09qelhnd2hMajRzSzQ1ZjBEWmJGZkcyRGd0SjhIcENNNEw0RVAyTkJqeHVMTTVaaE9Fa3Y3UjlrMERjNDZnTkNsd0doOHBkSlVmd1R4cnIxdXNYaTIxTFRuZmhlMXE?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      },
+      {
+        "title": "Guerre en Iran : Trump face aux Démocrates, le nouveau bras de fer au Congrès - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTFg1MGQ5RHpxZXVZbDR5c2NhMmw3dmt6cDJqVmQwTlpwNW1pRWx3ZXNueF82bE4xNHJQYTlFUjRUc2dlVmMzaDBNbHgtV0FoYUFqbDlWUVFoVUFyd3JBX0d4M29aakVIRURZREpCVUtpZ0g0YkwzN01pMDdnNEtFU0ptcnBnUkkwY2RObVcwN3BwZlNvU2RCQ0JRd1lPYlhycHZfTVp1V0lHMGZkb3VqQzRVSVY1QWprNFF5NzlhVQ?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      },
+      {
+        "title": "Guerre en Iran : Donald Trump bombarde et opte pour l’escalade militaire (direct) - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdC1jb1kwMTZBaV9LWHlYSWxQbmlhODhjX3M4c1hVNTJhZVJYRWxjemk5U2NwN2Frb2JfaEl2MHE1RG1UMDRKZmxnb1BXbGtYS0hVbzM3djZOTFc3RlVPcDRyTFdFbUs2UFdnd2JDLVFYZHFFcXp1UVR1ZWlTT2E5cXlMci1ta004bW5aV3FoRnJuOXlqaDdock9sa3NmclE0a0JGdmc4cFo4RC03dExfTDZJcDNZeDUzQmpzalR1dV9Odw?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      },
+      {
+        "title": "Guerre en Iran : Trump renoue avec la force brute - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVVFfNWY1VmdLRktHdlZMVzJRN1NFc1VtRDJMdy1mZzVoN0lPdWpOb3pCSTdKbXFYbGJZRUhzbUd4UWhiNXhIY1p0b0hiLUlTSld0N3dJMzlCVTBpT0ZjYVZfYm04Njl4ZGQ3bUNiQW9RUU52RUJsREpWYUxmQWlBTkR6Q05FNE1zVHpHeTl3Qml1R3hSMlhfOXZpbw?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      },
+      {
+        "title": "Dans sa course contre l’Iran, Donald Trump opte pour l’escalade militaire - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQlVqd25FUzRpRDQ2OG1IWmV3bXlfNzdkTEUteDJPelpqZXNEVkh3aU9iWFp3UUI4RFVZN0piMHVnTkdzYTlOZng3MGlXU1VtMm5tT3g3NElvZFI2YnNkeVlFZU1ET1Jtc1NEMUJrOWF6aFpVQWJhRFkwcmozMENIeG1ZclIwRGRHTUxjd2daeGFwcEJibElWN1N0Sl9uOVpUbDRTSFk4SDgxTUV0cTdmcjMwLS1KRTRTTVE?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      },
+      {
+        "title": "Guerre en Iran : Trump bombarde, un risque d’embrasement indéniable - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ3hEV2w0ZThWSS15U0ZMZFhXQWF2b0Z2bTBCenFjTThVX1d2Y3UzRlJsc01TTDdFX0NNWEJlVFlGNm9BRGxjSU5OOE13el9rMGNKZTNfeHpfd3N1a3pBUHhNVm1adUJFd1Ffc0VYb2x1TkVwUGdBRVYtOUZvVGE2Umx3eXdIeDRmeGVrcmdhN1hZbEZNWGFKaTU0bXgyY2otOWFLVU1KeG1IN3BWTUVNcw?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      },
+      {
+        "title": "La Maison-Blanche justifie son attaque, évoquant l’hypothèse d’un complot - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYkR2RzVPdHJ5RllGZDNhVGVQdF9tMjNtNFVfV2diNnRjUXJMaGRxVVpUOGFNeng2bG9XcEJFSmlQTTB1YUJvOE1RdjBITUl3UjFzdklIdUE5NDNkS3FGU0VHSjNZMTZlOW9LNkF5bjd1TnVQeUF1S1dsMTAySldrdzQ0ZDRBOGs0UlVISFVWNEJHNlBpQ1prTWNsc3NXSi1kR2FNM2lXSW9KVVUtdG5uU1RXZ2VZTHdTMXc?oc=5",
+        "source": "lesoir_g",
+        "name_only": false
+      },
+      {
+        "title": "Guerre en Iran : Donald Trump bombarde et opte pour l’escalade militaire - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLUY3LU5YT19PdXo3OVhIeGFtTmV0T241cjZ2TFZvQW9HalhWZk01X2dTSU9SN0JUTm9hMmhxVDlqb1BrdkVWeEY2MXprSEIzYnVXbGxNdXR5UnFkNXJzcklNbFI3bmJuUkNIb25ZYzF0WFJyZ0I3dk53czNQTjFkTzQ4MnhZMEF3RmRCNktqMUdENzl0eldJQ0dxblRHVEVmRG1wNkdKOTlQMWhXTHJfdzdkSXFIdHBs?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      },
+      {
+        "title": "Les USA et Israël ont lancé une attaque « rarement vue dans l’ère militaire moderne » contre l’Iran, le bunker du guide suprême Mojtaba Khamenei frappé : « L’Iran préparait des attaques chimiques », assure Donald Trump - Sudinfo",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUUs0b2NWN21Tb0hVU2x2dkRCaVdYdzRheml3RmxmOUxzMHVSY0N0bERDcXhkdkYzQ3lpUXM4YkZ2VHRfVEFHUWh4aFBGRDBEeXJNbmR3NjVraXRkTTJNZWpSckd3N25ZNEpzTmpxS1FxSWpzV1VXNmc1QjVZYW1TUXZ5QUN3cWxqb1RzVTRYanlEVXdxb01zQ25kb245ZjdrQlItdnEyVk9vUTJJZHBoSHZjbnMzbXRTNkthbkVxR1lCQ2czUXNpNEEtN3Y?oc=5",
+        "source": "sudinfo_g",
+        "name_only": true
+      }
+    ],
+    "wide_matches": [
+      {
+        "title": "Aux Etats-Unis, un Congrès démocrate prêt à contrer Trump et la Maison-Blanche - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaHZVbDJ4MEI5RnY4WTc3bVM2ZUphVnVPRzhiTXp1a0dBbUtLV1F4ZW9maHhiTXA2UFA2b2tiMjdUbVZrWVhjb2N3WEc1NS1jaWN3OGFTWDJXdVd4MGk5OXdzUXJKTEF3ZjZtYWRmbHl1Y2NSTDJ2dWk3UVQtQnktWHMzZFkyTFdTTlZGZm4xSFAzMEN2WXdKQWUtRmd5cDJnNzhiQ2tPaEQxb2hYd0xhZzdnSHE5ZlNfZC1mSFB4TUU?oc=5",
+        "source": "google_fr",
+        "name_only": true
+      },
+      {
+        "title": "Democraten domineren vanaf zondag Congres, en dat gaat stevig botsen met Trump: “Wij hebben bevoegdheden, en we gaan die gebruiken” - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPTzdLN1F1UE9uX3ZNc2VwUmJHTkJuV1VmZGo4N0YwUjRjMjNPZFhGb1ZydFoxZUJyZVVWeGFUcnN2MEFERk5IMVUzVS1OdXlmN2V3VDIyMHljOHl2Vkt4ZEEzTU9xcGdZYm5sZzNZd1c4X3VBTUNDakE2dzhOamttMW9ldkxuNEV6RjhmanRRc0VZOFRSRUZpUFdsdGc2RG9wVWthd2hYbV9kSjF4NFJRUjVVX0JpTzBYX1V3T043UjYzWjlVMlZTM2NUUW5ORFdDbU5mSkFRVGNNUjVTQmt3LUp2TFNYOFNyM2JOYm1BYmNRbTFMTG4wUnI0bmJEWndRU3N3?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "Democraten willen met wet zo snel mogelijk einde maken aan oorlog tegen Iran: ‘Trump is op gevaarlijke wijze ontspoord’ - De Morgen",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUy1GV3oxVklDTkoxVVpjaWM3RWN6amM4cnpSMXNvRHh0bTl6RlJHOFFTSE54bm5RUEk0Uk00Zi1Mal84dnVpVFlSRUhkWW0wUjBHUDBodk5LQlBWSjFPY1ExRmY3Q2diU0VfSDdVY2xDUnBDa2Q5NGEyb0RMek1iSzA0UHFEOE0ybDctUF83XzJXVGFGQ2dkbktHV3dOQW1NY01QTEtwZWQzb0xrREEtZzRGN3ZZLVE5LU52c0NNeGZqWjh1aFdZWG5vWGFSYnk2Z0tXU0lJSlJkVFBUUldSVnBRNmp0VUJrOU1LcnRB?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "Trump haalde tijdens zijn nieuwjaarsfeestje nog geïrriteerd uit naar Iran: “Ze hebben mijn woorden gekopieerd” - HLN",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQejd5UU9pZTZpcFFDNEVMUmNMdExsSU1FLUwydVNCZk9LN01nTW9UNkJPa2pOSWZhcFEySzUwV1dSdXE1Q2U5MXYtQ0RkdXdYc2wzNWsyMUN1cndQRW1NczFoVkd1ZFcyT0pwTXozZk5rZGZodDZjel9DUDd4VDlXQ0VkNDlhS3dXTzd6azhxVlZ6T2djcFZ2ZzVYVUFnYUVia0NiWG1vWWVQRTdzV2g4bGZFQ1N5SHVVR09ERXpJc2twSE5NajNZdUNDZDlHZlVwMXk1Qi1LRXpCT0Ryck41UQ?oc=5",
+        "source": "google_nl_world",
+        "name_only": true
+      },
+      {
+        "title": "Un homme saccage une des peintures les plus célèbres du monde à New York : il a un message pour Donald Trump - RTL Info",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPd1BpSTQyNm5wTGpIN2tRMkNjZzRvMVhJYnhIZHFvVW1SRWVPZS0wRy1YTTg5TmVIbTJzeXkyaWFEb2hBSVZMeS01cFRlbWg4S1J2djFMOXltMTRBNVhPeXBzWmsxYjI3WUVkeUpxVG45V1puTFV4ckUzV2xCVUhObG9PS1RxYzNHV3dQMl9ZQThsZ0xrcmRKSE5rZ2Q5M2t3NVBhVS1KZE5Ycmh0YVpIcUhVQ1NsS3VyNnowU2NwM2pTWVQ1TXpxTHRUeW9ydjJ6cmhuXzBYa2s4aWpNS3Rv?oc=5",
+        "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "Qui est Robert Garcia, le nouveau meilleur ennemi de Donald Trump ? - La Libre.be",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZ0VCSldXdzRHUUk0QTg4dVBfeWh2eUJLdVpMQkRDenFWRHZ4Q0dwOXVJZ0JnY3BkSC12VW1raHNJM3hNRGJlUEh4Vlg2NnNmMUtFYWNtT0JEc2hhUDliMDk0VHdrNkNlczFSOXVSenN0MHFfR0hoc3U0aWUtZGJIZ0ljaTJLY1hMenAyNHFuaFFkbmNPWUZTazA3RHlKY2JUdkhGT01KeGJMV3hiOUdwZHp4UHpCNUQ2SnRUcndiNVFNUTUwbUN5U0pNZWc3TzRkZUdHYmhhQ3FTMllaLTl0UlVaVQ?oc=5",
+        "source": "google_fr_world",
+        "name_only": true
+      },
+      {
+        "title": "Trump wil “geen deal, maar de overwinning”, met aanvallen op Iran - De Standaard",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWGRoeDBIcUgtSkthMWYtUGRGTUJpOTRRbmh5OGs4NV9mNFZwYnRwQm1Gay1ReE43aGFrV1RNQjRhcnF6RGktQ2kwd3JzYlEzUHhUSTBqeVdpRFE5RkZ1SmNXem5SZVZ2NXFqMXNVbmNfVV9MNjdxVklpS1JsU3hQbW15dGt3Z0UzYzlpNnJRYXV1S2ZsRlRaWFVBRGt4Y1JlU2NJcFgtNG1vOUF2UUN1QnVn?oc=5",
+        "source": "standaard",
+        "name_only": true
+      },
+      {
+        "title": "Trump haalde tijdens zijn nieuwjaarsfeestje nog geïrriteerd uit naar Iran: “Ze hebben mijn woorden gekopieerd”",
+        "url": "https://www.hln.be/buitenland/trump-haalde-tijdens-zijn-nieuwjaarsfeestje-nog-geirriteerd-uit-naar-iran-ze-hebben-mijn-woorden-gekopieerd~abf15d00/",
+        "source": "hln",
+        "name_only": true
+      },
+      {
+        "title": "Nieuwe grootschalige aanvallen op Iran, maar het einddoel van Trump blijft onduidelijk",
+        "url": "https://www.demorgen.be/nieuws/nieuwe-grootschalige-aanvallen-op-iran-maar-het-einddoel-van-trump-blijft-onduidelijk~bed72a9d/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Democraten willen met wet zo snel mogelijk einde maken aan oorlog tegen Iran: ‘Trump is op gevaarlijke wijze ontspoord’",
+        "url": "https://www.demorgen.be/nieuws/democraten-willen-met-wet-zo-snel-mogelijk-einde-maken-aan-oorlog-tegen-iran-trump-is-op-gevaarlijke-wijze-ontspoord~b0b177ad/",
+        "source": "demorgen",
+        "name_only": true
+      },
+      {
+        "title": "Trump wil “geen deal, maar de overwinning”, met aanvallen op Iran",
+        "url": "https://www.gva.be/buitenland/trump-wil-geen-deal-maar-de-overwinning-met-aanvallen-op-iran/166967217.html",
+        "source": "gva",
+        "name_only": true
+      },
+      {
+        "title": "Amerikaanse Democraten woedend na aanval en roepen om afzetting: “Trump voert een illegale oorlog”",
+        "url": "https://www.gva.be/buitenland/amerikaanse-democraten-woedend-na-aanval-en-roepen-om-afzetting-trump-voert-een-illegale-oorlog/166964445.html",
+        "source": "gva",
+        "name_only": true
+      },
+      {
+        "title": "Een nieuw jaar, een nieuw Congres, nog altijd dezelfde Trump",
+        "url": "https://www.gva.be/buitenland/een-nieuw-jaar-een-nieuw-congres-nog-altijd-dezelfde-trump/166964668.html",
+        "source": "gva",
+        "name_only": true
+      },
+      {
+        "title": "Trump wil “geen deal, maar de overwinning”, met aanvallen op Iran",
+        "url": "https://www.hbvl.be/buitenland/trump-wil-geen-deal-maar-de-overwinning-met-aanvallen-op-iran/166968015.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "Amerikaanse Democraten woedend na aanval en roepen om afzetting: “Trump voert een illegale oorlog”",
+        "url": "https://www.hbvl.be/buitenland/amerikaanse-democraten-woedend-na-aanval-en-roepen-om-afzetting-trump-voert-een-illegale-oorlog/166965034.html",
+        "source": "hbvl",
+        "name_only": true
+      },
+      {
+        "title": "Wat we weten over nieuwe aanvallen op Iran: 159 doelwitten, Trump 'wil niet meer onderhandelen', Iran reageert met raketvuur - Knack",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc0FWM3RmM2VGeE9zTk9kN0RZeEhSVHQwYnFjZzFZRDRvRm9Dbl9PVXFHMGdMVjJ6ektBQTBEd3pwcEdqV1pwTHYyejVLSkVOZEFTSkh2QkNvQ0tjcURId1FjS0loT2Y0NlFuZ29reU9KNW8tUy1PRFpoejdFem1KYlZjejAzSW5Hak53bllYOXRJUDJjQmRkaTg3RkNNMkZEdGN4NlBjaGlJenJPczh0NzdpODFmT3JMSi11V283ckUydjk4TnBmbDVnVi1zTkROTzNGT2RnT0FQeWZkMGc?oc=5",
+        "source": "knack",
+        "name_only": true
+      },
+      {
+        "title": "DIRECT - Les États-Unis et Israël frappent l’Iran qui riposte : Trump partage une carte recensant 159 frappes",
+        "url": "https://www.lalibre.be/international/moyen-orient/guerre-israel-iran/2027/01/02/direct-nouvelle-attaque-americaine-et-israelienne-sur-liran-qui-riposte-la-mere-de-toutes-les-bombes-a-ete-utilisee-2EV3YNGMYBELTAUSRXLBWOGEKQ/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Qui est Robert Garcia, le nouveau meilleur ennemi de Donald Trump ?",
+        "url": "https://www.lalibre.be/international/amerique/2027/01/02/qui-est-robert-garcia-le-nouveau-meilleur-ennemi-de-donald-trump-SAGMLK2KABDAFJ4ULEVEDAKXDM/",
+        "source": "lalibre",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump partage une carte recensant 159 frappes en Iran",
+        "url": "https://www.7sur7.be/monde/donald-trump-partage-une-carte-recensant-159-frappes-en-iran~a8fabb59/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "“Trump a dangereusement dérapé”: les démocrates veulent mettre fin à la guerre contre l’Iran au plus vite",
+        "url": "https://www.7sur7.be/monde/trump-a-dangereusement-derape-les-democrates-veulent-mettre-fin-a-la-guerre-contre-liran-au-plus-vite~a0b177ad/",
+        "source": "septsursept",
+        "name_only": true
+      },
+      {
+        "title": "Met nieuwe aanval op Iran neemt Trump nog meer eens de vlucht vooruit - De Tijd",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM2ZERlhNY1otbktEOTNRMUNoRmRCUUliSTFaVDlEMVVQUE04TGRGZGpGLU1FSmJkRFUxb0JLTWlmTm95UkRCZ1ZRbnBCTm1rNS1RTEU4NzM3RnRxVFNDb3pxM1JzWnRFS1BHZVR6dFEzMWhBWk1mc3dNUjVUZ1F5emN1LUh4UVN1WkVCdmM5Z3NDbzB3V3ZsVUZ0UlJISUtWLWdNOE9rQVE1NWNGMFFYbmpOMGlUV1RZTHg2LVhEdkpiM056MG1MMTBrdERvU09D?oc=5",
+        "source": "detijd_g",
+        "name_only": true
+      },
+      {
+        "title": "Donald Trump s’explique après de nouvelles frappes en Iran - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ19tRlEtYnFSZzRONDh6WDN1SnVIOU9odnc1MDNTOEJnbVIwdnNDVF9LWERyZUlCZzRCemIzZWlPVklmdFFQWnFhT09qelhnd2hMajRzSzQ1ZjBEWmJGZkcyRGd0SjhIcENNNEw0RVAyTkJqeHVMTTVaaE9Fa3Y3UjlrMERjNDZnTkNsd0doOHBkSlVmd1R4cnIxdXNYaTIxTFRuZmhlMXE?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      },
+      {
+        "title": "Guerre en Iran : Trump face aux Démocrates, le nouveau bras de fer au Congrès - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTFg1MGQ5RHpxZXVZbDR5c2NhMmw3dmt6cDJqVmQwTlpwNW1pRWx3ZXNueF82bE4xNHJQYTlFUjRUc2dlVmMzaDBNbHgtV0FoYUFqbDlWUVFoVUFyd3JBX0d4M29aakVIRURZREpCVUtpZ0g0YkwzN01pMDdnNEtFU0ptcnBnUkkwY2RObVcwN3BwZlNvU2RCQ0JRd1lPYlhycHZfTVp1V0lHMGZkb3VqQzRVSVY1QWprNFF5NzlhVQ?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      },
+      {
+        "title": "Guerre en Iran : Donald Trump bombarde et opte pour l’escalade militaire (direct) - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdC1jb1kwMTZBaV9LWHlYSWxQbmlhODhjX3M4c1hVNTJhZVJYRWxjemk5U2NwN2Frb2JfaEl2MHE1RG1UMDRKZmxnb1BXbGtYS0hVbzM3djZOTFc3RlVPcDRyTFdFbUs2UFdnd2JDLVFYZHFFcXp1UVR1ZWlTT2E5cXlMci1ta004bW5aV3FoRnJuOXlqaDdock9sa3NmclE0a0JGdmc4cFo4RC03dExfTDZJcDNZeDUzQmpzalR1dV9Odw?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      },
+      {
+        "title": "Guerre en Iran : Trump renoue avec la force brute - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVVFfNWY1VmdLRktHdlZMVzJRN1NFc1VtRDJMdy1mZzVoN0lPdWpOb3pCSTdKbXFYbGJZRUhzbUd4UWhiNXhIY1p0b0hiLUlTSld0N3dJMzlCVTBpT0ZjYVZfYm04Njl4ZGQ3bUNiQW9RUU52RUJsREpWYUxmQWlBTkR6Q05FNE1zVHpHeTl3Qml1R3hSMlhfOXZpbw?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      },
+      {
+        "title": "Dans sa course contre l’Iran, Donald Trump opte pour l’escalade militaire - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQlVqd25FUzRpRDQ2OG1IWmV3bXlfNzdkTEUteDJPelpqZXNEVkh3aU9iWFp3UUI4RFVZN0piMHVnTkdzYTlOZng3MGlXU1VtMm5tT3g3NElvZFI2YnNkeVlFZU1ET1Jtc1NEMUJrOWF6aFpVQWJhRFkwcmozMENIeG1ZclIwRGRHTUxjd2daeGFwcEJibElWN1N0Sl9uOVpUbDRTSFk4SDgxTUV0cTdmcjMwLS1KRTRTTVE?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      },
+      {
+        "title": "Guerre en Iran : Trump bombarde, un risque d’embrasement indéniable - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ3hEV2w0ZThWSS15U0ZMZFhXQWF2b0Z2bTBCenFjTThVX1d2Y3UzRlJsc01TTDdFX0NNWEJlVFlGNm9BRGxjSU5OOE13el9rMGNKZTNfeHpfd3N1a3pBUHhNVm1adUJFd1Ffc0VYb2x1TkVwUGdBRVYtOUZvVGE2Umx3eXdIeDRmeGVrcmdhN1hZbEZNWGFKaTU0bXgyY2otOWFLVU1KeG1IN3BWTUVNcw?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      },
+      {
+        "title": "La Maison-Blanche justifie son attaque, évoquant l’hypothèse d’un complot - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYkR2RzVPdHJ5RllGZDNhVGVQdF9tMjNtNFVfV2diNnRjUXJMaGRxVVpUOGFNeng2bG9XcEJFSmlQTTB1YUJvOE1RdjBITUl3UjFzdklIdUE5NDNkS3FGU0VHSjNZMTZlOW9LNkF5bjd1TnVQeUF1S1dsMTAySldrdzQ0ZDRBOGs0UlVISFVWNEJHNlBpQ1prTWNsc3NXSi1kR2FNM2lXSW9KVVUtdG5uU1RXZ2VZTHdTMXc?oc=5",
+        "source": "lesoir_g",
+        "name_only": false
+      },
+      {
+        "title": "Guerre en Iran : Donald Trump bombarde et opte pour l’escalade militaire - Le Soir",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLUY3LU5YT19PdXo3OVhIeGFtTmV0T241cjZ2TFZvQW9HalhWZk01X2dTSU9SN0JUTm9hMmhxVDlqb1BrdkVWeEY2MXprSEIzYnVXbGxNdXR5UnFkNXJzcklNbFI3bmJuUkNIb25ZYzF0WFJyZ0I3dk53czNQTjFkTzQ4MnhZMEF3RmRCNktqMUdENzl0eldJQ0dxblRHVEVmRG1wNkdKOTlQMWhXTHJfdzdkSXFIdHBs?oc=5",
+        "source": "lesoir_g",
+        "name_only": true
+      },
+      {
+        "title": "Les USA et Israël ont lancé une attaque « rarement vue dans l’ère militaire moderne » contre l’Iran, le bunker du guide suprême Mojtaba Khamenei frappé : « L’Iran préparait des attaques chimiques », assure Donald Trump - Sudinfo",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUUs0b2NWN21Tb0hVU2x2dkRCaVdYdzRheml3RmxmOUxzMHVSY0N0bERDcXhkdkYzQ3lpUXM4YkZ2VHRfVEFHUWh4aFBGRDBEeXJNbmR3NjVraXRkTTJNZWpSckd3N25ZNEpzTmpxS1FxSWpzV1VXNmc1QjVZYW1TUXZ5QUN3cWxqb1RzVTRYanlEVXdxb01zQ25kb245ZjdrQlItdnEyVk9vUTJJZHBoSHZjbnMzbXRTNkthbkVxR1lCQ2czUXNpNEEtN3Y?oc=5",
+        "source": "sudinfo_g",
+        "name_only": true
+      }
+    ],
+    "comparisons": {
+      "trump": 20,
+      "putin": 0,
+      "macron": 0,
+      "netanyahu": 0,
+      "zelensky": 0,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 2,
+      "bouchez": 0,
+      "magnette": 0,
+      "prevot": 4,
+      "rousseau": 0,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "wide_comparisons": {
+      "trump": 29,
+      "putin": 1,
+      "macron": 0,
+      "netanyahu": 0,
+      "zelensky": 0,
+      "rutte": 0,
+      "von_der_leyen": 0,
+      "de_wever": 2,
+      "bouchez": 0,
+      "magnette": 0,
+      "prevot": 4,
+      "rousseau": 0,
+      "francken": 0,
+      "crevits": 0,
+      "jambon": 0,
+      "van_peteghem": 0,
+      "verlinden": 0
+    },
+    "themes": {
+      "war": 75,
+      "crime": 5,
+      "eu": 6,
+      "politics": 13,
+      "be_gov": 8,
+      "culture": 7,
+      "tech": 10,
+      "economy": 1,
+      "sports": 21,
+      "health": 0,
+      "climate": 7,
+      "migration": 0,
+      "education": 1,
+      "weather": 10
+    },
+    "wide_themes": {
+      "war": 92,
+      "crime": 8,
+      "eu": 8,
+      "politics": 19,
+      "be_gov": 11,
+      "culture": 10,
+      "tech": 18,
+      "economy": 4,
+      "sports": 38,
+      "health": 1,
+      "climate": 8,
+      "migration": 0,
+      "education": 1,
+      "weather": 15
+    }
   }
 ]
